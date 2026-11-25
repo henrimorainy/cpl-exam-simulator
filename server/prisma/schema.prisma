@@ -1,12 +1,141 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
 generator client {
-  provider = "prisma-client"
-  output   = "../src/generated/prisma"
+  provider = "prisma-client-js"
 }
 
 datasource db {
   provider = "sqlite"
   url      = env("DATABASE_URL")
+}
+
+// ─────────────── UTILISATEURS ───────────────
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  firstName    String
+  lastName     String
+  role         String   @default("CANDIDATE") // CANDIDATE | ADMIN
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  lastLoginAt  DateTime?
+
+  sessions ExamSession[]
+}
+
+// ─────────────── MATIÈRES ───────────────
+
+model Subject {
+  id              Int     @id @default(autoincrement())
+  code            String  @unique // NAV, IDB, FH...
+  name            String
+  questionCount   Int
+  durationMinutes Int
+  passThreshold   Int     @default(70)
+  displayOrder    Int
+  isActive        Boolean @default(true)
+
+  topics    Topic[]
+  quotas    SubjectTopicQuota[]
+  questions Question[]
+  sessions  ExamSession[]
+}
+
+model Topic {
+  id        Int    @id @default(autoincrement())
+  subjectId Int
+  code      String // PERFO, PSV, PCCA...
+  name      String
+
+  subject   Subject             @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  quotas    SubjectTopicQuota[]
+  questions Question[]
+
+  @@unique([subjectId, code])
+}
+
+model SubjectTopicQuota {
+  id            Int @id @default(autoincrement())
+  subjectId     Int
+  topicId       Int
+  questionCount Int
+
+  subject Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  topic   Topic   @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@unique([subjectId, topicId])
+}
+
+// ─────────────── BANQUE DE QUESTIONS ───────────────
+
+model Question {
+  id            String   @id // NAV-001
+  subjectId     Int
+  topicId       Int?
+  statement     String
+  optionA       String
+  optionB       String
+  optionC       String
+  optionD       String
+  correctOption String // A | B | C | D
+  explanation   String?
+  difficulty    String   @default("MEDIUM") // EASY | MEDIUM | HARD
+  isActive      Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  subject          Subject           @relation(fields: [subjectId], references: [id])
+  topic            Topic?            @relation(fields: [topicId], references: [id])
+  sessionQuestions SessionQuestion[]
+
+  @@index([subjectId, isActive])
+}
+
+// ─────────────── ÉPREUVES ───────────────
+
+model ExamSession {
+  id           String    @id @default(uuid())
+  userId       String
+  subjectId    Int
+  startedAt    DateTime  @default(now())
+  endsAt       DateTime
+  finishedAt   DateTime?
+  status       String    @default("IN_PROGRESS") // IN_PROGRESS | FINISHED | ABANDONED
+  finishReason String? // USER | TIMEOUT | ABANDON
+
+  // Copie figée au démarrage
+  totalQuestions  Int
+  durationMinutes Int
+  passThreshold   Int
+
+  // Résultat (vide tant que non terminée, et vide si abandon)
+  score      Int?
+  percentage Float?
+  passed     Boolean?
+
+  user      User              @relation(fields: [userId], references: [id])
+  subject   Subject           @relation(fields: [subjectId], references: [id])
+  questions SessionQuestion[]
+
+  @@index([userId, status])
+  @@index([userId, subjectId])
+}
+
+model SessionQuestion {
+  id              Int       @id @default(autoincrement())
+  sessionId       String
+  questionId      String
+  position        Int // 1 à N
+  optionOrder     String // ex: "CADB"
+  state           String    @default("NOT_VISITED") // NOT_VISITED | OPENED | LOCKED
+  selectedDisplay String? // A | B | C | D (lettre affichée au candidat)
+  openedAt        DateTime?
+  lockedAt        DateTime?
+  isCorrect       Boolean?
+
+  session  ExamSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  question Question    @relation(fields: [questionId], references: [id])
+
+  @@unique([sessionId, position])
+  @@unique([sessionId, questionId])
 }
