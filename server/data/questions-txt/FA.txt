@@ -1,0 +1,1313 @@
+==============================================================================
+  FACTEURS HUMAINS / PERFORMANCES HUMAINES (FA) — RECUEIL DE QCM NETTOYÉ ET CORRIGÉ
+==============================================================================
+
+  151 questions uniques classées par thème, avec la réponse sous chaque question.
+  Recueil obtenu à partir de 5 documents d'origine (188 questions, dont 37 doublons supprimés) :
+    - perfo-humaine (36 Q) et performance-humaine-3 (48 Q) : sans corrigé, texte OCR reconstitué
+      (les 36 questions du premier figurent toutes dans le second)
+    - perfo-humaine2 (36 Q à 3 choix) : sans corrigé, texte OCR reconstitué
+    - QCM Facteurs humains de F. Cazaux (20 Q) : sans corrigé
+    - QCM 040 Facteurs humains (48 Q) : avec corrigé d'origine
+
+  Légende :
+    ➜ Réponse     : la bonne réponse
+    Remarque      : explication, précision ou mise en garde
+    ⚠            : question défectueuse ou corrigé d'origine douteux
+    Source        : document(s) d'origine où figure la question (doublons fusionnés)
+
+  SOMMAIRE
+    PHYSIOLOGIE : ATMOSPHÈRE, RESPIRATION, HYPOXIE, PRESSION, HYGIÈNE DE VIE         Q  1 à Q54  (54)
+    ORGANES DES SENS : VISION, AUDITION, ÉQUILIBRE, ILLUSIONS SENSORIELLES           Q 55 à Q87  (33)
+    PSYCHOLOGIE COGNITIVE : PERCEPTION, MÉMOIRE, ATTENTION, CHARGE DE TRAVAIL, ERREUR Q 88 à Q108 (21)
+    STRESS, FATIGUE, SOMMEIL ET VIGILANCE                                            Q109 à Q133 (25)
+    DÉCISION, PERSONNALITÉ, COMMUNICATION ET TRAVAIL EN ÉQUIPAGE                     Q134 à Q151 (18)
+
+
+##############################################################################
+#  PHYSIOLOGIE : ATMOSPHÈRE, RESPIRATION, HYPOXIE, PRESSION, HYGIÈNE DE VIE
+##############################################################################
+
+1) Les deux grandeurs physiques, importantes du point de vue physiologique, qui sont contrôlées à bord d'un avion de ligne sont :
+   A) La température, l'hygrométrie
+   B) L'hygrométrie, la pression atmosphérique
+   C) La température, la pression atmosphérique
+   D) La température, la fraction en oxygène de l'air
+   ➜ Réponse : C
+   Remarque : La pressurisation et le conditionnement d'air régulent la pression cabine et la température.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q1 ; Performances humaines 36 Q (perfo-humaine) Q1
+
+2) Parmi les effets physiologiques suivants, ceux qui sont en rapport avec les variations de la pression atmosphérique sont :
+   A) La maladie de décompression d'altitude, l'hypoxie, les barotraumatismes de l'oreille
+   B) L'hypoxie, la déshydratation, la perte de vision périphérique
+   C) La maladie de décompression d'altitude, l'hypoxie, la déshydratation
+   D) La déshydratation, la perte de la vision périphérique, les barotraumatismes de l'oreille
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q2 ; Performances humaines 36 Q (perfo-humaine) Q2
+
+3) L'oxygène est exigé par le corps humain pour :
+   A) Nettoyer le sang des impuretés produites par le corps
+   B) Produire de l'énergie à partir de l'oxydation de la nourriture
+   C) Produire du gaz carbonique pour maintenir le taux d'acidité du sang
+   D) Assurer la conversion des graisses et des protéines en hydrates de carbone requis pour la régénération des tissus
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q3 ; Performances humaines 36 Q (perfo-humaine) Q3
+
+4) L'hypoxie :
+   A) Ne survient qu'en altitude
+   B) Ne survient jamais dans les conditions normales régnant dans une cabine d'avion de ligne
+   C) Ne peut pas être corrigée lorsqu'elle survient
+   D) Peut survenir en dessous de 10 000 pieds
+   ➜ Réponse : D
+   Remarque : L'hypoxie peut apparaître sous 10 000 ft (vision nocturne dégradée dès 5 000 ft, sujets fatigués ou fumeurs...).
+   Source : Performances humaines 48 Q (performance-humaine-3) Q4 ; Performances humaines 36 Q (perfo-humaine) Q4
+
+5) Le temps de conscience utile pour un navigant entreprenant une activité modérée, une fois exposé à une décompression progressive à 30 000 ft, est :
+   A) 30 minutes
+   B) 45 secondes
+   C) 12 secondes
+   D) 2 à 3 minutes
+   ➜ Réponse : B
+   Remarque : Temps de conscience utile à 30 000 ft : environ 1 min 15 au repos, environ 45 s en activité modérée.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q5 ; Performances humaines 36 Q (perfo-humaine) Q5
+
+6) À propos de la maladie de décompression d'altitude, on peut dire que :
+   A) Ses symptômes peuvent apparaître dès 18 000 pieds, le mécanisme principal est la formation de bulles d'azote dans les tissus, et la descente au niveau le plus bas possible est nécessaire dès la survenue des symptômes
+   B) Ses symptômes peuvent apparaître dès 18 000 pieds, le mécanisme principal est la formation de bulles d'azote dans les tissus, c'est une pathologie fréquemment rencontrée dans l'aviation civile
+   C) Il n'y a pas de facteurs de risque connus
+   D) C'est une pathologie fréquemment rencontrée dans l'aviation civile, la descente au niveau le plus bas possible est nécessaire dès la survenue des symptômes
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q6 ; Performances humaines 36 Q (perfo-humaine) Q6
+
+7) L'oxygène est nécessaire au corps humain :
+   A) Pour convertir les graisses et les protéines en hydrates de carbone nécessaires à la régénération des tissus
+   B) Pour nettoyer le sang de ses impuretés
+   C) Pour transformer les nutriments en énergie
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q1
+
+8) La proportion de l'oxygène dans l'air atmosphérique :
+   A) Reste la même, dans l'homosphère, à toute altitude
+   B) Augmente avec l'altitude
+   C) Diminue lorsque l'altitude augmente
+   ➜ Réponse : A
+   Remarque : La proportion d'oxygène reste d'environ 21 % ; c'est sa pression partielle qui diminue avec l'altitude.
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q2
+
+9) Les échanges gazeux qui ont lieu entre le sang et l'air inspiré s'effectuent :
+   A) Dans les alvéoles pulmonaires
+   B) Dans les bronches
+   C) Dans les fosses nasales
+   ➜ Réponse : A
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q3
+
+10) L'hypoxie est due :
+   A) À une diminution de la pression atmosphérique
+   B) À une diminution de la proportion d'oxygène contenu dans l'air à haute altitude
+   C) À une diminution de la pression partielle d'oxygène dans l'air ambiant
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q4
+
+11) Les effets significatifs de l'hypoxie se produisent généralement, chez la plupart des individus, à partir d'une altitude de :
+   A) 20 000 ft
+   B) 10 000 ft
+   C) 5 000 ft
+   ➜ Réponse : B
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q5
+
+12) Chez certains individus, les premiers symptômes de l'hypoxie peuvent se manifester à partir d'une altitude de :
+   A) 3 000 ft
+   B) 5 000 ft
+   C) 8 000 ft
+   ➜ Réponse : B
+   Remarque : La vision nocturne peut être dégradée dès 5 000 ft.
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q6
+
+13) La pâleur de la peau, le bleuissement des lèvres et des ongles sont des symptômes certains :
+   A) De l'hypoxie
+   B) De l'hyperventilation
+   C) De l'hypoglycémie
+   ➜ Réponse : A
+   Remarque : Cyanose (lèvres et ongles bleus) : signe d'hypoxie.
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q7
+
+14) L'alcool et le tabac :
+   A) Augmentent la tolérance à l'hypoxie
+   B) Diminuent la tolérance à l'hypoxie
+   C) N'influencent pas la tolérance à l'hypoxie
+   ➜ Réponse : B
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q8
+
+15) L'exercice physique :
+   A) Augmente le débit sanguin, ce qui améliore la tolérance à l'hypoxie
+   B) N'influence pas la tolérance à l'hypoxie
+   C) Augmente la demande en oxygène, ce qui accentue les effets de l'hypoxie
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q9
+
+16) En cas de décompression rapide à 20 000 ft, le temps de conscience utile est d'environ :
+   A) 12 secondes
+   B) 30 secondes
+   C) 5 minutes
+   ➜ Réponse : C
+   Remarque : Temps de conscience utile à 20 000 ft : environ 5 à 10 min (réduit d'environ moitié en décompression rapide).
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q10
+
+17) Une otite barotraumatique est la conséquence :
+   A) D'un manque d'oxygène
+   B) D'une différence des pressions existant de part et d'autre du tympan
+   C) D'une sinusite
+   ➜ Réponse : B
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q11
+
+18) En cas de sinusite, une obstruction douloureuse des sinus se produit le plus couramment :
+   A) En descente rapide
+   B) En montée rapide
+   C) En vol de longue durée en palier
+   ➜ Réponse : A
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q12
+
+19) Un simple rhume peut se transformer en vol en :
+   A) Une otite barotraumatique
+   B) Une sinusite barotraumatique
+   C) Les 2 affections A et B
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q13
+
+20) Pour réduire le risque de ballonnement et de crampes gastro-intestinales, il convient :
+   A) De ne pas absorber d'aliments fermentables ni de boissons gazeuses avant le vol
+   B) De boire beaucoup d'eau gazeuse avant le vol
+   C) De prendre un médicament anti-acide avant le vol
+   ➜ Réponse : A
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q14
+
+21) Le rôle de la trompe d'Eustache est :
+   A) D'évacuer les impuretés de l'oreille moyenne
+   B) D'assurer la transmission des sons vers le nerf auditif
+   C) D'assurer l'égalisation des pressions dans l'oreille moyenne et dans l'air ambiant
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q15
+
+22) L'accident de décompression (aéroembolisme) se manifeste par la formation de bulles de gaz dans le sang et les tissus. De quel gaz s'agit-il ?
+   A) Oxygène
+   B) Azote
+   C) Oxyde de carbone
+   ➜ Réponse : B
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q16
+
+23) L'accident de décompression (aéroembolisme) ne se produit généralement qu'à partir d'une altitude de :
+   A) 10 000 ft
+   B) 12 000 ft
+   C) 18 000 à 25 000 ft
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q17
+
+24) Après une plongée sous-marine, le pilote doit respecter un délai entre la plongée et un vol au-dessus de 8 000 ft. Quel est ce délai lorsque la plongée a nécessité des paliers de décompression ?
+   A) 24 heures
+   B) 12 heures
+   C) 48 heures
+   ➜ Réponse : A
+   Remarque : 12 h après une plongée sans palier ; 24 h après une plongée avec paliers de décompression.
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q18
+
+25) En vol, on parle d'hypoxie lorsque le sang :
+   A) Contient une faible quantité d'azote
+   B) Contient un surcroît d'oxygène
+   C) Manque de dioxyde de carbone
+   D) Manque d'oxygène
+   ➜ Réponse : D
+   Source : QCM Facteurs humains (F. Cazaux) Q7
+
+26) La consommation d'alcool avant le vol :
+   A) Augmente les performances visuelles
+   B) Diminue les facultés du cerveau et augmente la sensibilité des cellules au manque d'oxygène
+   C) Stimule le cerveau et diminue les effets du manque d'oxygène
+   D) Atténue la sensibilité au manque d'oxygène et favorise ainsi la montée en altitude
+   ➜ Réponse : B
+   Source : QCM Facteurs humains (F. Cazaux) Q9
+
+27) Les effets des accélérations sur le corps humain dépendent de leur :
+      1) Intensité
+      2) Durée
+      3) Vitesse d'installation
+   A) 1 et 3
+   B) 2 et 3
+   C) 1, 2 et 3
+   D) 1 et 2
+   ➜ Réponse : C
+   Source : QCM Facteurs humains (F. Cazaux) Q12
+
+28) Le barotraumatisme causé par une expansion des gaz contenus dans l'estomac et les intestins peut entraîner :
+   A) Des vertiges
+   B) Des courbatures et des difficultés respiratoires
+   C) Des douleurs liées à la pression
+   D) Des douleurs articulaires
+   ➜ Réponse : C
+   Source : QCM Facteurs humains (F. Cazaux) Q15
+
+29) La manœuvre dite de « Valsalva », qui consiste à se pincer les narines, permet :
+   A) L'expansion des gaz présents dans les dents en cas de carie mal traitée
+   B) D'équilibrer les pressions entre les fosses nasales et le pharynx
+   C) D'équilibrer les pressions entre l'oreille moyenne et l'oreille externe
+   D) L'expansion des gaz présents dans le tube digestif
+   ➜ Réponse : C
+   Remarque : La manœuvre de Valsalva ouvre la trompe d'Eustache et rééquilibre la pression de l'oreille moyenne avec la pression extérieure.
+   Source : QCM Facteurs humains (F. Cazaux) Q16
+
+30) Les accélérations dites :
+   A) « Positives » sont sans effet sur la circulation sanguine
+   B) « Négatives » sont sans effet sur la circulation sanguine
+   C) « Positives » ont tendance à réduire l'arrivée du sang au cerveau
+   D) « Négatives » ont tendance à réduire l'arrivée du sang au cerveau
+   ➜ Réponse : C
+   Remarque : Les accélérations positives (+Gz) chassent le sang vers les pieds, d'où le voile gris puis noir.
+   Source : QCM Facteurs humains (F. Cazaux) Q18
+
+31) Quel est le pourcentage d'O2 à 35000 ft ?
+   A) 42 %
+   B) 21 %
+   C) 10.5 %
+   D) 5 %
+   ➜ Réponse : B
+   Source : QCM 040 Facteurs humains (avec corrigé) Q1
+
+32) Où se trouve l'ozone ?
+   A) Dans la stratosphère
+   B) Dans la troposphère
+   C) Dans la tropopause
+   D) Dans l'ionosphère
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q2
+
+33) L'appareil circulatoire permet de faire circuler :
+      I. L'O2 et le CO2
+      II. Des informations véhiculées à l'aide de substances chimiques
+   A) I est vraie, II est fausse
+   B) I et II sont vraies
+   C) I et II sont fausses
+   D) I est fausse, II est vraie
+   ➜ Réponse : B
+   Source : QCM 040 Facteurs humains (avec corrigé) Q3
+
+34) Un pilote qui fume perd une partie de sa capacité de transporter de l'oxygène combiné à l'hémoglobine. Quel pourcentage de sa capacité totale de transport de l'oxygène perdrait-il s'il fumait un paquet de cigarettes par jour ?
+   A) 12 - 18 %
+   B) 0.5 - 2 %
+   C) 20 - 25 %
+   D) 5 - 8 %
+   ➜ Réponse : A
+   Remarque : Les valeurs généralement admises sont plutôt de 5 à 8 % (taux de carboxyhémoglobine d'un fumeur) ; corrigé d'origine conservé.
+   Source : QCM 040 Facteurs humains (avec corrigé) Q5
+
+35) Lequel des mécanismes suivants régule la température corporelle dans le cas d'une exposition à des températures extrêmement hautes de l'environnement :
+      I. La vasodilatation des vaisseaux sanguins périphériques
+      II. La sudation
+      III. La vasoconstriction des vaisseaux sanguins périphériques
+      IV. Du frissonnement
+   A) IV
+   B) I et II
+   C) I, II et IV
+   D) II et III
+   ➜ Réponse : B
+   Source : QCM 040 Facteurs humains (avec corrigé) Q7
+
+36) Avec un apport d'oxygène pur délivré sans surpression, à quelle altitude peut-on s'attendre à l'apparition de symptômes d'hypoxie ?
+   A) Approximativement 38-40 000 ft
+   B) 22 000 ft
+   C) Approximativement 35 000 ft
+   D) Approximativement 10-12 000 ft
+   ➜ Réponse : C
+   ⚠ Remarque : Corrigé d'origine douteux : en oxygène pur sans surpression, l'équivalent de 10 000 ft (seuil de l'hypoxie) est atteint vers 38 000-40 000 ft (proposition A). Vers 34 000 ft, la pression partielle d'O2 équivaut encore au niveau de la mer.
+   Source : QCM 040 Facteurs humains (avec corrigé) Q13
+
+37) La fatigue et une concentration permanente :
+   A) N'affectent pas du tout l'hypoxie
+   B) Augmentent la tolérance à l'hypoxie en vol en dessous de 15 000 pieds
+   C) Diminuent la tolérance à l'hypoxie
+   D) Augmentent la tolérance à l'hypoxie
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q14
+
+38) La fréquence et l'amplitude de la respiration sont principalement contrôlées par :
+   A) La pression atmosphérique totale
+   B) La quantité de monoxyde de carbone dans le sang
+   C) La quantité d'azote dans le sang
+   D) La quantité de dioxyde de carbone dans le sang
+   ➜ Réponse : D
+   Source : QCM 040 Facteurs humains (avec corrigé) Q15
+
+39) Quelle est l'affirmation exacte ?
+   A) Le plasma sanguin transporte l'oxygène
+   B) La diffusion de l'oxygène des poumons vers le sang ne dépend pas de la pression partielle de l'oxygène
+   C) Le gradient de diffusion est plus grand en altitude qu'au niveau de la mer
+   D) La diffusion de l'oxygène du sang vers les cellules dépend du gradient de la pression partielle d'oxygène
+   ➜ Réponse : D
+   Source : QCM 040 Facteurs humains (avec corrigé) Q16
+
+40) Les vols immédiatement après une plongée sous-marine (avec des bouteilles de mélange gazeux comprimé) (profondeur > 10 m)
+   A) Sont interdits
+   B) Sont permis, si on ne dépasse pas 38 000 pieds
+   C) Peuvent être effectués sans danger
+   D) Doivent être évités parce qu'une hypoxie peut s'installer
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q17
+
+41) Les douleurs articulaires ("courbatures"), qui apparaissent subitement pendant un vol, sont des symptômes de
+   A) Troubles de décompression
+   B) Hypoxie
+   C) Barotraumatisme
+   D) Mal de l'air
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q18
+
+42) La trompe d'Eustache sert à compenser la pression entre
+   A) L'oreille moyenne et l'atmosphère extérieure
+   B) Le nez et la cavité pharyngée et l'atmosphère extérieure
+   C) Les sinus frontal, nasal et maxillaire
+   D) Les sinus nasaux et l'atmosphère extérieure
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q19
+
+43) Le barotraumatisme des sinus (sinusite barotraumatique) :
+   A) Est seulement causé par la pratique sportive du pilotage d'un aéronef, et non par celle de la plongée sous-marine
+   B) Est une irritation des sinus due à l'utilisation abusive d'inhalateurs nasaux
+   C) Est seulement causé par les rhumes et leurs effets
+   D) Est causé par une différence de pression entre la cavité du sinus et l'air ambiant
+   ➜ Réponse : D
+   Source : QCM 040 Facteurs humains (avec corrigé) Q20
+
+44) Un barotraumatisme de l'oreille moyenne est :
+   A) Une infection de l'oreille moyenne causée par une décompression rapide
+   B) Une infection bactérienne de l'oreille moyenne
+   C) Un traumatisme aigu ou chronique de l'oreille moyenne causé par une différence de pression de part et d'autre du tympan
+   D) Une dilatation de la trompe d'Eustache
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q22
+
+45) Après la prise de médicaments contre les troubles du sommeil et/ou la nervosité, un pilote qui à l'intention d'effectuer un vol doit prêter attention :
+   A) À ce que seul les pilotes ne montrant pas de réaction à ces médicaments soient sur le planning
+   B) À l'effet qu'ils ont sur les temps de réaction et sur les facultés de perception
+   C) Au fait qu'il n'y a pas de différence entre la qualité du sommeil obtenu sous l'influence de ces médicaments et celle du sommeil normal en l'absence de médicament
+   D) À l'effet qu'ils ont sur l'audition
+   ➜ Réponse : B
+   Source : QCM 040 Facteurs humains (avec corrigé) Q32
+
+46) Parmi les affirmations suivantes, laquelle s'applique à la consommation d'alcool ?
+   A) Boire du café simultanément avec de l'alcool augmente le taux d'élimination de l'alcool
+   B) De petites quantités d'alcool augmente la performance visuelle
+   C) Les effets aigus de l'alcool cessent immédiatement avec l'apport d'oxygène pur
+   D) Même après la consommation de faibles quantités d'alcool, les comportements élémentaires de prudence peuvent être oubliés
+   ➜ Réponse : D
+   Source : QCM 040 Facteurs humains (avec corrigé) Q33
+
+47) L'absorption simultanée d'alcool et de médicaments peut :
+   A) Intensifier les effets des médicaments
+   B) Augmenter le taux d'élimination de l'alcool dans le sang
+   C) Compenser les effets secondaires des médicaments
+   D) Provoquer des effets indésirables, uniquement pendant les vols de nuit
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q34
+
+48) Selon l'atmosphère standard de l'OACI, le taux de la température de la troposphère est d'approximativement
+   A) 10°C tous les 100 pieds
+   B) Constant dans la troposphère
+   C) 2°C tous les 1000 mètres
+   D) - 2°C tous les 1000 pieds
+   ➜ Réponse : D
+   Remarque : Gradient OACI : -6,5 °C/1 000 m, soit environ -2 °C/1 000 ft.
+   Source : QCM 040 Facteurs humains (avec corrigé) Q36
+
+49) La pression totale d'un mélange gazeux est égale à la somme des pressions partielles des gaz qui le composent. Cette définition correspond à :
+   A) La loi de Boyle Mariotte
+   B) La loi de Graham
+   C) La loi de Henry
+   D) La loi de Dalton
+   ➜ Réponse : D
+   Source : QCM 040 Facteurs humains (avec corrigé) Q37
+
+50) En ce qui concerne l'humidité habituelle de l'air dans une cabine pressurisée, nous savons :
+      1) Qu'elle varie entre 40 et 60 %
+      2) Qu'elle varie entre 5 et 15 %
+      3) Qu'elle peut causer une déshydratation susceptible d'affecter la performance de l'équipage
+      4) Qu'elle n'a pas d'effet spécial sur les membres d'équipage
+   A) 2-3
+   B) 1-3
+   C) 2-3-4
+   D) 1-4
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q38
+
+51) Quelle est la procédure en cas de décompression explosive à une altitude supérieure à 10 000 ft ?
+   A) Descendre en dessous de 10 000 ft et signaler une situation d'urgence
+   B) Vérifier l'altitude cabine, mettre un masque à oxygène et maintenir le vol en palier
+   C) Mettre un masque à oxygène et descendre d'en dessous de 10 000 ft
+   D) Premièrement, informer l'ATC (contrôle du trafic aérien)
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q39
+
+52) L'échange des gaz entre l'organisme et l'environnement a lieu dans :
+   A) Le système nerveux central
+   B) Les poumons
+   C) Le cœur
+   D) Les muscles
+   ➜ Réponse : B
+   Source : QCM 040 Facteurs humains (avec corrigé) Q40
+
+53) La partie du sang qui ne comporte pas de cellule s'appelle :
+   A) Le sérum
+   B) La lymphe
+   C) L'eau
+   D) Le plasma
+   ➜ Réponse : A
+   ⚠ Remarque : Corrigé d'origine discutable : la partie liquide du sang, sans cellules, est le plasma (D). Le sérum est le plasma privé des facteurs de coagulation.
+   Source : QCM 040 Facteurs humains (avec corrigé) Q41
+
+54) L'hémoglobine est :
+   A) Dissoute dans le plasma
+   B) Dans les globules blancs
+   C) Dans les globules rouges
+   D) Dans les plaquettes
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q42
+
+
+##############################################################################
+#  ORGANES DES SENS : VISION, AUDITION, ÉQUILIBRE, ILLUSIONS SENSORIELLES
+##############################################################################
+
+55) Le secteur de la rétine où le nerf optique reçoit toute l'information des cellules sensibles à la lumière est :
+   A) Le point aveugle
+   B) La fovéa
+   C) Le point d'intersection des cônes et des bâtonnets
+   D) La partie la plus sensible de la rétine avec l'acuité visuelle la plus élevée
+   ➜ Réponse : A
+   Remarque : Le point aveugle (papille) est l'endroit où le nerf optique quitte la rétine : il n'y a ni cônes ni bâtonnets.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q7
+
+56) La vision a certaines des caractéristiques suivantes :
+   A) Les bâtonnets permettent la vision nocturne
+   B) Les cônes sont le support de la vision périphérique
+   C) L'adaptation optimale des bâtonnets à l'obscurité est obtenue en 5 minutes environ
+   D) Les bâtonnets permettent la perception des détails
+   ➜ Réponse : A
+   Remarque : Cônes : vision centrale, couleurs, détails. Bâtonnets : vision périphérique et nocturne (adaptation complète en environ 30 min).
+   Source : Performances humaines 48 Q (performance-humaine-3) Q8 ; Performances humaines 36 Q (perfo-humaine) Q7
+
+57) Concernant la vision, on peut dire :
+   A) L'acuité visuelle reste la même quel que soit l'âge
+   B) La capacité à voir des petits détails présentés en noir sur fond blanc est une preuve de bonne acuité visuelle
+   C) L'évaluation des distances à l'aide de la vision binoculaire est possible jusqu'à 150 m
+   D) Le stress peut provoquer une fatigue visuelle
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q9 ; Performances humaines 36 Q (perfo-humaine) Q8
+
+58) La capacité de l'œil à distinguer les détails s'appelle :
+   A) L'accommodation
+   B) La résolution
+   C) L'acuité visuelle
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q19
+
+59) L'hypermétropie est un défaut dû :
+   A) À une distance trop courte entre la rétine et le cristallin
+   B) À une distance trop longue entre la rétine et le cristallin
+   C) À des inégalités de courbure de la cornée
+   ➜ Réponse : A
+   Remarque : Œil hypermétrope : trop court, l'image se forme en arrière de la rétine.
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q20
+
+60) Le défaut du pouvoir d'accommodation du cristallin, qui se dégrade avec l'âge, s'appelle :
+   A) La myopie
+   B) L'astigmatisme
+   C) La presbytie
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q21
+
+61) La vision des couleurs est assurée par :
+   A) Les cônes de la rétine
+   B) Les bâtonnets de la rétine
+   C) L'iris
+   ➜ Réponse : A
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q22
+
+62) Le temps d'adaptation des bâtonnets de la rétine à l'obscurité peut atteindre :
+   A) 5 minutes
+   B) 10 minutes
+   C) 30 minutes
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q23
+
+63) L'approche sur une piste plus large que celle à laquelle il est habitué donnera au pilote l'impression :
+   A) D'être trop haut
+   B) D'être trop bas
+   C) D'être sur la bonne pente
+   ➜ Réponse : B
+   Remarque : Piste plus large que d'habitude : impression d'être trop bas, donc risque d'arrondi trop haut.
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q24
+
+64) L'approche sur une piste plus petite que ce qu'on avait imaginé donnera l'impression d'être :
+   A) Plus proche que la réalité
+   B) Plus éloigné que la réalité
+   C) À une distance normale
+   ➜ Réponse : B
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q25
+
+65) L'approche au-dessus d'un terrain sombre avec manque de repères au sol peut conduire à :
+   A) Une surestimation de la hauteur
+   B) Une sous-estimation de la hauteur
+   C) La désorientation
+   ➜ Réponse : A
+   Remarque : Approche « trou noir » : le pilote surestime sa hauteur et risque de se poser court.
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q26
+
+66) L'illusion qui consiste à croire qu'un point lumineux se déplace de part et d'autre de sa position réelle s'appelle :
+   A) Illusion autocinétique
+   B) Illusion somatogravique
+   C) Illusion kinesthésique
+   ➜ Réponse : A
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q27
+
+67) Le sens de l'équilibre est assuré par :
+   A) Les osselets de l'oreille moyenne
+   B) Le vestibule et les canaux semi-circulaires de l'oreille interne
+   C) Le nerf auditif
+   ➜ Réponse : B
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q28
+
+68) Les sons sont perçus au moyen des organes suivants :
+   A) Le tympan, les osselets, la cochlée et le nerf cochléaire
+   B) Le tympan, le vestibule et la trompe d'Eustache
+   C) Les osselets et les canaux semi-circulaires
+   ➜ Réponse : A
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q29
+
+69) La surdité peut être le résultat d'une exposition répétée à des bruits d'une intensité de :
+   A) 50 dB
+   B) 90 dB
+   C) 60 dB
+   ➜ Réponse : B
+   Remarque : Une exposition prolongée et répétée au-delà d'environ 85-90 dB entraîne une surdité.
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q30
+
+70) Le champ visuel humain présente des ouvertures horizontale et verticale dont les valeurs respectives sont d'environ :
+   A) 90° et 160°
+   B) 140° et 220°
+   C) 160° et 90°
+   D) 220° et 140°
+   ➜ Réponse : D
+   Remarque : Valeurs réelles : environ 180-200° horizontalement et 130-140° verticalement ; D est la proposition la plus proche.
+   Source : QCM Facteurs humains (F. Cazaux) Q2
+
+71) La vision centrale permet de :
+   A) Détecter des mouvements
+   B) S'adapter à l'obscurité en approche de nuit
+   C) Balayer tout le champ visuel
+   D) Voir les couleurs et les détails sur un instrument de bord
+   ➜ Réponse : D
+   Source : QCM Facteurs humains (F. Cazaux) Q4
+
+72) L'oreille humaine détecte :
+   A) Les mouvements linéaires et angulaires
+   B) Les mouvements linéaires, angulaires et les accélérations
+   C) Les mouvements angulaires et les accélérations
+   D) Les mouvements linéaires et les accélérations
+   ➜ Réponse : B
+   Remarque : Les canaux semi-circulaires détectent les accélérations angulaires ; l'utricule et le saccule (otolithes), les accélérations linéaires.
+   Source : QCM Facteurs humains (F. Cazaux) Q8
+
+73) Chez une personne, l'organe de l'équilibre se situe au niveau :
+   A) Du cerveau
+   B) Des yeux
+   C) De l'oreille interne
+   D) Du nerf optique
+   ➜ Réponse : C
+   Source : QCM Facteurs humains (F. Cazaux) Q10
+
+74) L'origine du mal de l'air est :
+   A) Une inadaptation de l'oreille externe à des accélérations qui ne lui sont pas habituelles
+   B) Un vol trop long
+   C) Une inadaptation de l'oreille interne à des accélérations qui ne lui sont pas habituelles
+   D) Une température cabine trop froide
+   ➜ Réponse : C
+   Source : QCM Facteurs humains (F. Cazaux) Q13
+
+75) Parmi les sons qui dégradent l'audition, vous pouvez affirmer que :
+   A) Les sons graves sont les plus néfastes pour l'oreille externe à court terme
+   B) Les sons aigus sont les plus néfastes pour l'oreille interne à court et long terme
+   C) Les sons graves sont les plus néfastes pour l'oreille interne à court et long terme
+   D) Les sons aigus sont les plus néfastes pour l'oreille externe à court terme
+   ➜ Réponse : B
+   Source : QCM Facteurs humains (F. Cazaux) Q14
+
+76) Les canaux semi-circulaires se trouvent dans :
+   A) L'oreille interne
+   B) Le cerveau
+   C) L'oreille moyenne
+   D) L'oreille externe
+   ➜ Réponse : A
+   Source : QCM Facteurs humains (F. Cazaux) Q17
+
+77) Que peut faire l'équipage pour éviter que les passagers n'aient le mal de l'air ?
+      I. Eviter les turbulences
+      II. Eviter de voler dans du mauvais temps
+      III. Faire asseoir les passagers au plus près possible du centre de gravité
+      IV. Fournir des informations pertinentes
+   A) I, II, III et IV sont correctes
+   B) I, II et III sont correctes, IV est fausse
+   C) III et IV sont correctes, I et II sont fausses
+   D) IV est la seule affirmation correcte
+   ➜ Réponse : A
+   Remarque : Posée deux fois dans le QCM 040 (Q4 et Q30), avec la même réponse.
+   Source : QCM 040 Facteurs humains (avec corrigé) Q4 ; QCM 040 Facteurs humains (avec corrigé) Q30
+
+78) Le sens du "pilotage aux fesses" fait appel à des récepteurs situés dans :
+   A) L'utricule et le saccule
+   B) La peau des fesses seulement
+   C) Les muscles, les tendons et les articulations, sensibles à la position et au mouvement des parties du corps
+   D) Les canaux semi-circulaires
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q21
+
+79) Les feux anti-collisions allumés en IMC
+   A) Peuvent causer la désorientation
+   B) Peuvent causer des illusions de couleurs
+   C) Améliorent la perception de la profondeur par les pilotes
+   D) Affectent la vision binoculaire des pilotes
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q23
+
+80) Pour éviter le "phénomène autocinétique" (illusion sensorielle), on peut faire la chose suivante :
+   A) Rechercher des références supplémentaires à l'intérieur et/ou à l'extérieur du cockpit en utilisant également sa vision périphérique
+   B) Regarder latéralement la source de lumière pour obtenir une meilleure fixation
+   C) Éteindre la lumière de la cabine et secouer simultanément la tête
+   D) Fixer la source de lumière, d'abord avec un œil, puis avec l'autre
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q24
+
+81) On vole dans un environnement où le contraste est faible (brouillard, neige, obscurité, brume). Dans ces conditions, il est :
+   A) Impossible de détecter des objets
+   B) Improbable d'être sujet à des illusions visuelles
+   C) Difficile d'estimer correctement la vitesse et la taille des objets en rapprochement
+   D) Possible d'estimer correctement la vitesse et la taille des objets en rapprochement sans aucun problème
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q25
+
+82) En finale sur une piste montante, le pilote :
+   A) Approche avec une vitesse plus faible que la vitesse normale d'approche avec le risque de décrocher
+   B) Approche avec une vitesse plus élevée que la vitesse normale d'approche
+   C) Effectue une approche sur un plan plus fort et un atterrissage long
+   D) Peut estimer sa hauteur réelle. Cette illusion peut l'amener à se poser avant le seuil de piste
+   ➜ Réponse : B
+   ⚠ Remarque : Corrigé d'origine douteux : sur une piste montante, le pilote croit être trop haut (il SURESTIME sa hauteur) et risque de se poser avant le seuil. C'est la proposition D, dont le texte d'origine est tronqué (« peut [sur]estimer »).
+   Source : QCM 040 Facteurs humains (avec corrigé) Q26
+
+83) Les qualités d'une bonne paire de lunette de soleil sont :
+   A) L'élimination des déformations dues au pare-brise des cockpits
+   B) L'absorption suffisante de la lumière visible pour éviter les reflets sans diminuer l'acuité visuelle, l'absorption des ultraviolets, des infrarouges et de manière générale de toutes les couleurs du spectre lumineux de façon égale
+   C) D'augmenter le temps d'adaptation à l'obscurité
+   D) De plaire au goût individuel du pilote
+   ➜ Réponse : B
+   Source : QCM 040 Facteurs humains (avec corrigé) Q27
+
+84) La performance en vision nocturne peut être améliorée par :
+   A) Le fait d'éviter les aliments contenant de la vitamine A
+   B) De petits mouvements des yeux sur le côté de l'objet regardé
+   C) La fixation intense de l'objet (l'image doit être perçue sur la fovéa)
+   D) Un balayage avec un seul œil ouvert
+   ➜ Réponse : B
+   Source : QCM 040 Facteurs humains (avec corrigé) Q28
+
+85) Un pilote est habitué à se poser sur des pistes larges. Approchant sur une piste plus étroite ou plus courte, ce pilote peut ressentir qu'il est :
+   A) Plus haut que la hauteur réelle avec l'impression d'atterrir avant le seuil de piste
+   B) Plus haut que la hauteur réelle avec le risque d'atterrir avant le seuil de piste
+   C) Plus bas que la hauteur réelle avec l'impression d'une approche lente
+   D) Plus bas que la hauteur réelle avec le risque d'un atterrissage long
+   ➜ Réponse : A
+   ⚠ Remarque : Corrigé d'origine discutable : piste plus étroite ou plus courte, donc impression d'être plus haut, d'où une approche trop basse et le RISQUE d'atterrir avant le seuil (proposition B).
+   Source : QCM 040 Facteurs humains (avec corrigé) Q29
+
+86) Que doit faire un pilote s'il n'a aucune information sur les dimensions de la piste, ni sur l'état du terrain sous le plan d'approche ? Il devrait :
+   A) Effectuer une approche à vue et demander l'assistance de la tour
+   B) Être conscient que les approches au-dessus de l'eau amènent toujours le pilote à penser qu'il est plus bas qu'en réalité
+   C) Effectuer une approche aux instruments en étant conscient des illusions sensorielles qui peuvent être induites
+   D) Être conscient que les approches au-dessus d'un terrain en descente peuvent l'amener à croire qu'il est plus haut qu'en réalité
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q31
+
+87) L'intensité d'un son se mesure en
+   A) Cycles par seconde
+   B) Hertz
+   C) Décibels
+   D) Curies
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q35
+
+
+##############################################################################
+#  PSYCHOLOGIE COGNITIVE : PERCEPTION, MÉMOIRE, ATTENTION, CHARGE DE TRAVAIL, ERREUR
+##############################################################################
+
+88) À propos d'un processus cognitif, on peut dire :
+   A) Il s'agit d'un mode particulier de communication homme-machine basé sur la connaissance de la machine
+   B) Il est à la base de tous les comportements de l'équipage d'un avion
+   C) Il concerne la connaissance et les savoirs
+   D) C'est un mode de fonctionnement archaïque de notre système nerveux autonome (SNA)
+   ➜ Réponse : C
+   Remarque : Cognitif : relatif à la connaissance (perception, mémoire, raisonnement, savoirs).
+   Source : Performances humaines 48 Q (performance-humaine-3) Q11 ; Performances humaines 36 Q (perfo-humaine) Q9
+
+89) Au sujet des connaissances et des schémas :
+   A) L'expertise est atteinte lorsque les connaissances déclaratives sont totalement utilisées pour l'action
+   B) Les connaissances déclaratives sont essentiellement orientées vers l'action
+   C) Les connaissances procédurales servent à décrire et expliquer les phénomènes du monde
+   D) Pour pouvoir agir plus rapidement, l'entraînement et l'expérience permettent l'organisation des connaissances procédurales sous forme de schémas d'action
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q12 ; Performances humaines 36 Q (perfo-humaine) Q10
+
+90) À propos des ressources cognitives, on peut dire :
+   A) La mise en œuvre simultanée de ses différentes composantes cognitives (entrée, sortie, mémoire et raisonnement) rend l'homme considérablement supérieur à l'ordinateur
+   B) Les ressources cognitives sont en quantité illimitée chez l'homme
+   C) La distribution des ressources cognitives entre plusieurs tâches ne modifie pas la performance par rapport à la réalisation de ces tâches en solo
+   D) L'attention est l'application volontaire de ressources cognitives à un objet donné, à un moment donné
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q13 ; Performances humaines 36 Q (perfo-humaine) Q11
+
+91) Un comportement automatisé :
+   A) Est acceptable chez un pilote mais lui réclame une grande attention
+   B) Est caractéristique des pilotes débutants, qui ne dominent pas encore très bien leurs tâches
+   C) Est le comportement normal chez le pilote expert et consomme très peu de ressources
+   D) Est dangereux en aviation et doit être combattu, notamment par la formation
+   ➜ Réponse : C
+   Source : Performances humaines 48 Q (performance-humaine-3) Q14 ; Performances humaines 36 Q (perfo-humaine) Q12
+
+92) La charge de travail :
+   A) Mesure le nombre d'actions réalisées par unité de temps
+   B) Est toujours très faible sur les avions de nouvelle génération
+   C) Est définie par le niveau des ressources mentales investies dans l'action
+   D) Doit rester très faible car l'homme est alors plus performant
+   ➜ Réponse : C
+   Source : Performances humaines 48 Q (performance-humaine-3) Q15 ; Performances humaines 36 Q (perfo-humaine) Q13
+
+93) L'erreur humaine :
+   A) Pourrait, si la formation était meilleure, disparaître des cockpits
+   B) Ne dépend que de la personnalité des individus ; une meilleure sélection pourrait virtuellement supprimer les erreurs de pilotage
+   C) Est indissociable de toute activité humaine et, par principe, ne peut être supprimée
+   D) A fortement diminué grâce à l'arrivée de l'informatisation des avions
+   ➜ Réponse : C
+   Source : Performances humaines 48 Q (performance-humaine-3) Q16 ; Performances humaines 36 Q (perfo-humaine) Q14
+
+94) Pour améliorer la sécurité des vols, il importe :
+   A) D'éliminer celui qui a commis une faute professionnelle car il est probable qu'il recommence
+   B) De comprendre les mécanismes d'erreur et les circonstances favorisant leur apparition
+   C) De rappeler régulièrement aux pilotes que dans leur métier le droit à l'erreur n'existe pas
+   D) D'obtenir plus de rigueur de la part des pilotes pour supprimer définitivement l'erreur
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q28 ; Performances humaines 36 Q (perfo-humaine) Q22
+
+95) Concernant les erreurs actives et les erreurs latentes, on peut dire que :
+   A) Les erreurs latentes ne concernent pas le pilotage, car le vol est un phénomène beaucoup trop dynamique
+   B) Les erreurs actives ne concernent pas l'aviation de transport car un professionnel ne commet pas d'erreurs actives
+   C) Une erreur est « latente » si ses conséquences ne se manifestent qu'à moyen ou long terme, elle est « active » si ses conséquences sont immédiates
+   D) Les pilotes commettent plus d'erreurs latentes que d'erreurs actives
+   ➜ Réponse : C
+   Source : Performances humaines 48 Q (performance-humaine-3) Q29 ; Performances humaines 36 Q (perfo-humaine) Q23
+
+96) Au sujet des mécanismes cognitifs des erreurs, on peut dire :
+   A) On peut distinguer les erreurs entre elles par le fait que l'opérateur avait ou non l'intention de les commettre
+   B) À un niveau d'action très machinal, toutes les erreurs résultent d'intentions de l'opérateur qui s'avèrent inadaptées à la situation
+   C) Un opérateur ne commet pratiquement plus d'erreur à partir du moment où il reste en permanence conscient de ses intentions
+   D) À un niveau d'action très machinal, toutes les erreurs sont des « ratés », c'est-à-dire des actions dont l'exécution dévie de l'intention générale de l'opérateur
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q30 ; Performances humaines 36 Q (perfo-humaine) Q24
+
+97) Il peut y avoir inadéquation entre le monde extérieur et le monde tel que nous le percevons. À ce sujet :
+   A) Il n'y a pas de différence significative entre erreur de perception et erreur de représentation
+   B) Les erreurs de représentation sont parmi les plus faciles à détecter et à corriger
+   C) Les illusions sensorielles n'ont pratiquement plus d'importance sur les avions modernes
+   D) Une erreur de perception peut provoquer une erreur de représentation, et réciproquement
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q31
+
+98) On peut avoir bien perçu une situation et pour autant décider une action dont les conséquences ne sont pas optimales :
+   A) Les erreurs de décision concernent les situations où le pilote a bien perçu la situation, connaît les solutions possibles, mais fait un mauvais choix
+   B) Les écarts par rapport aux normes établies sont de la responsabilité du commandant de bord et ne constituent en aucun cas des erreurs
+   C) Dans un cockpit, les déviations volontaires sont toujours décidées en connaissance de cause après que l'équipage en a établi et validé toutes les conséquences possibles
+   D) Pour un pilote, l'application stricte et rigoureuse de toutes les règles et normes en vigueur permet dans tous les cas de définir la bonne décision
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q32 ; Performances humaines 36 Q (perfo-humaine) Q25
+
+99) Il est possible d'augmenter la capacité de la mémoire de travail :
+   A) En groupant les informations de manière à limiter leur nombre à 7 groupes différents
+   B) En transférant immédiatement les informations dans la mémoire à long terme
+   C) En greffant les informations sur des données plus anciennes
+   ➜ Réponse : A
+   Remarque : Le regroupement des informations (« chunking ») augmente la capacité de la mémoire de travail (7 ± 2 éléments).
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q32
+
+100) Beaucoup d'informations que nous percevons sont « perdues » et ne sont pas prises en compte dans le processus de décision parce que :
+   A) Nous sommes distraits par le bruit
+   B) Notre capacité de traitement de l'information fonctionne en séquence et la mémoire de travail ne peut retenir que 7 informations pendant 10 à 20 secondes
+   C) Nous sommes déconcentrés
+   ➜ Réponse : B
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q33
+
+101) Lorsque la charge de travail augmente, les performances :
+   A) S'améliorent de façon continue
+   B) Se dégradent de façon continue
+   C) S'améliorent d'abord puis se dégradent ensuite, lorsque la charge de travail dépasse un certain seuil
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q34
+
+102) Le comportement basé sur l'habileté (skill-based behaviour) est celui qui met en œuvre :
+   A) Les automatismes et programmes moteurs acquis par l'apprentissage, l'entraînement et l'expérience
+   B) Les procédures apprises
+   C) Les connaissances et la capacité de raisonnement
+   ➜ Réponse : A
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q36
+
+103) La mémoire peut être classée en différents types, dont la mémoire :
+   A) Visuelle ou sélective
+   B) Exécutive ou décisionnelle
+   C) À court terme ou à long terme
+   D) De l'hémisphère gauche ou de l'hémisphère droit
+   ➜ Réponse : C
+   Source : QCM Facteurs humains (F. Cazaux) Q3
+
+104) L'information reste dans la mémoire à court terme
+   A) Environ 24 h
+   B) De 5 à 10 mn
+   C) Moins d'une seconde
+   D) Pendant environ 20 secondes
+   ➜ Réponse : C
+   ⚠ Remarque : Corrigé d'origine douteux : moins d'une seconde correspond à la mémoire sensorielle. La mémoire à court terme (de travail) retient l'information environ 10 à 20 secondes (proposition D).
+   Source : QCM 040 Facteurs humains (avec corrigé) Q9
+
+105) Notre compréhension la fiabilité humaine change
+   A) Les erreurs humaines sont maintenant considérées comme inhérentes à la fonction cognitive humaine et sont généralement inévitables
+   B) On pense qu'il sera possible d'éliminer les erreurs dans un futur proche
+   C) Les erreurs humaines peuvent être évitées. Il suffit simplement d'être vigilant et d'accroître ses connaissances
+   D) La vision individuelle de la sécurité a graduellement remplacé la vision systématique de la sécurité
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q12
+
+106) Chez un pilote, la mémoire à long terme est une composante essentielle de la connaissance et de l'expertise.
+   A) La récupération de l'information stockée en mémoire à long terme est immédiate et facile
+   B) Il est souhaitable de pré activer les connaissances stockées en mémoire à long terme pour en disposer au moment requis
+   C) La mémoire à long terme stocke les connaissances de manière temporaire
+   D) La capacité de la mémoire à long terme est limitée
+   ➜ Réponse : B
+   Source : QCM 040 Facteurs humains (avec corrigé) Q45
+
+107) Quels sont les différents moyens qui permettent une meilleur détection des erreurs ?
+      1) L'amélioration de l'interface homme machine
+      2) Le développement de systèmes pour vérifier la cohérence des situations
+      3) L'exécution conforme des procédures croisées redondantes par l'équipage
+      4) L'installation d'alarmes visuelles sur tous les systèmes
+   A) 3-4
+   B) 2-3-4
+   C) 1-2-3
+   D) 1-3
+   ➜ Réponse : D
+   Source : QCM 040 Facteurs humains (avec corrigé) Q47
+
+108) Quel est le principal effet négatif des attentes sur le mécanisme de la perception ?
+   A) Le domaine d'attention est élargi, conduisant alors à une incertitude pour ce qui concerne les décisions nécessaires
+   B) Elles conduisent toujours à des erreurs de routine
+   C) Les attentes conduisent souvent à focaliser son attention sur un aspect particulier, alors que d'autres possibilités sont négligées
+   D) Le mécanisme inconscient de l'attention conduit à se concentrer sur toute l'information pertinente
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q48
+
+
+##############################################################################
+#  STRESS, FATIGUE, SOMMEIL ET VIGILANCE
+##############################################################################
+
+109) On peut dire que le stress est :
+   A) Un mécanisme vital et naturel, propre à l'espèce humaine, et qui est une conséquence négative de son intelligence
+   B) Un mécanisme vital et naturel permettant l'adaptation chez tous les êtres vivants
+   C) Une maladie psychologique propre à certaines personnalités fragiles
+   D) Un phénomène psychique qui comporte généralement trois phases : un noyau, un censeur et un médiateur
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q19 ; Performances humaines 36 Q (perfo-humaine) Q17
+
+110) Une réaction de stress peut être déclenchée par :
+      1) Une personnalité fortement synergique
+      2) La perception par l'individu d'une inadéquation de ses compétences professionnelles à la situation
+      3) Une perturbation des besoins physiologiques de base par une agression extérieure
+      4) Un événement heureux de la vie quotidienne
+   La combinaison des affirmations exactes est :
+   A) 1-2-3
+   B) 2-3-4
+   C) 1-3-4
+   D) 1-2-4
+   ➜ Réponse : B
+   Remarque : Même un événement heureux peut déclencher une réaction de stress (toute demande d'adaptation).
+   Source : Performances humaines 48 Q (performance-humaine-3) Q20
+
+111) Une fois déclenchée, la réaction de stress obéit à un mécanisme :
+   A) Psychologique, facilement contrôlable par la volonté
+   B) Physiologique, faiblement contrôlable par la volonté
+   C) Psychologique, faiblement contrôlable par la volonté
+   D) Physiologique, facilement contrôlable par la volonté
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q21 ; Performances humaines 36 Q (perfo-humaine) Q18
+
+112) Lors de la réaction d'alarme :
+   A) Le niveau de mobilisation de l'organisme est d'abord abaissé puis augmente quand l'adrénaline prépare notre corps à l'action
+   B) Le niveau de mobilisation de l'organisme est supérieur à la normale et le cortisol prépare notre corps à l'action
+   C) Le niveau de mobilisation est normal, puis l'adrénaline prépare notre corps à l'action
+   D) Toutes les fonctions non directement opérationnelles sont accélérées sous l'effet de l'adrénaline
+   ➜ Réponse : A
+   Remarque : Phase d'alarme : choc (baisse de la mobilisation), puis contre-choc avec décharge d'adrénaline.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q22 ; Performances humaines 36 Q (perfo-humaine) Q19
+
+113) Lors de la phase de résistance :
+   A) Le niveau de mobilisation devient brutalement inférieur à la normale pour favoriser la durée de la résistance
+   B) Le cortisol aide à la transformation rapide des graisses en sucre pour maintenir le niveau de mobilisation
+   C) Le cortisol aide à la transformation rapide des graisses en sucre pour faciliter la récupération
+   D) L'adrénaline favorise la mémorisation des situations de stress, ce qui explique leur souvenir intense
+   ➜ Réponse : B
+   Remarque : Phase de résistance : le cortisol mobilise les réserves énergétiques (graisses en sucre) pour maintenir le niveau de mobilisation.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q23
+
+114) Le « break point » est :
+   A) Le point de rupture de la performance en fonction du niveau de stress, et il est différent pour chaque individu
+   B) Le point bas des ressources disponibles lors de la réaction d'alarme, point à partir duquel intervient le cortisol
+   C) Le moment de décharge de l'adrénaline dans le sang
+   D) Le moment, sensiblement identique pour tous les pilotes à situation égale, où le stress est surmonté
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q24
+
+115) Propositions relatives aux effets cognitifs du stress :
+      1) La pensée est réductrice, on émet très vite des hypothèses de plus en plus pauvres et rares
+      2) On se réfugie dans l'action à tout prix, avec des gestes précipités et répétés
+      3) L'attention se focalise sur un seul aspect du problème, même secondaire
+      4) Les acquis les plus anciens sont totalement oubliés au profit des acquis tout récents
+   La combinaison des affirmations exactes est :
+   A) 1-2-3
+   B) 2-3-4
+   C) 1-3-4
+   D) 1-2-4
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q25 ; Performances humaines 36 Q (perfo-humaine) Q20
+
+116) Pour prévenir le stress en vol, il faut :
+   A) Minimiser la gravité de la situation et se dire qu'il existe toujours un moyen de s'en sortir
+   B) Se préparer aux événements rares en anticipant les solutions dans les briefings
+   C) Éviter de faire part aux autres de ses sensations pour éviter la propagation de la panique
+   D) Limiter l'acquisition des connaissances au strict nécessaire
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q26
+
+117) En situation de stress, il faut :
+   A) Faire simple, revenir à l'essentiel, mais ne pas se cacher le danger
+   B) Minimiser la gravité de la situation, se persuader que tout ira bien, pour diminuer la panique et reprendre ses moyens
+   C) Travailler « chacun chez soi » pour diminuer la charge de travail, car on ne peut plus se permettre le luxe de tout vérifier dans une situation d'urgence
+   D) Laisser son subordonné prendre le commandement s'il est manifestement plus compétent vis-à-vis du problème particulier qui se pose
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q27 ; Performances humaines 36 Q (perfo-humaine) Q21
+
+118) Pour bien distinguer les notions de vigilance et d'attention, on peut dire :
+   A) La vigilance est l'application volontaire de l'esprit à un objet précis
+   B) On peut être attentif sans être vigilant, mais on ne peut pas être vigilant sans être attentif
+   C) Les extrêmes de la vigilance sont le sommeil paradoxal et l'éveil extrême
+   D) L'éveil est une condition nécessaire mais non suffisante de l'attention
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q41 ; Performances humaines 36 Q (perfo-humaine) Q33
+
+119) Le sommeil est un phénomène complexe, objet de nombreuses études. On admet généralement la conclusion suivante :
+   A) C'est pendant le sommeil paradoxal qu'a lieu la récupération physique
+   B) C'est pendant le sommeil profond que l'on rêve
+   C) Un cycle de sommeil ne comprend que du sommeil profond
+   D) Le sommeil paradoxal joue un rôle important dans la mémorisation
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q42 ; Performances humaines 36 Q (perfo-humaine) Q34
+
+120) Un stress important :
+   A) Augmente la vigilance et les capacités de gestion de l'attention
+   B) Diminue la vigilance et les capacités de gestion de l'attention
+   C) N'a pas d'effet sur l'attention, qui est un phénomène purement cognitif
+   D) Augmente la vigilance, au moins à court terme, mais gêne souvent l'utilisation efficace des ressources ainsi libérées
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q43
+
+121) Sur un vol long-courrier de nuit débutant vers 20 h (heure de synchronisation biologique des pilotes) :
+   A) La performance d'un pilote éveillé décroît sans cesse sous l'effet cumulé du rythme circadien et de la fatigue
+   B) Les effets circadiens et la fatigue se compensent pour faire de ce cas de figure l'un des rares cas de vol de nuit favorables
+   C) On ne peut rien affirmer sur la performance de l'équipage : tout dépend des caractéristiques individuelles et du décalage horaire
+   D) La performance d'un pilote éveillé décroît jusqu'à 4 heures du matin puis augmente ensuite
+   ➜ Réponse : A
+   Remarque : Entre 20 h et 4-5 h du matin, la baisse circadienne et la fatigue s'additionnent.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q44
+
+122) Parmi les causes de l'hypovigilance, on peut citer :
+      1) Une motivation trop élevée, associée à des objectifs de performance excessifs
+      2) Une situation de faible charge de travail, d'activité répétitive, de surveillance
+      3) Un environnement à stimulus faible
+      4) Une situation de déficit de sommeil ou de fatigue
+   La combinaison des affirmations exactes est :
+   A) 1-2-3
+   B) 2-3-4
+   C) 1-3-4
+   D) 1-2-4
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q45 ; Performances humaines 36 Q (perfo-humaine) Q35
+
+123) En vol, si l'on veut retarder l'endormissement, il faut :
+   A) Éclairer le cockpit, bouger, discuter
+   B) Augmenter la température ambiante
+   C) Pratiquer un sport intense avant le départ pour se stimuler
+   D) Ignorer sa fatigue
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q46 ; Performances humaines 36 Q (perfo-humaine) Q36
+
+124) L'hypovigilance peut se manifester par :
+      1) Une certaine lourdeur physique
+      2) Une préoccupation parasite, étrangère à l'action en cours
+      3) Une certaine lenteur dans les perceptions sensorielles
+      4) Une envie de communiquer, de plaisanter
+   La combinaison des affirmations exactes est :
+   A) 1-2-3
+   B) 2-3-4
+   C) 1-3-4
+   D) 1-2-4
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q47
+
+125) Pour maintenir un niveau de vigilance convenable dans un cockpit, surtout en long-courrier, il faut :
+   A) Si possible, désynchroniser l'activité des pilotes dès l'escale
+   B) Ne pas synchroniser ses repas avec l'heure locale
+   C) Ne jamais laisser un membre d'équipage dormir en vol
+   D) Ne pas bavarder, communiquer seulement au sujet de la conduite du vol
+   ➜ Réponse : A
+   Remarque : Décaler les périodes d'activité et de repos des pilotes évite qu'ils soient en hypovigilance en même temps.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q48
+
+126) Un état d'hypovigilance peut être dû :
+   A) À un excès de stress
+   B) À un manque de sommeil et à la fatigue
+   C) À la peur et à l'angoisse
+   ➜ Réponse : B
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q31
+
+127) Un niveau de stress trop élevé peut :
+   A) Améliorer les performances
+   B) Diminuer la vigilance et la motivation
+   C) Conduire à la panique et à la désorganisation dans les tâches à accomplir
+   ➜ Réponse : C
+   Source : Performances humaines 36 Q à 3 choix (perfo-humaine2) Q35
+
+128) Lors de la phase d'éveil d'un stress sévère :
+   A) Le champ de vision a tendance à s'élargir
+   B) Le cortisol diminue la vision du relief
+   C) Le champ de vision a tendance à se rétrécir
+   D) L'adrénaline améliore la vision du relief
+   ➜ Réponse : C
+   Remarque : Sous stress aigu, le champ visuel se rétrécit (vision « tunnel »).
+   Source : QCM Facteurs humains (F. Cazaux) Q1
+
+129) Un stress intense et prolongé entraîne :
+   A) Une augmentation du rythme cardiaque, des sueurs et de la fatigue
+   B) Une augmentation du rythme cardiaque et de la performance
+   C) Une diminution du rythme cardiaque et de la performance
+   D) Une diminution du rythme cardiaque, des sueurs et de la fatigue
+   ➜ Réponse : A
+   Source : QCM Facteurs humains (F. Cazaux) Q5
+
+130) La meilleure prévention contre le stress en vol consiste pour vous à :
+   A) Rester dans le domaine de votre savoir-faire, c'est-à-dire dans une situation que vous savez maîtriser
+   B) Laisser aller votre hyperactivité afin d'éviter toute contrariété
+   C) Éviter de vous suralimenter avant un vol
+   D) Vous concentrer sur le détail qui vous paraît le plus préoccupant
+   ➜ Réponse : A
+   Source : QCM Facteurs humains (F. Cazaux) Q6
+
+131) La phase de stress favorisant la mémorisation et la fixation des souvenirs est la phase :
+   A) De repos
+   B) De résistance
+   C) D'épuisement
+   D) D'alarme
+   ➜ Réponse : D
+   Source : QCM Facteurs humains (F. Cazaux) Q20
+
+132) Les programmes de gestion du stress portent habituellement sur :
+   A) La prévention et/ou la suppression du stress
+   B) La prévention du stress uniquement
+   C) L'utilisation de médicaments psychotropes
+   D) La suppression du stress uniquement
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q8
+
+133) La relation entre le niveau d'excitation du système nerveux et la performance en vol :
+   A) Est approximativement sinusoïdale
+   B) Est approximativement linéaire croissante
+   C) A approximativement la forme d'un U inversé
+   D) Est approximativement exponentielle
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q43
+
+
+##############################################################################
+#  DÉCISION, PERSONNALITÉ, COMMUNICATION ET TRAVAIL EN ÉQUIPAGE
+##############################################################################
+
+134) Laquelle des attitudes suivantes N'EST PAS une des 5 attitudes dangereuses ?
+   A) Macho
+   B) Anti-autorité
+   C) Impulsivité
+   D) Domination
+   ➜ Réponse : D
+   Remarque : Les 5 attitudes dangereuses : anti-autorité, impulsivité, invulnérabilité, macho, résignation.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q10
+
+135) La notion de confiance appliquée aux situations de vol :
+   A) N'a qu'une valeur personnelle et subjective, sans réelle application pratique
+   B) Est définie de façon pratique comme représentant l'intervalle de temps pendant lequel on accepte de ne pas surveiller un système ou un partenaire
+   C) Est une attitude qui doit disparaître des cockpits car elle peut s'avérer extrêmement dangereuse dans certaines situations
+   D) Est une notion de psychologie générale, sans rapport avec les activités de pilotage
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q17 ; Performances humaines 36 Q (perfo-humaine) Q15
+
+136) Retrouver l'affirmation FAUSSE parmi les affirmations suivantes concernant la personnalité :
+   A) La personnalité résulte exclusivement de l'hérédité
+   B) La personnalité résulte de l'éducation et des expériences vécues
+   C) Les attitudes spontanées sont le reflet de la personnalité
+   D) On peut changer assez facilement les personnalités, mais pas les attitudes
+   ➜ Réponse : D
+   Remarque : C'est l'inverse : on peut faire évoluer les attitudes, pas la personnalité. Telle qu'elle est rédigée, la proposition A (« exclusivement ») est elle aussi inexacte.
+   Source : Performances humaines 48 Q (performance-humaine-3) Q18 ; Performances humaines 36 Q (perfo-humaine) Q16
+
+137) La communication étudiée sous l'angle des facteurs humains concerne :
+   A) Les échanges radio avec l'ATC et les problèmes de phraséologie associés
+   B) Les problèmes de langue rencontrés à l'intérieur de l'équipage et avec l'ATC
+   C) La communication comme outil permettant la coordination des équipages
+   D) Les trois points cités ci-dessus
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q33 ; Performances humaines 36 Q (perfo-humaine) Q26
+
+138) La communication joue un rôle déterminant dans la coordination de l'équipage :
+      1) Le rôle de la communication est de permettre l'échange d'informations
+      2) La communication peut parfois seulement servir à s'assurer du maintien d'un canal d'écoute chez son interlocuteur
+      3) Une communication véhicule également des informations implicites
+      4) Le terme « communication » appliqué à un cockpit ne désigne que des échanges verbaux
+   La combinaison des affirmations exactes est :
+   A) 1-2-3
+   B) 2-3-4
+   C) 1-3-4
+   D) 1-2-4
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q34 ; Performances humaines 36 Q (perfo-humaine) Q27
+
+139) L'émission ou la réception d'un message se situe dans un contexte donné :
+      1) Le contexte doit être identique chez les deux interlocuteurs pour qu'ils puissent se comprendre
+      2) Le contexte est ce qui crée le sens du message
+      3) Un même message peut avoir autant de sens différents qu'il y a de contextes différents
+      4) Les capacités cognitives de l'homme lui permettent de suivre aisément deux conversations en même temps dans deux contextes très différents
+   La combinaison des affirmations exactes est :
+   A) 1-2-3
+   B) 2-3-4
+   C) 1-3-4
+   D) 1-2-4
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q35 ; Performances humaines 36 Q (perfo-humaine) Q28
+
+140) Les décisions en pilotage :
+   A) Ont une durée illimitée dès lors que le bon diagnostic a été réalisé
+   B) Ne correspondent ni à un acte machinal ni à la création d'une solution nouvelle
+   C) Sont toujours réversibles du fait de la dynamique de la situation
+   D) Correspondent à un acte automatique réglé par les informations reçues
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q36 ; Performances humaines 36 Q (perfo-humaine) Q29
+
+141) Le jugement est défini comme :
+   A) L'évaluation qualitative du résultat final d'une décision et, par extension, une appréciation de la décision elle-même
+   B) Une notion élargie du processus de décision, qui permet de mettre en valeur le lien existant entre le diagnostic de la situation, la décision proprement dite et l'exécution de la décision
+   C) L'activité mentale spécifique qui permet de faire l'inventaire des solutions réalisables et de celles qui ne le sont pas
+   D) Une notion subjective, tout à fait indépendante de celle de décision : il ne devrait jamais y avoir de jugement dans un cockpit
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q37 ; Performances humaines 36 Q (perfo-humaine) Q30
+
+142) Lors d'une prise de décision, le pilote est confronté à deux types de risques :
+   A) Le risque externe est le risque qui n'a pas de lien avec une décision prise, et sur lequel on ne peut rien
+   B) Le risque interne mesure le risque d'échec dans la mise en œuvre d'une décision, par manque de savoir-faire de l'opérateur ou par manque de temps pour l'appliquer
+   C) Les pilotes prennent toujours leurs décisions à partir de l'évaluation des risques externes
+   D) Les risques internes et externes sont les risques objectifs qui n'interviennent pas dans le processus de prise de décision
+   ➜ Réponse : B
+   Source : Performances humaines 48 Q (performance-humaine-3) Q38
+
+143) La pression du temps :
+   A) Diminue les risques internes car les biais de décision n'ont plus le temps d'agir
+   B) Diminue les risques externes car une décision rapide est bien adaptée à une situation dynamique
+   C) Améliore généralement la qualité des décisions en évitant les hésitations et les vagabondages de l'esprit
+   D) Rend encore plus nécessaires une bonne préparation et des briefings adaptés pour réduire les risques de mauvaise décision
+   ➜ Réponse : D
+   Source : Performances humaines 48 Q (performance-humaine-3) Q39 ; Performances humaines 36 Q (perfo-humaine) Q31
+
+144) Un certain nombre de facteurs sont susceptibles d'influencer la prise de décision. On peut dire :
+      1) Le stress réduit la capacité à prendre en compte un nombre d'informations suffisant pour prendre une bonne décision
+      2) La fatigue conduit à négliger les informations contradictoires à une décision prise
+      3) La personnalité d'un pilote est un facteur susceptible d'influencer la qualité de ses décisions
+      4) Une décision prise par un pilote seul à bord est exactement de même nature que celle prise au sein d'un équipage
+   La combinaison des affirmations exactes est :
+   A) 1-2-3
+   B) 2-3-4
+   C) 1-3-4
+   D) 1-2-4
+   ➜ Réponse : A
+   Source : Performances humaines 48 Q (performance-humaine-3) Q40 ; Performances humaines 36 Q (perfo-humaine) Q32
+
+145) L'analyse des risques doit intervenir entre :
+   A) La perception des informations et l'évaluation des différentes options
+   B) La décision et l'évaluation des différentes options
+   C) L'évaluation des différentes options et la décision
+   D) L'évaluation des différentes options et la perception des informations
+   ➜ Réponse : C
+   Source : QCM Facteurs humains (F. Cazaux) Q11
+
+146) Pour une prise de décision, le pilote qui a tendance à avoir un comportement du type « vous allez voir ce que je sais faire ! » est catalogué dans le genre :
+   A) Machiste
+   B) Résigné
+   C) Anti-autoritaire
+   D) Impulsif
+   ➜ Réponse : A
+   Source : QCM Facteurs humains (F. Cazaux) Q19
+
+147) Parmi les affirmations suivantes sur la piste de décision, laquelle est correcte ?
+   A) Décider signifie imposer son point de vue
+   B) Décider signifie être capable d'inventer des solutions originales
+   C) Décider signifie appliquer une procédure automatique
+   D) Décider signifie choisir entre plusieurs options
+   ➜ Réponse : D
+   Source : QCM 040 Facteurs humains (avec corrigé) Q6
+
+148) Une ambition très importante et le besoin de réalisation de soi :
+   A) Améliorent le processus permettant de faire face à des échecs personnels
+   B) Favorisent toujours le travail en équipe
+   C) Perturbent le climat de coopération
+   D) Permettent de remplir les conditions de la résistance au stress
+   ➜ Réponse : C
+   Source : QCM 040 Facteurs humains (avec corrigé) Q10
+
+149) Pendant le travail de préparation du cockpit, le CDB remarque que son copilote est plutôt inexpérimenté et manque d'assurance d'une part, est très motivé d'autre part. Quel type de comportement de leadership sera très probablement approprié ?
+   A) Le commandant laisse le copilote piloter et l'encourage franchement à demander l'aide dont il a besoin
+   B) Le commandant laisse le copilote piloter et lui donne des instructions détaillées sur ce qu'il faut faire
+   C) Le commandant laisse le copilote piloter et observe son comportement sans aucun commentaire
+   D) Le commandant pilote lui-même sur la première étape et explique chaque action au copilote afin de le maintenir informé de ses décisions
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q11
+
+150) Laquelle des capacités suivantes n'améliorera pas l'efficacité de la prise de décision dans le cockpit ?
+   A) Capacité de persuader les autres de suivre son propre point de vue
+   B) Capacité à chercher et à examiner toutes les informations disponibles concernant une situation
+   C) Capacité à anticiper et définir d'autres cours de l'action
+   D) Habileté de communication et compétence dans les relations sociales
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q44
+
+151) Parmi les affirmations suivantes sur la communication, laquelle est valable ?
+   A) Communiquer de manière professionnelle signifie utiliser un langage restreint et spécifique, conçu pour minimiser les incompréhensions
+   B) Communiquer de manière professionnelle signifie échanger aussi peu d'information que possible
+   C) La communication doit avoir priorité sur toutes les autres activités en vol dans toutes les circonstances
+   D) La syntaxe de la communication est importante pour son succès. Seuls les mots prononcés sont importants
+   ➜ Réponse : A
+   Source : QCM 040 Facteurs humains (avec corrigé) Q46

@@ -1,1 +1,93 @@
 @import "tailwindcss";
+
+/* ────────────────────────────────────────────────────────────────
+   Palette et typographie
+   ──────────────────────────────────────────────────────────────── */
+
+@theme {
+  /* Couleurs de la charte */
+  --color-turquoise: #5ec8cb;
+  --color-sun: #fbc15e;
+  --color-orange: #f7923a;
+  --color-coral: #e8604c;
+  --color-navy: #14507a;
+  --color-sky: #3ba8de;
+
+  /* Neutres */
+  --color-canvas: #f5f6f7;
+  --color-ink: #1b2733;
+  --color-muted: #6b7a89;
+  --color-line: #e6e9ec;
+
+  /* Rayons */
+  --radius-card: 20px;
+
+  /* Typographie */
+  --font-sans: "Open Sans", "Lato", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Chiffres fins et larges : grosses valeurs, chronomètre, scores */
+  .numeral {
+    font-weight: 300;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+    line-height: 0.95;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-turquoise);
+    outline-offset: 2px;
+  }
+
+  /* Barres de défilement discrètes */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #cdd4da transparent;
+  }
+}
+
+@layer utilities {
+  /* Ombre très douce des blocs */
+  .shadow-soft {
+    box-shadow:
+      0 1px 2px rgba(20, 40, 60, 0.04),
+      0 8px 24px rgba(20, 40, 60, 0.06);
+  }
+
+  .shadow-soft-lg {
+    box-shadow:
+      0 1px 3px rgba(20, 40, 60, 0.05),
+      0 16px 40px rgba(20, 40, 60, 0.09);
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.25s ease-out both;
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
