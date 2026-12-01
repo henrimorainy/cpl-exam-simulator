@@ -1,5 +1,8 @@
 generator client {
-  provider = "prisma-client-js"
+  provider      = "prisma-client-js"
+  // Cible utilisée en production (Linux/Docker). En développement,
+  // le driver adapter libSQL est prioritaire (voir src/lib/prisma.ts).
+  binaryTargets = ["native", "debian-openssl-3.0.x", "windows"]
 }
 
 datasource db {
