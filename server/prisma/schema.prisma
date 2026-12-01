@@ -23,22 +23,28 @@ model User {
   sessions ExamSession[]
 }
 
-// ─────────────── MATIÈRES ───────────────
+// ─────────────── PROGRAMME / MATIÈRES ───────────────
 
+/// Matière du programme théorique (ex: NAV, IDB, FH).
+/// Peut être évaluée seule ("une matière = une épreuve") ou regroupée
+/// avec d'autres matières dans une ExamPaper.
 model Subject {
   id              Int     @id @default(autoincrement())
   code            String  @unique // NAV, IDB, FH...
   name            String
-  questionCount   Int
-  durationMinutes Int
-  passThreshold   Int     @default(70)
+  questionCount   Int // nombre de questions utilisées par défaut dans une épreuve
+  durationMinutes Int // durée par défaut allouée à la matière
+  passThreshold   Int     @default(75) // % de réussite (norme ICAO/EASA : 75 % par matière)
   displayOrder    Int
   isActive        Boolean @default(true)
 
-  topics    Topic[]
-  quotas    SubjectTopicQuota[]
-  questions Question[]
-  sessions  ExamSession[]
+  topics        Topic[]
+  quotas        SubjectTopicQuota[]
+  questions     Question[]
+  paperItems    ExamPaperSubject[]
+  subjectResults SessionSubjectResult[]
+
+  @@index([isActive, displayOrder])
 }
 
 model Topic {
@@ -54,6 +60,8 @@ model Topic {
   @@unique([subjectId, code])
 }
 
+/// Quota de questions par chapitre dans une matière : garantit que le tirage
+/// respecte la répartition officielle du programme.
 model SubjectTopicQuota {
   id            Int @id @default(autoincrement())
   subjectId     Int
@@ -64,6 +72,52 @@ model SubjectTopicQuota {
   topic   Topic   @relation(fields: [topicId], references: [id], onDelete: Cascade)
 
   @@unique([subjectId, topicId])
+}
+
+// ─────────────── ÉPREUVES (MONO-MATIÈRE OU GROUPÉE) ───────────────
+
+/// Épreuve = une ou plusieurs matières passées en une seule session.
+///
+///  • Épreuve simple  : 1 seule matière  → format "une matière = une épreuve" (EASA / ATPL).
+///  • Épreuve groupée : N matières       → format groupé (ex: Réglementation + Facteurs
+///    humains + Météo + Communications sous un même seuil, comme l'épreuve commune du PPL).
+///
+/// Une matière peut appartenir à plusieurs épreuves (épreuve officielle + entraînement
+/// ciblé) : les quotas de questions par matière sont donc portés par ExamPaperSubject.
+model ExamPaper {
+  id              Int      @id @default(autoincrement())
+  code            String   @unique // ex: "NAV-SEUL", "EPREUVE-A", "COMMUNE-PPL"
+  name            String
+  description     String?
+  durationMinutes Int // durée de l'épreuve complète
+  displayOrder    Int      @default(0)
+  isActive        Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  subjects ExamPaperSubject[]
+  sessions ExamSession[]
+
+  @@index([isActive, displayOrder])
+}
+
+/// Composition d'une épreuve : quelles matières, dans quel ordre,
+/// combien de questions chacune, et avec quel seuil individuel (optionnel).
+model ExamPaperSubject {
+  id            Int  @id @default(autoincrement())
+  paperId       Int
+  subjectId     Int
+  questionCount Int // surcharge du Subject.questionCount pour cette épreuve
+  displayOrder  Int // ordre de passage prévu
+  /// Seuil de réussite spécifique à cette matière DANS cette épreuve.
+  /// null = le seuil de la session s'applique.
+  passThreshold Int?
+
+  paper   ExamPaper @relation(fields: [paperId], references: [id], onDelete: Cascade)
+  subject Subject   @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+
+  @@unique([paperId, subjectId])
+  @@index([paperId, displayOrder])
 }
 
 // ─────────────── BANQUE DE QUESTIONS ───────────────
@@ -89,43 +143,55 @@ model Question {
   sessionQuestions SessionQuestion[]
 
   @@index([subjectId, isActive])
+  @@index([topicId, isActive])
 }
 
-// ─────────────── ÉPREUVES ───────────────
+// ─────────────── SESSIONS D'EXAMEN ───────────────
 
 model ExamSession {
-  id           String    @id @default(uuid())
-  userId       String
-  subjectId    Int
+  id      String @id @default(uuid())
+  userId  String
+  paperId Int? // épreuve passée (mono-matière ou groupée)
+
+  /// GLOBAL      = le seuil s'applique à la moyenne pondérée de toutes les matières.
+  /// PER_SUBJECT = le seuil s'applique à chaque matière (norme CPL : 75 % dans chaque matière).
+  /// Si l'épreuve ne contient qu'une seule matière, les deux modes sont équivalents.
+  thresholdMode String @default("PER_SUBJECT") // GLOBAL | PER_SUBJECT
+
   startedAt    DateTime  @default(now())
   endsAt       DateTime
   finishedAt   DateTime?
   status       String    @default("IN_PROGRESS") // IN_PROGRESS | FINISHED | ABANDONED
   finishReason String? // USER | TIMEOUT | ABANDON
 
-  // Copie figée au démarrage
+  // Copie figée au démarrage (les anciennes sessions restent valides si
+  // l'épreuve est modifiée ensuite)
   totalQuestions  Int
   durationMinutes Int
-  passThreshold   Int
+  /// Seuil de réussite effectif de la session, en %. Modifiable au cas par cas
+  /// (entraînement à 50 %, simulation officielle à 75 %...). Défaut : 75.
+  passThreshold Int @default(75)
 
   // Résultat (vide tant que non terminée, et vide si abandon)
   score      Int?
   percentage Float?
   passed     Boolean?
 
-  user      User              @relation(fields: [userId], references: [id])
-  subject   Subject           @relation(fields: [subjectId], references: [id])
-  questions SessionQuestion[]
+  user  User       @relation(fields: [userId], references: [id])
+  paper ExamPaper? @relation(fields: [paperId], references: [id])
+
+  questions      SessionQuestion[]
+  subjectResults SessionSubjectResult[]
 
   @@index([userId, status])
-  @@index([userId, subjectId])
+  @@index([userId, paperId])
 }
 
 model SessionQuestion {
   id              Int       @id @default(autoincrement())
   sessionId       String
   questionId      String
-  position        Int // 1 à N
+  position        Int // 1 à N (ordre imposé de l'épreuve)
   optionOrder     String // ex: "CADB"
   state           String    @default("NOT_VISITED") // NOT_VISITED | OPENED | LOCKED
   selectedDisplay String? // A | B | C | D (lettre affichée au candidat)
@@ -138,4 +204,25 @@ model SessionQuestion {
 
   @@unique([sessionId, position])
   @@unique([sessionId, questionId])
+}
+
+/// Résultat détaillé par matière, calculé à la fin de la session.
+/// Indispensable pour les épreuves groupées : on sait quelle matière est
+/// validée et laquelle est à repasser (une matière repassée = une session dédiée,
+/// on ne repasse pas les matières déjà réussies).
+model SessionSubjectResult {
+  id            Int @id @default(autoincrement())
+  sessionId     String
+  subjectId     Int
+  questionCount Int
+  correctCount  Int
+  percentage    Float
+  passThreshold Int // seuil réellement appliqué à cette matière
+  passed        Boolean
+
+  session ExamSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  subject Subject     @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+
+  @@unique([sessionId, subjectId])
+  @@index([subjectId, passed])
 }
