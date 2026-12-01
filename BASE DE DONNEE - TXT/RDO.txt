@@ -1,0 +1,1873 @@
+==============================================================================
+  RADIONAVIGATION (RDO, 062) — RECUEIL DE QCM NETTOYÉ ET CORRIGÉ
+==============================================================================
+
+  208 questions uniques classées par thème, avec la réponse sous chaque question.
+  Recueil obtenu à partir de 3 documents d'origine (282 questions, dont 74 doublons fusionnés) :
+    - Exercices RDO (janvier 2026) (39 Q)
+    - Exercices RDO 2025 (mai/juin 2025) (181 Q)
+    - Exercices VOR-DME-ILS (62 Q)
+  Aucun des documents n'avait de corrigé, hormis trois questions à figure dont la réponse était
+  indiquée (« La réponse est D », « reponse B », « La réponse est C ») : toutes les autres réponses
+  ont été établies et vérifiées (calculs et justifications en remarque). Texte remis en forme :
+  propositions reconstituées et ramenées à A/B/C/D, fautes de saisie, de traduction et d'OCR corrigées.
+
+  Légende :
+    ➜ Réponse     : la bonne réponse
+    Remarque      : explication, précision ou calcul
+    ⚠            : question défectueuse (figure manquante, énoncé ambigu) ou réponse discutable
+    Source        : document(s) d'origine et numéro de la question (doublons fusionnés)
+
+  SOMMAIRE
+    GÉNÉRALITÉS : ONDES, PROPAGATION, ANTENNES, MODULATION
+        Q1 à Q11 (11 questions)
+    RADIOGONIOMÉTRIE VHF (VDF)
+        Q12 à Q20 (9 questions)
+    NDB / ADF
+        Q21 à Q43 (23 questions)
+    VOR (RADIALES, OBS/CDI, HSI, RMI)
+        Q44 à Q80 (37 questions)
+    DME
+        Q81 à Q113 (33 questions)
+    ILS ET RADIOBORNES
+        Q114 à Q155 (42 questions)
+    RADAR PRIMAIRE, RADAR SECONDAIRE (SSR/TRANSPONDEUR), RADAR MÉTÉO DE BORD
+        Q156 à Q179 (24 questions)
+    NAVIGATION DE SURFACE (RNAV)
+        Q180 à Q191 (12 questions)
+    GNSS / GPS NAVSTAR
+        Q192 à Q208 (17 questions)
+
+
+##############################################################################
+#  GÉNÉRALITÉS : ONDES, PROPAGATION, ANTENNES, MODULATION
+##############################################################################
+
+1) Dans la bande de fréquence MF :
+   A) Les ondes de ciel sont traversées la nuit par la couche D
+   B) Les ondes de ciel sont plus fréquentes la nuit que le jour
+   C) Une réception raisonnable est limitée à la portée visuelle
+   D) Les ondes de ciel sont plus fréquentes de jour que de nuit
+   ➜ Réponse : B
+   Remarque : En MF, l'onde de ciel est absorbée de jour par la couche D ; la nuit, la couche D disparaît et l'onde se réfléchit sur les couches E/F (effet de nuit).
+   Source : Exercices RDO (janvier 2026) Q1 ; Exercices RDO 2025 (mai/juin 2025) Q1
+
+2) La fréquence qui correspond à une longueur d'onde de 12 mm est :
+   A) 25 MHz
+   B) 2,5 MHz
+   C) 25 GHz
+   D) 2,5 GHz
+   ➜ Réponse : C
+   Remarque : f = c / λ = 3·10⁸ / 0,012 = 25·10⁹ Hz = 25 GHz.
+   Source : Exercices RDO (janvier 2026) Q2 ; Exercices RDO 2025 (mai/juin 2025) Q2
+
+3) La diffraction d'un signal RF est un déplacement de son chemin de propagation dû à :
+   A) Réflexion de la surface
+   B) Passage sur ou à travers des milieux de permittivité différente
+   C) Franchissement d'obstacles de dimensions proches de la longueur d'onde
+   D) Traversant les régions ionisées de la haute atmosphère
+   ➜ Réponse : C
+   Source : Exercices RDO (janvier 2026) Q3 ; Exercices RDO 2025 (mai/juin 2025) Q4
+
+4) Dans un signal modulé en amplitude, l'amplitude de l'onde porteuse va :
+   A) Varier en fonction de la fréquence du signal modulant
+   B) Varier en fonction de la phase du signal modulant
+   C) Rester constante, et la fréquence variera en fonction de l'amplitude du signal modulant
+   D) Varier en fonction de l'amplitude du signal modulant
+   ➜ Réponse : D
+   Source : Exercices RDO (janvier 2026) Q4 ; Exercices RDO 2025 (mai/juin 2025) Q5
+
+5) Les caractéristiques d'émission A3E décrivent :
+   A) VOR
+   B) ILS
+   C) Communications HF
+   D) Communications VHF
+   ➜ Réponse : D
+   Remarque : A3E : modulation d'amplitude double bande latérale, téléphonie (communications VHF).
+   Source : Exercices RDO (janvier 2026) Q5 ; Exercices RDO 2025 (mai/juin 2025) Q6
+
+6) Autour d'une antenne émettrice rayonnante se trouve :
+   A) Un champ électrique
+   B) Un champ électrique et magnétique
+   C) Un champ d'ionisation égale
+   D) Un champ magnétique
+   ➜ Réponse : B
+   Source : Exercices RDO (janvier 2026) Q6 ; Exercices RDO 2025 (mai/juin 2025) Q7
+
+7) Un signal polarisé horizontalement serait mieux reçu par une antenne qui est :
+   A) Horizontale
+   B) Horizontale ou verticale
+   C) Verticale
+   D) Le plan de l'antenne n'a pas d'importance
+   ➜ Réponse : A
+   Source : Exercices RDO (janvier 2026) Q7 ; Exercices RDO 2025 (mai/juin 2025) Q8
+
+8) La longueur totale d'un dipôle demi-onde conçu pour fonctionner sur 100 MHz serait :
+   A) 1,5 m
+   B) 285 cm
+   C) 142,5 cm
+   D) 0,95 m
+   ➜ Réponse : A
+   Remarque : λ = 300 / 100 = 3 m, donc λ/2 = 1,5 m (valeur théorique). En pratique, avec le coefficient de raccourcissement d'environ 0,95, on obtient 142,5 cm (proposition C), réponse que certains corrigés retiennent.
+   Source : Exercices RDO (janvier 2026) Q8 ; Exercices RDO 2025 (mai/juin 2025) Q9
+
+9) Pour qu'un réflecteur parabolique fasse un faisceau étroit :
+   A) L'antenne doit tourner à grande vitesse
+   B) La puissance de l'émetteur doit être répartie uniformément sur l'antenne
+   C) Le diamètre doit être grand par rapport à la longueur d'onde
+   D) Le diamètre de l'antenne n'a qu'une importance mineure
+   ➜ Réponse : C
+   Source : Exercices RDO (janvier 2026) Q9 ; Exercices RDO 2025 (mai/juin 2025) Q10
+
+10) Un signal radio modulé d'une manière décrite comme A3E est susceptible d'être utilisé pour :
+   A) Un système radar à impulsions
+   B) Télégraphie HF
+   C) Radionavigation LF/MF (NDB)
+   D) Communication vocale VHF
+   ➜ Réponse : D
+   Source : Exercices RDO (janvier 2026) Q10 ; Exercices RDO 2025 (mai/juin 2025) Q11
+
+11) La bande MF s'étend de :
+   A) 100 à 1000 kHz
+   B) 30 à 300 kHz
+   C) 300 à 3000 kHz
+   D) 3 à 30 kHz
+   ➜ Réponse : C
+   Source : Exercices RDO (janvier 2026) Q15 ; Exercices RDO 2025 (mai/juin 2025) Q3
+
+
+##############################################################################
+#  RADIOGONIOMÉTRIE VHF (VDF)
+##############################################################################
+
+12) Des portées anormalement longues peuvent être observées sur les canaux VDF, causées par :
+   A) Intermodulation avec des signaux sur des fréquences proches de celle utilisée par la station VDF
+   B) Super réfraction des signaux dans l'atmosphère
+   C) La station VDF utilisant une station relais pour la communication avec l'avion
+   D) Antennes VDF efficaces
+   ➜ Réponse : B
+   Source : Exercices RDO (janvier 2026) Q11 ; Exercices RDO 2025 (mai/juin 2025) Q14
+
+13) La portée à laquelle vous pouvez obtenir un relèvement VDF peut être influencée par :
+   A) Intensité de l'ionisation
+   B) Heure de la journée
+   C) Altitude de l'avion
+   D) Type de surface
+   ➜ Réponse : C
+   Source : Exercices RDO (janvier 2026) Q12 ; Exercices RDO 2025 (mai/juin 2025) Q15
+
+14) Un pilote souhaite obtenir le relèvement magnétique de son avion auprès d'une station VDF. Lequel des termes suivants utiliserait-il ?
+   A) QDR
+   B) QDM
+   C) QTE
+   D) QGH
+   ➜ Réponse : A
+   Remarque : Relèvement magnétique de l'avion depuis la station = QDR (QDM = route magnétique vers la station, QTE = relèvement vrai).
+   Source : Exercices RDO (janvier 2026) Q13 ; Exercices RDO 2025 (mai/juin 2025) Q16
+
+15) Quelle est la portée maximale à laquelle une station VDF à 325 pieds peut fournir un service à un avion au FL080 ?
+   A) 91 nm
+   B) 132 nm
+   C) 107 nm
+   D) 114 nm
+   ➜ Réponse : B
+   Remarque : Portée = 1,23 × (√325 + √8000) = 1,23 × (18,0 + 89,4) ≈ 132 NM.
+   Source : Exercices RDO (janvier 2026) Q14 ; Exercices RDO 2025 (mai/juin 2025) Q17
+
+16) VDF mesure le relèvement de l'avion avec :
+   A) La référence au relèvement relatif de l'avion
+   B) La référence au nord vrai et magnétique à la station
+   C) La référence au nord vrai et magnétique à l'avion
+   D) La référence au nord magnétique à l'avion
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q12
+
+17) Quel équipement de bord, le cas échéant, doit être installé pour qu'une descente VDF puisse être effectuée ?
+   A) VOR/DME
+   B) Radio VHF
+   C) Aucun
+   D) VOR
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q13
+
+18) L'équipement de bord minimum requis pour le fonctionnement d'un radiogoniomètre VHF est un :
+   A) Émetteur-récepteur VHF fonctionnant dans la gamme 118 MHz à 136 MHz
+   B) Boussole VHF fonctionnant dans la gamme 200 kHz à 1750 kHz
+   C) Tube à rayons cathodiques
+   D) Récepteur VHF fonctionnant dans la bande 118 MHz à 136 MHz
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q18
+
+19) La portée du VDF dépend de :
+      1) Volume des voix des pilotes
+      2) Puissance des émetteurs de bord et au sol
+      3) Puissance de la voix pilote lors de la transmission
+      4) Altitude de l'avion et élévation de l'émetteur au sol
+   A) 2 et 4
+   B) 2
+   C) 1
+   D) 3 et 4
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q19
+
+20) Quel est le niveau minimum qu'un aéronef, à une portée de 112 NM, doit voler pour contacter la tour pour un relèvement VDF depuis un aéroport situé à 144 ft au-dessus de MSL ?
+   A) FL 100
+   B) FL 60
+   C) FL 90
+   D) FL 100
+   ➜ Réponse : C
+   Remarque : 112 = 1,23 × (√144 + √h), d'où √h ≈ 79 et h ≈ 6 250 ft. Le FL60 est insuffisant (portée ≈ 110 NM) ; le premier niveau suffisant proposé est le FL90 (les propositions A et D sont identiques).
+   Source : Exercices RDO 2025 (mai/juin 2025) Q20
+
+
+##############################################################################
+#  NDB / ADF
+##############################################################################
+
+21) Un avion au cap magnétique 040° a une lecture ADF de 060° Relatif. La variation de cap à prendre pour intercepter la route 120 en direction du NDB à 50° est :
+   A) 030° à droite
+   B) 020° à droite
+   C) 050° à Droite
+   D) 040° à droite
+   ➜ Réponse : A
+   Remarque : QDM = 040 + 060 = 100°. La route 120° vers la station est à gauche : cap d'interception = 120 − 50 = 070°, soit 030° à droite.
+   Source : Exercices RDO (janvier 2026) Q16
+
+22) L'interrupteur BFO sur le récepteur ADF sert à :
+   A) Rendre le signal audible
+   B) Améliorer la force du signal reçu
+   C) Couper le bruit statique
+   D) Atténuer le signal reçu
+   ➜ Réponse : A
+   Source : Exercices RDO (janvier 2026) Q17 ; Exercices RDO 2025 (mai/juin 2025) Q24
+
+23) En ce qui concerne les types de NDB suivants, quelles déclarations sont correctes ?
+   A) Le locator a une puissance de 5000 W, une portée de 50 nm et sont NON - A1A
+   B) Le locator a une puissance de 5000 W, une portée de 50 nm et sont NON - A2A
+   C) Le locator a une puissance de 15 W, une portée de 10 à 25 nm et sont NON - A2A
+   D) Le locator a une puissance de 200 W, une portée de 50 nm et sont NON - A2A
+   ➜ Réponse : C
+   Source : Exercices RDO (janvier 2026) Q18 ; Exercices RDO 2025 (mai/juin 2025) Q25
+
+24) Un aéronef cap magnétique 130° a une lecture ADF de 190° relatif. Le cap magnétique à prendre pour intercepter la route de 170° en provenance du NDB à 30º est :
+   A) 220°
+   B) 200°
+   C) 190°
+   D) 210°
+   ➜ Réponse : B
+   Remarque : QDM = 130 + 190 = 320°, donc QDR 140°. La radiale 170° est à droite (route sud) : cap = 170 + 30 = 200°.
+   Source : Exercices RDO (janvier 2026) Q19
+
+25) Un aéronef maintient sa trajectoire en provenance d'un NDB avec un relèvement relatif constant de 184°. Pour revenir à la NDB, le relèvement relatif à maintenir est le suivant :
+   A) 004°
+   B) 000°
+   C) 356°
+   D) 184°
+   ➜ Réponse : C
+   Remarque : En éloignement, RB 184° : dérive de 4° à droite. Au retour, la dérive s'inverse (4° à gauche) : il faut se corriger de 4° à droite, donc la station est au relèvement relatif 356°.
+   Source : Exercices RDO (janvier 2026) Q20 ; Exercices RDO 2025 (mai/juin 2025) Q26
+
+26) La couche D de l'ionosphère affecte la précision des relèvements NDB :
+   A) De nuit seulement
+   B) De jour comme de nuit
+   C) Jamais
+   D) De jour
+   ➜ Réponse : C
+   Remarque : La couche D absorbe l'onde de ciel le jour (elle supprime l'effet de nuit) ; l'erreur de nuit vient des réflexions sur la couche E, pas de la couche D.
+   Source : Exercices RDO (janvier 2026) Q21 ; Exercices RDO 2025 (mai/juin 2025) Q27
+
+27) Un aéronef cap magnétique 040° a une lecture ADF de 060°. La méthode relative consiste à intercepter la trajectoire de 120° (M) en rapprochement d'un NDB à 50°. Le relèvement relatif du NDB qui confirme l'interception de la trajectoire est le suivant :
+   A) 080°
+   B) 060°
+   C) 050°
+   D) 070°
+   ➜ Réponse : C
+   Remarque : Cap d'interception 070°. La route est interceptée quand QDM = 120°, soit un relèvement relatif de 120 − 070 = 050°.
+   Source : Exercices RDO (janvier 2026) Q22
+
+28) Le VOR et l'ADF d'un avion sont correctement réglés et identifiés. Les indications des deux sont indiquées sur le RMI ci-dessous. Laquelle des affirmations suivantes est correcte :
+   A) L'aéronef se trouve au cap 033° (M), se trouve sur le radial de 310° et se dirige à 050° (M) du NDB
+   B) L'aéronef se trouve au cap 330° (M), se trouve sur le radial de 140° et se dirige à 230° (M) du NDB
+   C) L'aéronef se trouve au cap 330° (M), se trouve sur la radiale de 310° et se dirige à 050° (M) du NDB
+   D) L'aéronef se trouve au cap 330° (M), se trouve sur la radiale de 140° et se dirige à 050° (M) du NDB
+   ➜ Réponse : D
+   ⚠ Remarque : Figure RMI absente. Réponse D retenue par recoupement des propositions (cap 330°, radiale 140°, QDM 050°) ; à vérifier sur la figure.
+   Source : Exercices RDO (janvier 2026) Q23 ; Exercices RDO 2025 (mai/juin 2025) Q28
+
+29) Un ADF utilise une antenne cadre de réception pour :
+   A) Résoudre les repères ambigus
+   B) Transmettre l'identification de la balise
+   C) Déterminer la position nulle
+   D) Détecter le signal de test du récepteur
+   ➜ Réponse : C
+   Remarque : L'antenne cadre sert à trouver la position du minimum (nul) ; l'antenne de lever de doute lève l'ambiguïté de 180°.
+   Source : Exercices RDO (janvier 2026) Q24 ; Exercices RDO 2025 (mai/juin 2025) Q29
+
+30) Un avion au-dessus de la mer reçoit un signal d'un NDB à 50 NM de la côte et un autre d'un NDB à 20 NM de la côte. Laquelle des affirmations suivantes est la plus correcte ?
+   A) Les informations de relèvement de la balise à 20 milles marins à l'intérieur des terres seraient les plus correctes
+   B) Les informations de relèvement des relèvements relatifs de 360° et 180° seraient les plus correctes
+   C) Les informations de relèvement de la balise à 50 nm à l'intérieur des terres seraient les plus correctes
+   D) Les informations de relèvement des relèvements relatifs de 90° et de 270° seraient les plus correctes
+   ➜ Réponse : A
+   Remarque : La réfraction côtière est d'autant plus faible que la balise est proche de la côte.
+   Source : Exercices RDO (janvier 2026) Q25 ; Exercices RDO 2025 (mai/juin 2025) Q30
+
+31) Le BFO :
+   A) Est utilisé pour déterminer l'intensité du signal d'un NDB
+   B) Crée l'identifiant audio d'un NDB
+   C) Est utilisé pour rendre audible l'identité d'un NDB A2A
+   D) Est utilisé pour rendre audible l'identité d'un NDB A1A
+   ➜ Réponse : D
+   Source : Exercices RDO (janvier 2026) Q26 ; Exercices RDO 2025 (mai/juin 2025) Q31
+
+32) Lequel des éléments suivants est susceptible d'avoir le plus grand effet sur la précision de l'ADF ?
+   A) Interférence d'autres NDB, en particulier la nuit
+   B) Dérive de fréquence à la station au sol
+   C) Interférence d'autres NDB, en particulier pendant la journée
+   D) Interférence mutuelle entre les antennes des aéronefs
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q21
+
+33) Un avion s'éloigne d'un NDB en maintenant une trajectoire de 020 degrés avec une dérive tribord (droite) de 5 degrés. L'indicateur de relèvement relatif (RBI) doit indiquer un relèvement de :
+   A) 185 degrés relatifs
+   B) 175 degrés relatifs
+   C) 180 degrés relatifs
+   D) 015 degrés relatifs
+   ➜ Réponse : A
+   Remarque : Cap = 020 − 5 = 015°. La station est dans le 200° ; relèvement relatif = 200 − 015 = 185°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q22
+
+34) Laquelle des bandes de fréquences suivantes est la bande de fréquences attribuée par l'OACI pour les récepteurs ADF ?
+   A) 190 – 1750 kHz
+   B) 255 – 455 kHz
+   C) 300 – 3000 kHz
+   D) 200 – 2000 kHz
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q23
+
+35) Afin d'obtenir un relèvement ADF :
+   A) Le signal doit être reçu par les antennes de lever de doute et de cadre
+   B) L'antenne de lever de doute doit être tournée séparément
+   C) Le sélecteur de mode doit être commuté sur « cadre »
+   D) Le commutateur BFO doit être réglé sur « ON »
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q32
+
+36) Les facteurs susceptibles d'affecter la performance la fiabilité du système NDB/ADF sont :
+   A) Interférence statique – interférence de station – erreur de latitude
+   B) Erreur de hauteur – brouillage de la station – effet de montagne
+   C) Réfraction côtière – glissement de voie – effet de montagne
+   D) Interférence statique – effet de nuit – absence de système d'alerte de panne
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q33
+
+37) Le sélecteur BFO sur un récepteur ADF est utilisé pour :
+   A) Écouter l'IDENT de certaines stations NDB émettant un signal d'onde continue
+   B) Arrêter la rotation de l'antenne cadre
+   C) Entendre l'IDENT et doit toujours être en marche
+   D) Trouver la position « nulle » de l'antenne cadre
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q34
+
+38) Si la rose de cap de RMI est bloquée sur 090 degrés et que le pointeur ADF indique 225 degrés, le relèvement relatif par rapport à la station sera :
+   A) 225 degrés
+   B) 315 degrés
+   C) Impossible à lire, en raison de l'échec de RMI
+   D) 135 degrés
+   ➜ Réponse : D
+   Remarque : Relèvement relatif = 225 − 090 = 135°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q35
+
+39) Vous êtes sur un cap magnétique de 055 degrés et votre ADF indique un relèvement relatif de 325 degrés. Le relèvement magnétique de la station par l'avion est :
+   A) 020 degrés
+   B) 235 degrés
+   C) 200 degrés
+   D) 055 degrés
+   ➜ Réponse : A
+   Remarque : QDM = 055 + 325 = 380, soit 020°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q36
+
+40) Sur le QDR de 075 degrés, (à proximité de la station) avec un cap magnétique de 295 degrés, le relèvement relatif sur l'indicateur ADF est :
+   A) 040 degrés
+   B) 220 degrés
+   C) 320 degrés
+   D) 140 degrés
+   ➜ Réponse : C
+   Remarque : QDM = 075 + 180 = 255°. Relèvement relatif = 255 − 295 = −40, soit 320°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q37
+
+41) Sur lequel des indicateurs ci-après pouvez-vous obtenir une lecture directe (aucun calcul n'est nécessaire de la part du pilote) du relèvement magnétique de l'avion au NDB ?
+   A) ADF de rose mobile et fixe
+   B) Rose fixe ADF uniquement
+   C) Rose fixe ADF et RMI
+   D) Rose mobile ADF et RMI
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q38
+
+42) Un avion « se dirige » vers une balise radio tout en maintenant un relèvement relatif nul. Si le cap magnétique diminue, l'avion subit :
+   A) Dérive à droite
+   B) Dérive à gauche
+   C) Dérive zéro
+   D) Un vent d'ouest
+   ➜ Réponse : A
+   Remarque : En « homing », l'avion se laisse déporter sous le vent : le cap tourne progressivement vers le vent. Un cap qui diminue signifie un vent venant de la gauche, donc une dérive droite.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q39
+
+43) En ce qui concerne la portée des NDB et la précision des relèvements qu'ils fournissent, on peut affirmer qu'en général la nuit :
+   A) La portée augmente et la précision diminue
+   B) La portée et la précision diminuent toutes les deux
+   C) La portée et la précision augmentent toutes les deux
+   D) La portée diminue et la précision augmente
+   ➜ Réponse : A
+   Remarque : La nuit, l'onde de ciel augmente la portée mais interfère avec l'onde de sol (effet de nuit), ce qui dégrade la précision.
+   Source : Exercices VOR-DME-ILS Q1
+
+
+##############################################################################
+#  VOR (RADIALES, OBS/CDI, HSI, RMI)
+##############################################################################
+
+44) Un sélecteur Omni-bearing (OBS) affiche une déviation maximale à gauche lorsqu'il se trouve à portée d'un VOR en état de marche. Quel écart angulaire avez-vous par rapport à la radiale sélectionnée ?
+   A) 10° ou plus
+   B) Moins de 10°
+   C) 1,5° ou plus
+   D) 2,5 ou plus
+   ➜ Réponse : A
+   Source : Exercices RDO (janvier 2026) Q27 ; Exercices RDO 2025 (mai/juin 2025) Q41
+
+45) Si la phase de référence diffère de 30° de la phase variable, le relèvement magnétique de la station VOR par l'avion sera :
+   A) 030°
+   B) 330°
+   C) 210°
+   D) 150°
+   ➜ Réponse : C
+   ⚠ Remarque : Déphasage de 30° = radiale 030°. Le relèvement magnétique de la station vu de l'avion (QDM) est donc 210°. Si l'on entend « relèvement de l'avion depuis la station », la réponse serait A (030°), voir la question sur la radiale.
+   Source : Exercices RDO (janvier 2026) Q28 ; Exercices RDO 2025 (mai/juin 2025) Q42
+
+46) Étant donné : L'indicateur d'écart de route (CDI) d'un VOR est réglé sur 090°. L'affichage TO/FROM indique « TO ». L'aiguille du CDI est déviée à mi-chemin vers la droite. Sur quelle radiale se trouve l'avion ?
+   A) 85
+   B) 265
+   C) 95
+   D) 275
+   ➜ Réponse : D
+   Remarque : « TO » 090° : l'avion est vers la radiale 270°. Aiguille à droite : l'avion est au nord de la route. À mi-échelle (5°), il est sur la radiale 275°.
+   Source : Exercices RDO (janvier 2026) Q29 ; Exercices RDO 2025 (mai/juin 2025) Q56 ; Exercices VOR-DME-ILS Q11
+
+47) Quelle est la portée théorique maximale qu'un avion au FL150 peut recevoir des signaux d'une station VOR située à 609 pieds au-dessus de MSL ?
+   A) 220 NM
+   B) 147 NM
+   C) 184 NM
+   D) 156 NM
+   ➜ Réponse : C
+   Remarque : Portée = 1,23 × (√609 + √15000) = 1,23 × (24,7 + 122,5) ≈ 181 NM.
+   Source : Exercices RDO (janvier 2026) Q30 ; Exercices RDO 2025 (mai/juin 2025) Q54
+
+48) Afin d'obtenir les indications CDI (Course Deviation Indicator) dans le bon sens lors d'un suivi vers un VOR sur radiale 235 degrés, le pilote doit régler sur l'OBS :
+   A) 235 degrés avec FROM indiqué
+   B) 055 degrés avec TO indiqué
+   C) 055 degrés avec FROM indiqué
+   D) 235 degrés avec TO indiqué
+   ➜ Réponse : B
+   Source : Exercices RDO (janvier 2026) Q31 ; Exercices VOR-DME-ILS Q4
+
+49) Un avion vole sur la route vraie 090° vers une station VOR située près de l'équateur où la déclinaison magnétique est de 15° Est. La variation à la position de l'avion est de 8° Est. L'avion est sur la radiale VOR de :
+   A) 255°
+   B) 278°
+   C) 262°
+   D) 285
+   ➜ Réponse : A
+   Remarque : Relèvement vrai depuis la station = 270°. On applique la déclinaison à la station (15° E) : 270 − 15 = radiale 255°.
+   Source : Exercices RDO (janvier 2026) Q32 ; Exercices RDO 2025 (mai/juin 2025) Q43 ; Exercices RDO 2025 (mai/juin 2025) Q48 ; Exercices VOR-DME-ILS Q2
+
+50) Un avion a un cap magnétique de 290° et se trouve sur la radiale 280° d'un VOR. Quelle valeur faut-il sélectionner sur l'OBS pour obtenir une indication TO aiguille centré sur l'indicateur CDI ?
+   A) 280°
+   B) 290°
+   C) 100°
+   D) 110°
+   ➜ Réponse : C
+   Remarque : Sur la radiale 280°, il faut afficher 100° pour avoir « TO » aiguille centrée (le cap est sans importance).
+   Source : Exercices RDO (janvier 2026) Q33 ; Exercices RDO 2025 (mai/juin 2025) Q44
+
+51) Un avion vole sur la radiale 245° au cap magnétique de 250°. Sur le CDI, l'OBS est réglé sur 060°. Quel CDI affiche les indications correctes ? (figure)
+   A) CDI A
+   B) CDI B
+   C) CDI C
+   D) CDI D
+   ➜ Réponse : D
+   ⚠ Remarque : Figure absente : réponse donnée par le document (« La réponse est D »).
+   Source : Exercices RDO (janvier 2026) Q34 ; Exercices RDO 2025 (mai/juin 2025) Q45
+
+52) L'OBS est défini sur 048° avec un indicateur « TO » affiché. La barre de déviation VOR indique une déviation maximale vers la droite. Sur quelle radiale se trouve l'aéronef ?
+   A) 238°
+   B) 038°
+   C) 058°
+   D) 218°
+   ➜ Réponse : A
+   Remarque : « TO » 048° : l'avion est vers la radiale 228°. Aiguille en butée à droite : l'avion est au nord-ouest de l'axe, d'au moins 10°, soit la radiale 238°.
+   Source : Exercices RDO (janvier 2026) Q35 ; Exercices VOR-DME-ILS Q14
+
+53) Un avion vole au cap magnétique de 010°. La déclinaison magnétique au VOR est de 10° W et à l'avion de 12° W. Quel RMI correspond aux indications CDI sur le schéma ci-contre ? (figure)
+   A) RMI A
+   B) RMI B
+   C) RMI C
+   D) RMI D
+   ➜ Réponse : B
+   ⚠ Remarque : Figure absente : réponse donnée par le corrigé du document de janvier 2026 (« réponse B »).
+   Source : Exercices RDO (janvier 2026) Q36 ; Exercices RDO 2025 (mai/juin 2025) Q46
+
+54) Un avion vole au cap magnétique 210°. La déclinaison magnétique au VOR est de 5W et à l'avion de 10 W. D'après le HSI sur l'indicateur ci-contre, l'avion est sur la radiale :
+   A) 205°
+   B) 195°
+   C) 015°
+   D) 025°
+   ➜ Réponse : ? (indéterminable en l'état)
+   ⚠ Remarque : Figure (HSI) absente : réponse indéterminable.
+   Source : Exercices RDO (janvier 2026) Q37 ; Exercices RDO 2025 (mai/juin 2025) Q62
+
+55) Données : Aéronef cap 160° (M), L'avion est sur le radial 240° d'un VOR. La route sélectionnée sur HSI est de 250°. Les indications HSI (Barre d'écart et TO/FROM) sont :
+   A) Derrière le symbole de l'avion avec le drapeau FROM affiché
+   B) Derrière le symbole de l'avion avec le drapeau TO affiché
+   C) Devant le symbole de l'avion avec le drapeau FROM affiché
+   D) Devant le symbole de l'avion avec le drapeau TO affiché
+   ➜ Réponse : A
+   Remarque : Route affichée 250° et avion sur la radiale 240° : indication FROM. L'axe 250/070 est au 340°, donc à 180° du cap 160° : la barre est derrière le symbole avion.
+   Source : Exercices RDO (janvier 2026) Q38 ; Exercices RDO 2025 (mai/juin 2025) Q61
+
+56) Un aéronef doit s'approcher d'une station VOR par la radiale 244°. Afin d'obtenir des indications de sens correctes, l'indicateur d'écart CDI doit être réglé sur :
+   A) 064° avec le drapeau FROM affiché
+   B) 064° avec le drapeau TO affiché
+   C) 244° avec le drapeau FROM affiché
+   D) 244° avec le drapeau TO affiché
+   ➜ Réponse : B
+   Remarque : Rejoindre la station par la radiale 244° revient à suivre la route 064° avec « TO ».
+   Source : Exercices RDO (janvier 2026) Q39 ; Exercices RDO 2025 (mai/juin 2025) Q58
+
+57) Le principe de base utilisé pour mesurer le relèvement VOR est :
+   A) La comparaison de phase
+   B) La différence de phase
+   C) La discrimination de fréquence
+   D) La différence de taux de modulation
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q40
+
+58) Un VOR est situé à la position A (45°00'N, 010°00'E). Un aéronef se trouve à la position B (44°00'N, 010°00'E). En supposant que la déclinaison magnétique en A est de 10°W et en B de 15°W, l'avion est sur la radiale VOR :
+   A) 195°
+   B) 190°
+   C) 185°
+   D) 180°
+   ➜ Réponse : B
+   Remarque : Relèvement vrai depuis le VOR = 180°. Avec la déclinaison au VOR de 10° W : 180 + 10 = radiale 190°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q47
+
+59) Étant donné : Un avion se trouve sur la radiale 90° d'une station VOR au cap magnétique 280°. Quel relèvement faut-il sélectionner sur le sélecteur de route « OBS » afin de centrer l'aiguille de CDI VOR avec une indication « TO » ?
+   A) 270°
+   B) 280°
+   C) 100°
+   D) 090°
+   ➜ Réponse : A
+   Remarque : Radiale 090° : pour une indication « TO » centrée, on affiche la route 270°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q49 ; Exercices VOR-DME-ILS Q3
+
+60) Accordé sur une station VOR, l'aiguille de votre indicateur VOR est centrée avec les indications 140°/ FROM. Par rapport à la station VOR le récepteur est dans le :
+   A) Secteur nord-ouest
+   B) Secteur nord-est ou sud-est, selon le cap de l'avion au moment de la lecture
+   C) Secteur sud-ouest
+   D) Secteur sud-est
+   ➜ Réponse : D
+   Remarque : 140° FROM centré : l'avion est sur la radiale 140°, soit le secteur sud-est.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q50
+
+61) Pour rejoindre une station VOR sur la radiale 255 degrés, le pilote doit régler sur l'OBS de son indicateur CDI :
+   A) 075 degrés avec TO affiché
+   B) 235 degrés avec FROM affiché
+   C) 055 degrés avec FROM affiché
+   D) 235 degrés avec TO affiché
+   ➜ Réponse : A
+   Remarque : Rejoindre la station sur la radiale 255° revient à suivre la route 075° vers la station, avec « TO ».
+   Source : Exercices RDO 2025 (mai/juin 2025) Q51
+
+62) Les deux signaux émis par une station VOR conventionnelle sont déphasés de 180° à :
+   A) L'Est
+   B) L'Ouest
+   C) Au Nord
+   D) Au Sud
+   ➜ Réponse : D
+   Remarque : Les deux signaux sont en phase au nord magnétique et déphasés de 180° au sud.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q52
+
+63) Afin de tracer le relèvement à partir d'une station VOR, un pilote doit connaître la déclinaison magnétique :
+   A) A l'emplacement de l'avion
+   B) A la station VOR
+   C) A mi-chemin entre l'avion et la station
+   D) A la station VOR et à l'avion
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q53
+
+64) Un RMI VOR asservi à un répétiteur de cap est devenu inutilisable et est verrouillé sur une lecture de 090°. La queue de l'aiguille VOR indique 135°. Les informations disponibles du VOR sont :
+   A) Radial 135°, relèvement relatif inconnu
+   B) Radial inconnu, relèvement relatif 225°
+   C) Radial inconnu, relèvement relatif 045°
+   D) Radial 315°, relèvement relatif inconnu
+   ➜ Réponse : B
+   Remarque : La rose étant bloquée, la radiale est inconnue. La pointe de l'aiguille est sur 315° pour une rose bloquée sur 090°, donc relèvement relatif = 315 − 090 = 225°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q55
+
+65) Si la phase de référence diffère de 30° de la phase variable, la radiale de la station VOR sera :
+   A) 030°
+   B) 330°
+   C) 210°
+   D) 150°
+   ➜ Réponse : A
+   Remarque : Déphasage = radiale : 030°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q57
+
+66) Étant donné : Position de la station VOR N61° E025°, déclinaison magnétique 13°E. Position estimée d'un avion N59° E025°, déclinaison magnétique 20°E. Sur quelle radiale VOR se trouve l'avion ?
+   A) 167°
+   B) 347°
+   C) 160°
+   D) 193°
+   ➜ Réponse : A
+   Remarque : Relèvement vrai depuis le VOR = 180°. Avec la déclinaison au VOR de 13° E : 180 − 13 = radiale 167°.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q59
+
+67) Afin de mesurer la radiale d'une station VOR, le récepteur VOR de l'avion :
+   A) Mesure la différence de phase entre le signal de référence et le signal de position
+   B) Mesure la différence de temps entre l'envoi du signal d'interrogation et la réception du signal du transpondeur
+   C) Mesure la différence de taux de modulation pour déterminer la radiale
+   D) Mesure le cap compas et la vitesse vraie de l'Air Data Computer ADC
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q60
+
+68) Les deux signaux transmis par la station VOR conventionnelle sont déphasés de 270° au (à l') :
+   A) Ouest
+   B) Est
+   C) Sud
+   D) Nord
+   ➜ Réponse : A
+   Remarque : Le déphasage est égal à la radiale magnétique : 270° correspond à l'ouest.
+   Source : Exercices VOR-DME-ILS Q5
+
+69) Si les informations de relèvement VOR sont utilisées au-delà de la distance de protection publiée, des erreurs peuvent être causées par :
+   A) Interférence d'autres émetteurs
+   B) Bruit provenant de précipitations statiques dépassant la puissance du signal de l'émetteur
+   C) Interférence des ondes célestes du même émetteur
+   D) Interférence des ondes célestes provenant d'émetteurs éloignés sur la même fréquence
+   ➜ Réponse : A
+   Remarque : En VHF il n'y a pas d'onde de ciel : au-delà de la distance de protection, l'erreur vient du brouillage par d'autres émetteurs sur la même fréquence.
+   Source : Exercices VOR-DME-ILS Q6
+
+70) Données : Position de la station VOR N66° E025°, variation 20°E ; Position estimée d'un avion N56° E025°, variation 25°E. Sur quelle radiale VOR se trouve l'avion ?
+   A) 160°
+   B) 345°
+   C) 165°
+   D) 195°
+   ➜ Réponse : A
+   Remarque : Relèvement vrai depuis le VOR = 180°. Avec la déclinaison au VOR de 20° E : 180 − 20 = radiale 160°.
+   Source : Exercices VOR-DME-ILS Q7
+
+71) Un aéronef doit s'approcher d'un VOR par la radiale de 104°. Lequel des réglages suivants doit être effectué sur l'indicateur de déviation VOR/ILS ?
+   A) 284° avec le drapeau FROM affiché
+   B) 284° avec le drapeau TO affiché
+   C) 104° avec le drapeau TO affiché
+   D) 104° avec le drapeau FROM affiché
+   ➜ Réponse : B
+   Source : Exercices VOR-DME-ILS Q8
+
+72) Données : Avion cap 300° (M). L'avion est sur le radial 280° d'un VOR. Le cap sélectionné sur le HSI est de 270°. La barre de tendance et le circuit To/From sont :
+   A) Derrière le symbole de l'avion avec TO affiché
+   B) Devant le symbole de l'avion avec FROM affiché
+   C) Devant le symbole de l'avion avec TO affiché
+   D) Derrière le symbole de l'avion avec FROM affiché
+   ➜ Réponse : D
+   Remarque : Route 270° et avion sur la radiale 280° : indication FROM. L'axe 270/090 est au sud de l'avion (relèvement 180°, soit 240° relatif au cap 300°) : la barre est derrière.
+   Source : Exercices VOR-DME-ILS Q9
+
+73) La portée théorique maximale à laquelle un aéronef au FL210 peut recevoir des signaux d'une station VOR située à 340 pieds au-dessus du niveau moyen de la mer est d'environ :
+   A) 245 NM
+   B) 163 NM
+   C) 183 NM
+   D) 204 NM
+   ➜ Réponse : D
+   Remarque : Portée = 1,23 × (√340 + √21000) = 1,23 × (18,4 + 144,9) ≈ 201 NM.
+   Source : Exercices VOR-DME-ILS Q10
+
+74) Vous êtes sur un cap magnétique 090 degrés et se trouve sur la radiale 255 d'un VOR. Vous sélectionnez 190 degrés sur votre OBS. La barre de déviation est en butée(i) avec une indication (ii) :
+   A) (i) à droite avec une indication (ii) « from »
+   B) (i) à gauche avec une indication (ii) « to »
+   C) (i) à droite avec une indication (ii) « to »
+   D) (i) à gauche avec une indication (ii) « from »
+   ➜ Réponse : D
+   Remarque : Radiale 255° et OBS 190° : écart de 65°, donc indication FROM et aiguille en butée. Face au 190°, l'avion est à droite de l'axe, l'aiguille est donc à gauche. Le CDI ne dépend pas du cap.
+   Source : Exercices VOR-DME-ILS Q12
+
+75) Un aéronef se trouve sur la radiale 120° d'un VOR. La route 340° est sélectionnée sur le HSI (Horizontal Situation Indicator). Si le cap magnétique est de 070°, la barre de déviation par rapport au symbole de l'avion sera :
+   A) Derrière
+   B) Devant
+   C) À droite
+   D) À gauche
+   ➜ Réponse : A
+   Remarque : L'axe 340/160 est à l'ouest de l'avion (au 250°), soit à 180° du cap 070° : la barre est derrière (« D'accord » du texte d'origine = « à droite », mauvaise traduction de « right »).
+   Source : Exercices VOR-DME-ILS Q13
+
+76) L'OBS d'un CDI est réglé sur 235°/ TO affiché. La barre de déviation VOR indique à mi-chemin à gauche. Sur quelle radiale se trouve l'aéronef ?
+   A) 230°
+   B) 060°
+   C) 240°
+   D) 050°
+   ➜ Réponse : D
+   Remarque : « TO » 235° : l'avion est vers la radiale 055°. Aiguille à mi-chemin à gauche : l'avion est décalé de 5° côté nord, soit la radiale 050°.
+   Source : Exercices VOR-DME-ILS Q15
+
+77) Si vous avez correctement affiché un VOR situé à l'Est de votre position. Votre RMI devrait indiquer __________ et vous devriez lire __________ à votre OBS.
+   A) 000 et 000 avec aiguille centrée et FROM
+   B) 090 et 090 avec aiguille centrée et FROM
+   C) 090 et 090 avec aiguille centrée et TO
+   D) 000 et 000 avec aiguille centrée et TO
+   ➜ Réponse : C
+   Source : Exercices VOR-DME-ILS Q16
+
+78) Afin de savoir sur quel radial se trouve votre avion, vous pouvez :
+   A) Faire virer l'avion jusqu'à ce que le CDI soit centré. Le cap magnétique de l'avion est alors l'inverse du radial sur lequel vous vous trouvez
+   B) Tourner l'OBS jusqu'à ce que le CDI soit centré et que le drapeau TO-FROM soit FROM. Vous lisez alors la radiale sur l'OBS
+   C) Lire l'OBS lorsque le CDI est centré et que le drapeau TO-FROM indique TO
+   D) Tourner l'OBS pour passer de TO à FROM. L'OBS indique alors le radial sur lequel vous vous trouvez
+   ➜ Réponse : B
+   Source : Exercices VOR-DME-ILS Q17
+
+79) Un aéronef maintient le cap magnétique 268°. L'aiguille du CDI 5 points réglé sur 268° indique 3 points à droite et FROM. Sur quel radial se trouve l'aéronef ?
+   A) 274°
+   B) 262°
+   C) 094°
+   D) 082°
+   ➜ Réponse : B
+   Remarque : CDI à 5 points de 2° : 3 points correspondent à 6°. FROM 268° avec l'aiguille à droite : l'avion est au sud de l'axe, sur la radiale 262°.
+   Source : Exercices VOR-DME-ILS Q18
+
+80) L'information transmise par le signal émis par un VOR est :
+   A) Un signal de temps précis et l'identification de la station
+   B) Un signal de nord magnétique de référence et un signal d'identification pour une direction correcte vers l'aéronef
+   C) La direction de l'aéronef vers le VOR et le signal d'identification du VOR
+   D) La direction magnétique dans laquelle le signal quitte l'antenne VOR et le signal d'identification de la station
+   ➜ Réponse : D
+   Source : Exercices VOR-DME-ILS Q19
+
+
+##############################################################################
+#  DME
+##############################################################################
+
+81) Une station DME est située à 1000 pieds au-dessus de MSL. Un avion volant au FL370, à 15 NM de la station DME, aura une lecture DME de :
+   A) 14 NM
+   B) 15 NM
+   C) 16 NM
+   D) 17 NM
+   ➜ Réponse : C
+   Remarque : Hauteur = 36 000 ft ≈ 5,9 NM. Distance oblique = √(15² + 5,9²) ≈ 16,1 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q63
+
+82) Lequel des éléments suivants donnera le calcul le plus précis de la vitesse au sol de l'avion ?
+   A) Un ADF situé sur la route de vol
+   B) Une station DME située sur la route de vol
+   C) Une station VOR située sur la route de vol
+   D) Une station DME située de l'autre côté de la route de vol
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q64 ; Exercices RDO 2025 (mai/juin 2025) Q84
+
+83) Le temps nécessaire à la transmission d'une impulsion d'interrogation par un équipement de mesure de distance (DME) pour se rendre au transpondeur au sol et revenir au récepteur embarqué était de 2000 microsecondes. La distance oblique du transpondeur au sol était :
+   A) 165 NM
+   B) 186 NM
+   C) 296 NM
+   D) 330 NM
+   ➜ Réponse : A
+   Remarque : Aller-retour : 12,36 µs par NM, donc 2 000 / 12,36 ≈ 162 NM. La valeur la plus proche est 165 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q65 ; Exercices RDO 2025 (mai/juin 2025) Q85 ; Exercices VOR-DME-ILS Q21
+
+84) Un récepteur DME d'aéronef ne se verrouille pas sur sa propre transmission réfléchie par le sol car :
+   A) Le DME transmet des impulsions jumelles
+   B) Ils ne sont pas sur la fréquence du récepteur
+   C) Les taux de récurrence des impulsions sont variés
+   D) DME utilise la bande UHF
+   ➜ Réponse : B
+   Remarque : Les fréquences d'interrogation et de réponse diffèrent de 63 MHz : l'écho de sa propre émission n'est pas sur la fréquence du récepteur.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q66 ; Exercices RDO 2025 (mai/juin 2025) Q87 ; Exercices VOR-DME-ILS Q23
+
+85) Le DME (Distance Measuring Equipment) fonctionne dans les fréquences suivantes :
+   A) 108 à 118 MHz
+   B) 329 à 335 MHz
+   C) 962 à 1213 kHz
+   D) 962 à 1213 MHz
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q67 ; Exercices RDO 2025 (mai/juin 2025) Q88
+
+86) Un DME est situé à MSL. Un avion passant à la verticale de la station au niveau de vol FL 360 obtiendra une distance DME d'environ :
+   A) 7 NM
+   B) 11 NM
+   C) 6 NM
+   D) 8 NM
+   ➜ Réponse : C
+   Remarque : 36 000 ft / 6 076 ≈ 5,9 NM, soit environ 6 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q68 ; Exercices RDO 2025 (mai/juin 2025) Q89
+
+87) Une fréquence typique utilisée dans les équipements de mesure de distance (DME) est :
+   A) 10 MHz
+   B) 1000 MHz
+   C) 100 MHz
+   D) 100 GHz
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q69 ; Exercices VOR-DME-ILS Q24
+
+88) Pour une installation DME conventionnelle, la « saturation de la balise » se produit chaque fois que le nombre d'interrogations simultanées dépasse :
+   A) 100
+   B) 200
+   C) 60
+   D) 80
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q70 ; Exercices RDO 2025 (mai/juin 2025) Q91 ; Exercices VOR-DME-ILS Q25
+
+89) Le récepteur DME de l'aéronef est capable d'accepter les réponses à ses propres transmissions et de rejeter les réponses aux interrogations d'autres aéronefs car :
+   A) Les paires d'impulsions sont modulées en amplitude avec l'immatriculation de l'aéronef
+   B) Les paires d'impulsions sont discrètes pour un avion particulier
+   C) Les signaux d'interrogation de l'avion et les réponses du transpondeur sont distants de 63 MHz l'un de l'autre
+   D) Les fréquences de transmission sont différentes de 63 MHz pour chaque avion
+   ➜ Réponse : B
+   Remarque : Chaque interrogateur utilise un espacement aléatoire (« jitter ») propre entre ses paires d'impulsions.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q71 ; Exercices VOR-DME-ILS Q26
+
+90) Le récepteur DME de l'avion ne peut pas se verrouiller sur les signaux d'interrogation réfléchis par le sol car :
+   A) L'émetteur de l'avion et la station au sol DME émettent sur des fréquences différentes
+   B) Les réflexions sont sujettes au décalage de fréquence Doppler
+   C) Le DME transmet des impulsions jumelles
+   D) Les taux de récurrence des impulsions DME sont variés
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q72 ; Exercices RDO 2025 (mai/juin 2025) Q92 ; Exercices VOR-DME-ILS Q27
+
+91) Les exigences de conception du DME stipulent qu'à une distance de 100 NM, l'erreur systématique maximale ne doit pas dépasser :
+   A) + ou – 1,5 NM
+   B) + ou – 3 NM
+   C) + ou – 0,25 NM
+   D) + ou – 1,25 NM
+   ➜ Réponse : A
+   Remarque : Tolérance : ± (0,25 NM + 1,25 % de la distance), soit 0,25 + 1,25 = ± 1,5 NM à 100 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q73
+
+92) L'équipement de mesure de distance (DME) utilise les principes du radar pour mesurer la distance :
+   A) Horizontalement
+   B) Verticalement
+   C) Distance oblique
+   D) Étendue du plan
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q74 ; Exercices RDO 2025 (mai/juin 2025) Q93
+
+93) Quelle est la distance maximale entre le VOR et l'installation au sol DME/TACAN s'ils doivent avoir le même identifiant de code morse ?
+   A) 600 m
+   B) 2000 m
+   C) Environ 60 m
+   D) 300 m
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q75
+
+94) Un VOR et un DME sont colocalisés. Vous voulez identifier le DME en écoutant l'indicatif d'appel. Ayant entendu le même indicatif 4 fois en 30 secondes le :
+   A) L'indicatif d'appel DME n'a pas été transmis, les informations de distance sont une preuve suffisante d'un fonctionnement correct
+   B) L'indicatif d'appel DME est celui avec le ton le plus bas qui a été diffusé plusieurs fois. Les indicatifs d'appel VOR et DME étaient les mêmes et diffusés avec le même ton
+   C) Le VOR IDENT est transmis trois fois suivi du DME IDENT transmis une fois
+   D) L'indicatif d'appel DME est celui avec le ton le plus élevé qui n'a été diffusé qu'une seule fois
+   ➜ Réponse : D
+   Remarque : Indicatif DME en tonalité aiguë (1 350 Hz) une fois pour trois ou quatre indicatifs VOR (1 020 Hz).
+   Source : Exercices RDO 2025 (mai/juin 2025) Q76 ; Exercices VOR-DME-ILS Q29
+
+95) Concernant le système DME, laquelle des affirmations suivantes est vraie ?
+   A) Le DME mesure la différence de phase entre la référence et les signaux variables pour calculer la distance
+   B) DME fonctionne dans la bande de fréquence VHF
+   C) La fréquence porteuse de réponse du transpondeur diffère de 63 MHz de celle du signal d'interrogation
+   D) En passant au-dessus de la station DME, le DME indiquera 0
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q77 ; Exercices RDO 2025 (mai/juin 2025) Q94
+
+96) Un avion passe au-dessus d'une station DME à 12000 pieds au-dessus de la station. À ce moment, la lecture DME sera :
+   A) FLAG/OFF, l'avion est dans le cône de silence
+   B) Environ 2 nm
+   C) Fluctuant et non significatif
+   D) 0 nm
+   ➜ Réponse : B
+   Remarque : 12 000 ft ≈ 2 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q78 ; Exercices RDO 2025 (mai/juin 2025) Q95
+
+97) En vol à 6000 pieds au-dessus du sol, le DME indique 5 nm. Quelle est la distance horizontale entre l'avion et le DME ?
+   A) 4,9 nm
+   B) 4,3 nm
+   C) 4,6 nm
+   D) 5,2 nm
+   ➜ Réponse : A
+   Remarque : 6 000 ft ≈ 1 NM. Distance horizontale = √(5² − 1²) ≈ 4,9 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q79
+
+98) L'équipement de mesure de distance (DME) fonctionne dans la :
+   A) Bande UHF et utilise une fréquence
+   B) Bande VHF et utilise le principe de comparaison de phase
+   C) Bande UHF et utilise deux fréquences
+   D) SHF et utilise les techniques de modulation de fréquence
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q80 ; Exercices RDO 2025 (mai/juin 2025) Q96
+
+99) Un avion au FL 300, avec une vitesse sol de 300 kts, est sur le point de survoler une station DME à MSL. Le récepteur DME est capable de déterminer la vitesse au sol. Une minute avant le survol, la vitesse DME et l'indication de distance sont respectivement :
+   A) 300 nœuds et 5 nm
+   B) Moins de 300 kts et 5 nm
+   C) 300 nœuds et 7 nm
+   D) Moins de 300 nœuds et 7 nm
+   ➜ Réponse : D
+   Remarque : FL300 ≈ 4,9 NM. À 5 NM horizontaux, la distance oblique est d'environ 7 NM, et la vitesse DME est inférieure à la vitesse sol.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q81 ; Exercices RDO 2025 (mai/juin 2025) Q97
+
+100) Un avion survole directement une station DME au FL380. L'erreur DME sera d'environ :
+   A) 6,3 nm
+   B) 6,3 km
+   C) 5,1 nm
+   D) 5,1 km
+   ➜ Réponse : A
+   Remarque : 38 000 / 6 076 ≈ 6,3 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q82
+
+101) Une station DME est située à 1000 pieds au-dessus de MSL. Un avion volant au FL310, à 20 NM de la station DME, aura une lecture DME de :
+   A) 20,61 NM
+   B) 21,35 NM
+   C) 15 NM
+   D) 17 NM
+   ➜ Réponse : A
+   Remarque : Hauteur = 30 000 ft ≈ 4,94 NM. Distance oblique = √(20² + 4,94²) ≈ 20,6 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q86 ; Exercices VOR-DME-ILS Q22
+
+102) L'équipement de mesure de distance (DME) fonctionne dans :
+   A) Bande VHF et utilise le principe de comparaison de phase
+   B) Bande UHF et est un système radar primaire
+   C) Bande SHF et utilise la technique de modulation de fréquence
+   D) Bande UHF et est un système radar secondaire
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q90
+
+103) La sélection de la fréquence DME pour une installation ILS/DME est la suivante :
+   A) Le pilote doit insérer le numéro de canal ainsi que le X ou le Y
+   B) Lorsqu'un ILS/DME est utilisé, la sélection du DME doit toujours être effectuée manuellement
+   C) La fréquence DME doit être sélectionnée par le pilote
+   D) La fréquence DME est couplée à la fréquence du radiophare de sorte que seule la fréquence du radiophare est réglée
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q98 ; Exercices VOR-DME-ILS Q31
+
+104) La ligne de position DME est un cercle avec un rayon :
+   A) La distance oblique et le centre de l'avion
+   B) La distance oblique et le centre de la station DME
+   C) Une distance au sol et le centre de la station DME
+   D) La distance au sol et le centre de l'avion
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q99
+
+105) Lors d'un vol au FL260, un pilote ne reçoit aucune indication de distance DME d'une station DME située à environ 220 nm. La raison est que :
+   A) L'altitude est trop élevée
+   B) L'avion tourne autour de la station
+   C) La portée des stations DME est toujours inférieure à 200 nm
+   D) L'avion est en dessous de l'altitude de visibilité directe
+   ➜ Réponse : D
+   Remarque : Portée optique au FL260 = 1,23 × √26 000 ≈ 198 NM < 220 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q100 ; Exercices VOR-DME-ILS Q34
+
+106) Dans quelle situation les indications de vitesse sur un équipement de mesure de distance (DME) en vol représentent-elles le plus fidèlement la vitesse sol d'un aéronef volant au FL400 ?
+   A) Lors d'un suivi direct vers la station à une distance de 100 NM ou plus
+   B) En passant par le travers de la station et à moins de 5 NM de celle-ci
+   C) À la verticale de la station, sans changement de cap au transit
+   D) Lors d'un suivi directement loin de la station à une distance de 10 NM
+   ➜ Réponse : A
+   Remarque : Loin de la station, la distance oblique est quasi égale à la distance horizontale.
+   Source : Exercices VOR-DME-ILS Q20
+
+107) Les spécifications de l'OACI stipulent que les erreurs de distance indiquées par l'équipement de mesure de distance (DME) ne doivent pas dépasser :
+   A) + ou – 0,5 NM ou 3 % de la distance mesurée, selon la valeur la plus élevée
+   B) + ou – 0,25 NM plus 1,25 % de la distance mesurée
+   C) + ou – 1,25 NM plus 0,25 % de la distance mesurée
+   D) + ou – 0,25 NM plus 3 % de la distance mesurée jusqu'à un maximum de 5 NM
+   ➜ Réponse : B
+   Source : Exercices VOR-DME-ILS Q28
+
+108) Un avion au FL 300, avec une vitesse sol de 300 kT, est sur le point de survoler une station DME à MSL. Le récepteur DME est capable de déterminer la vitesse sol. Une minute avant le survol, la vitesse indiquée et l'indication de distance DME sont respectivement :
+   A) 300 nœuds et 5 nm
+   B) Moins de 300 kT et 5 nm
+   C) 300 nœuds et 7 nm
+   D) Moins de 300 nœuds et 7 nm
+   ➜ Réponse : D
+   Source : Exercices VOR-DME-ILS Q30
+
+109) En ce qui concerne le principe de l'équipement de mesure de distance DME, on peut affirmer que :
+      1) Le signal d'interrogation est transmis sur la même fréquence que le signal de réponse
+      2) La station DME a toujours un retard de transpondeur de 50 millisecondes
+      3) Le temps entre les paires d'impulsions du signal d'interrogation est aléatoire
+      4) En mode de recherche, plus de paires d'impulsions par seconde sont transmises qu'en mode de poursuite Parmi les affirmations ci-dessus, lesquelles sont correctes ?
+   A) (1, 2, 3 et 4)
+   B) (1 et 2)
+   C) (2, 3 et 4)
+   D) (3 et 4)
+   ➜ Réponse : D
+   Remarque : 1 est faux (écart de 63 MHz) et 2 est faux (retard de 50 µs et non 50 ms). 3 est vrai (« jitter »), et 4 aussi : environ 150 paires par seconde en recherche contre environ 25 en poursuite.
+   Source : Exercices VOR-DME-ILS Q32
+
+110) La raison de l'utilisation de fréquences différentes pour les équipements de bord et au sol du DME est :
+   A) Pour éviter les retours de seconde trace lorsqu'un DME est à plus de 200 nm
+   B) Que plus de fréquences DME sont disponibles à partir de différentes balises
+   C) Que les lobes secondaires peuvent être supprimés par le Side Lobe Suppressor (SLS)
+   D) Pour empêcher que des paires d'impulsions d'interrogation DME soient reçues par l'avion après réflexion sur la surface de la terre
+   ➜ Réponse : D
+   Source : Exercices VOR-DME-ILS Q33
+
+111) Lorsqu'un DME utilise des compteurs mécaniques pour afficher sa distance. La rotation continue des compteurs signifie que :
+   A) Le DME est en mode de recherche
+   B) Le DME est en mode poursuite en raison d'un virage
+   C) Le DME est en mode mémoire
+   D) Aucune des réponses ci-dessus
+   ➜ Réponse : A
+   Source : Exercices VOR-DME-ILS Q35
+
+112) Les impulsions DME sont transmises sous forme de paires d'impulsions :
+   A) Pour augmenter la portée
+   B) Pour empêcher le verrouillage sur le sol
+   C) Pour que les impulsions soient carrées et facilement identifiables
+   D) Afin que les émissions radar n'interfèrent pas avec l'équipement DME
+   ➜ Réponse : D
+   Source : Exercices VOR-DME-ILS Q36
+
+113) Le récepteur DME de l'avion est capable d'accepter les réponses à ses propres transmissions et de rejeter les réponses aux autres interrogateurs parce que :
+   A) Les paires d'impulsions sont modulées en amplitude avec l'immatriculation de l'aéronef
+   B) Les fréquences de transmission sont différentes de 63 MHz pour chaque avion
+   C) Les signaux d'interrogation de l'aéronef et les signaux de réponse du transpondeur sont distants de 63 MHz l'un de l'autre
+   D) L'intervalle de temps entre les paires d'impulsions est propre à cet avion
+   ➜ Réponse : D
+   Source : Exercices VOR-DME-ILS Q37
+
+
+##############################################################################
+#  ILS ET RADIOBORNES
+##############################################################################
+
+114) L'ILS fournit :
+   A) Un diagramme de rayonnement modulé en amplitude par la fréquence UHF de l'ILS
+   B) Un diagramme de rayonnement modulé en amplitude par un signal de 90 Hz et un signal de 150 Hz
+   C) Deux lobes modulés en fréquence par des signaux 90 Hz et 150 Hz
+   D) Un lobe 90 Hz et un lobe 150 Hz qui sont modulés en amplitude par la fréquence VHF de l'ILS
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q101
+
+115) Lequel des éléments suivants décrit correctement le diagramme de rayonnement de l'alignement de piste du système d'atterrissage aux instruments (ILS) ?
+   A) Deux lobes qui se chevauchent sur la même fréquence porteuse VHF
+   B) Deux lobes superposés sur la même fréquence porteuse UHF
+   C) Deux lobes se chevauchant sur des fréquences porteuses radio différentes mais avec la même modulation
+   D) Un faisceau crayon comprenant une série de faisceaux plus petits portant chacun une modulation différente
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q102 ; Exercices VOR-DME-ILS Q46
+
+116) Quel est le principe de base adopté pour établir la position de l'avion par rapport au faisceau d'alignement de piste sur un ILS ?
+   A) La différence de taux de modulation entre les modulations 90 Hz et 150 Hz
+   B) La différence de temps entre les modulations 90 Hz et 150 Hz
+   C) Le relèvement de l'antenne d'alignement de piste trouvé au moyen d'une antenne cadre
+   D) La différence de phase entre les modulations 90 Hz et 150 Hz
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q103 ; Exercices VOR-DME-ILS Q38 (bis)
+
+117) Quelles sont les fréquences de modulation des deux lobes qui se chevauchent et qui sont utilisées lors d'une approche ILS ?
+   A) 328 MHz et 335 MHz
+   B) 63 MHz et 123 MHz
+   C) 75 kHz et 135 kHz
+   D) 90 Hz et 150 Hz
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q104 ; Exercices VOR-DME-ILS Q39
+
+118) Laquelle des fréquences suivantes est une fréquence d'alignement de piste ILS ?
+   A) 108,25 MHz
+   B) 109,15 MHz
+   C) 110,20 MHz
+   D) 112,10 MHz
+   ➜ Réponse : B
+   Remarque : Le localizer occupe 108 à 111,975 MHz, avec un chiffre des dixièmes impair : 109,15 MHz.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q105 ; Exercices VOR-DME-ILS Q48
+
+119) Le récepteur ILS volant le long de l'axe de piste recevra :
+   A) Pas de signal modulé car les lobes gauche et droite s'annulent le long de la ligne médiane
+   B) Lobes de 90 Hz et 150 Hz à ddm égale
+   C) Le même signal modulé en fréquence des deux lobes avec le maximum d'amplitude
+   D) L'amplitude maximale de la différence entre les amplitudes de 90 Hz et de 150 Hz
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q106
+
+120) Dans un système ILS, concernant le principe de fonctionnement du radiophare d'alignement de piste, la différence de taux de modulation :
+   A) Augmente avec le déplacement à partir de la ligne médiane
+   B) Diminue avec le déplacement de la ligne médiane
+   C) Augmente avec le déplacement vers la gauche à partir de la ligne médiane et diminue avec le déplacement vers la droite à partir de la ligne médiane
+   D) Augmente de la position centrale à la moitié de l'échelle de l'aiguille de l'indicateur et diminue jusqu'à la mise en butée de l'aiguille
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q107
+
+121) Le principe de base du fonctionnement de l'ILS est la différence de taux de modulation (ddm) entre les deux lobes.
+      1) Si l'avion s'écarte vers la droite, le lobe de tonalité supérieur sera reçu à une intensité plus élevée que le lobe de tonalité inférieur
+      2) Un ddm de zéro indique l'axe de piste exact
+      3) Le taux de modulation augmente en s'éloignant de la ligne médiane
+      4) Un ddm de zéro indique un équilibre entre les modulations. La combinaison correcte est :
+   A) 1, 2, 3 et 4
+   B) 1 et 3
+   C) 2, 3 et 4
+   D) 2 et 3
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q108
+
+122) Les émetteurs d'alignement de piste fonctionnent dans une bande de fréquences comprise entre :
+   A) 108 MHz et 111,975 MHz
+   B) 111,975 MHz et 117,975 MHz
+   C) 329,15 MHz et 335 MHz
+   D) 108 MHz et 117,975 MHz
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q109
+
+123) Le récepteur ILS d'un aéronef en approche et volant à droite de l'axe de piste recevra :
+   A) La modulation du lobe gauche uniquement
+   B) La modulation des deux lobes à amplitude égale
+   C) Un signal modulé et déplacera l'aiguille du localizer vers la droite en fonction de l'amplitude de la différence entre les deux amplitudes
+   D) Plus de signal d'alignement de piste à 150 Hz que de signal d'alignement de piste à 90 Hz
+   ➜ Réponse : D
+   Remarque : À droite de l'axe (vu de l'approche), c'est le lobe 150 Hz qui prédomine.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q110 ; Exercices VOR-DME-ILS Q61
+
+124) Le radioalignement de piste d'un ILS fournit une couverture en azimut de (i) _____° de part et d'autre du radioalignement de piste jusqu'à une distance de (ii) _____ NM du seuil.
+   A) (i) 8 (ii) 10
+   B) (i) 10 (ii) 25
+   C) (i) 25 (ii) 17
+   D) (i) 5 (ii) 8
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q111
+
+125) La déviation maximale de l'aiguille d'alignement de piste indique que l'avion est approximativement de :
+   A) 2,5 degrés par rapport à l'axe d'alignement de piste
+   B) 10 degrés par rapport à l'axe d'alignement de piste
+   C) 1,25 degrés par rapport à l'axe d'alignement de piste
+   D) 5 degrés par rapport à l'axe d'alignement de piste
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q113 ; Exercices VOR-DME-ILS Q40
+
+126) Un aéronef suit une trajectoire de descente de 3 degrés et subit une réduction de la vitesse sol de 150 nœuds au radioborne extérieure à 120 nœuds au-dessus du seuil. L'effet de ce changement de vitesse sol sur le taux de descente de l'avion sera diminué d'environ :
+   A) 50 ft/min
+   B) 150 ft/min
+   C) 100 ft/min
+   D) 250 ft/min
+   ➜ Réponse : B
+   Remarque : Taux de descente ≈ 5,3 × Vs pour 3° : 150 kt donne environ 800 ft/min et 120 kt environ 640 ft/min, soit environ 150 ft/min de moins.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q114
+
+127) Le radioalignement de descente d'un ILS fournit une couverture en azimut de (i) _____° de part et d'autre du radioalignement de piste jusqu'à une distance de (ii) _____ NM du seuil.
+   A) (i) 8 (ii) 10
+   B) (i) 25 (ii) 17
+   C) (i) 5 (ii) 8
+   D) (i) 35 (ii) 25
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q115
+
+128) Un avion effectuant une approche ILS reçoit davantage de signaux modulés à 90 Hz qu'à 150 Hz aussi bien du radioalignement de descente que du radioalignement de piste. L'indication de l'ILS sera :
+   A) Trop à droite et trop bas
+   B) Trop à gauche et trop bas
+   C) Trop à droite et trop haut
+   D) Trop à gauche et trop haut
+   ➜ Réponse : D
+   Remarque : 90 Hz prédominant : à gauche de l'axe au localizer et au-dessus du plan au glide.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q116
+
+129) Quelle est approximativement la couverture angulaire d'une information de navigation fiable pour un radioalignement de descente ILS de 3° à une distance de 10 NM ?
+   A) De 1,35° au-dessus de l'horizontale jusqu'à 5,25° au-dessus du radioalignement de descente et 8° de chaque côté du radioalignement de piste
+   B) 0,7° au-dessus et en dessous du radioalignement de descente et 2,5° de part et d'autre du radioalignement de piste
+   C) De 0,45° au-dessus de l'horizontale jusqu'à 1,75° au-dessus du radioalignement de descente et 8° de chaque côté du radioalignement de piste
+   D) 3° au-dessus et en dessous du radioalignement de descente et 10° de part et d'autre du radioalignement de piste
+   ➜ Réponse : A
+   Remarque : Couverture du glide : de 0,45 θ (1,35°) à 1,75 θ (5,25°) au-dessus de l'horizontale, ± 8° en azimut jusqu'à 10 NM. La formulation « au-dessus du radioalignement de descente » de la proposition est imprécise.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q117
+
+130) Le taux de descente requis pour maintenir une pente de descente de 3,25 degrés à une vitesse sol de 140 nœuds est d'environ :
+   A) 670 ft/min
+   B) 700 ft/min
+   C) 760 ft/min
+   D) 850 ft/min
+   ➜ Réponse : C
+   Remarque : Règle pratique : 3,25° correspond à environ 325 ft/NM, et 140 kt ≈ 2,33 NM/min, donc environ 760 ft/min.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q118 ; Exercices VOR-DME-ILS Q49
+
+131) Dans un ILS, concernant le principe de fonctionnement du glide path, la différence de taux de modulation :
+   A) Augmente avec le déplacement au-dessus ou en-dessous de la trajectoire de descente
+   B) Diminue avec le déplacement au-dessus ou au-dessous de la trajectoire de descente
+   C) Augmente avec le déplacement au-dessus de la trajectoire de descente et diminue avec le déplacement en dessous de la trajectoire de descente
+   D) Augmente de la position centrale à la moitié de l'échelle de l'aiguille de l'indicateur et diminue jusqu'à la mise en butée de l'aiguille
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q119
+
+132) Lequel de ces indicateurs ILS affiche un aéronef en approche finale à gauche de l'axe de piste et à un écart maximal sous la trajectoire de descente ? (figure)
+   A) Indicateur A
+   B) Indicateur B
+   C) Indicateur C
+   D) Indicateur D
+   ➜ Réponse : C
+   ⚠ Remarque : Figure absente : réponse donnée par le document (« La réponse est C »).
+   Source : Exercices RDO 2025 (mai/juin 2025) Q120
+
+133) La couverture de l'ILS glide slope en azimut est :
+   A) 8° à 10 nm
+   B) 10° à 8 nm
+   C) 12° à 17 nm
+   D) +35° à 25 nm
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q121
+
+134) Laquelle des alternatives suivantes est correcte en ce qui concerne les signaux audio et visuels dans le cockpit lors du passage au-dessus de MM (Middle Marker) ?
+   A) Audio : 74 MHz 2 points par seconde. Visuel : la lumière bleue clignote
+   B) Audio : 1 300 Hz alternant points et tirets. Visuel : le voyant orange clignote
+   C) Audio : 400 Hz, 2 tirets par seconde, Visuel : La lumière bleue clignote
+   D) Audio : 3 000 Hz alternant points et tirets. Visuel : le voyant orange clignote
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q122 ; Exercices VOR-DME-ILS Q44
+
+135) Sur quelle fréquence porteuse la radioborne intérieure transmet-elle ?
+   A) Même fréquence que la trajectoire de descente
+   B) 3000Hz
+   C) 75 MHz
+   D) Même fréquence que le radiophare d'alignement de piste
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q123
+
+136) Lequel de ces marqueurs (radiobornes) a la fréquence audible la plus élevée ?
+   A) Extérieur
+   B) Milieu
+   C) Voies aériennes
+   D) Intérieur
+   ➜ Réponse : D
+   Remarque : Radioborne intérieure : 3 000 Hz.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q124 ; Exercices VOR-DME-ILS Q47
+
+137) Concernant l'ILS, laquelle des affirmations suivantes est vraie :
+   A) Tous les marqueurs (radiobornes) transmettent à 75 MHz
+   B) L'émetteur d'alignement de descente est situé à 300 m de l'extrémité de départ de la piste
+   C) Le DME apparié avec les canaux ILS sont généralement référencés à zéro à côté de l'extrémité de départ de la piste
+   D) La partie localizer de la bande de fréquence est partagée avec le DME
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q125 ; Exercices VOR-DME-ILS Q52
+
+138) Le marqueur ILS identifié de manière audible par une série de deux tirets par seconde est :
+   A) OM
+   B) MM
+   C) IM
+   D) Localizer
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q126
+
+139) En effectuant une approche ILS, vous survolerez les balises dans un ordre précis. La commande est :
+   A) OM, IM (si disponible), MM
+   B) OM, MM, IM (si disponible)
+   C) MM, IM (si disponible), OM
+   D) IM (si disponible), MM, OM
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q127
+
+140) Une balise radioborne de l'ILS fonctionne dans la :
+   A) Bande VHF
+   B) Bande UHF
+   C) Bande LF/MF
+   D) Bande HF
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q128
+
+141) La rose de cap d'un HSI est figée sur 200°. Aligné sur l'ILS de la piste 25, l'aiguille du localizer sera :
+   A) À gauche
+   B) À droite
+   C) Centrée avec le drapeau « TO » affiché
+   D) Centrée
+   ➜ Réponse : D
+   Remarque : L'aiguille du localizer est indépendante de la rose de cap : elle reste centrée.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q112 ; Exercices VOR-DME-ILS Q38
+
+142) Les faux faisceaux sur la trajectoire de descente ILS sont :
+   A) Uniquement trouvé en dessous de la pente de descente correcte
+   B) Trouvé uniquement si plus de 10 degrés à gauche ou à droite de l'axe d'alignement de piste
+   C) Trouvé uniquement en cas d'approche ILS avec faisceau arrière
+   D) Uniquement trouvé au-dessus de la pente de descente correcte
+   ➜ Réponse : D
+   Source : Exercices VOR-DME-ILS Q41
+
+143) Le MM (Radioborne milieu) fonctionne sur la fréquence de :
+   A) 1300 Hz
+   B) 1300 MHz
+   C) 75 Hz
+   D) 75 MHz
+   ➜ Réponse : D
+   Remarque : Porteuse 75 MHz (modulée à 1 300 Hz).
+   Source : Exercices VOR-DME-ILS Q42
+
+144) Un localizer (RAP) :
+      1) Est une balise de faible puissance
+      2) Est une balise de grande puissance
+      3) À une distance de 10 nm à 25 nm
+      4) À une distance de 10 nm à 200 nm La combinaison correcte est :
+   A) 1 et 4
+   B) 2 et 3
+   C) 1 et 3
+   D) 2 et 4
+   ➜ Réponse : C
+   ⚠ Remarque : Le texte dit « localizer (RAP) » mais décrit un locator (L) : balise NDB de faible puissance, portée de 10 à 25 NM.
+   Source : Exercices VOR-DME-ILS Q43
+
+145) Lors d'une approche ILS, l'aiguille de la pente de descente est complètement abaissée. Quelle déviation angulaire cela indique-t-il ?
+   A) 0,7 degrés
+   B) 2,5 degrés
+   C) 5 degrés
+   D) 10 degrés
+   ➜ Réponse : A
+   Source : Exercices VOR-DME-ILS Q45
+
+146) Le marqueur ILS identifié visuellement par un voyant clignotant blanc est :
+   A) OM
+   B) IM
+   C) MM
+   D) LLZ
+   ➜ Réponse : B
+   Source : Exercices VOR-DME-ILS Q50
+
+147) Dans un système ILS, concernant le principe de fonctionnement de la trajectoire de descente, la différence du taux de modulation (DDM).
+      1) Diminue avec le déplacement angulaire sous la trajectoire de descente
+      2) Augmente avec le déplacement angulaire au-dessus de la trajectoire de descente
+      3) Diminue avec le déplacement angulaire au-dessus de la trajectoire de descente
+      4) Augmente avec le déplacement angulaire sous la trajectoire de descente
+   A) (2 et 4)
+   B) (1 et 4)
+   C) (1 et 3)
+   D) (2 et 3)
+   ➜ Réponse : A
+   Source : Exercices VOR-DME-ILS Q51
+
+148) Si le déplacement (angulaire) d'un aéronef (par rapport à l'axe d'alignement de piste) double, (par exemple, de 1 degré à 2 degrés. La différence du taux de modulation :
+   A) Double
+   B) Reste inchangé
+   C) Est divisé par deux
+   D) Quadruple
+   ➜ Réponse : A
+   Source : Exercices VOR-DME-ILS Q53
+
+149) Concernant le principe de fonctionnement du radiophare dans un système ILS, la différence du taux de modulation (DDM) :
+   A) Diminue par rapport au déplacement angulaire par rapport à la ligne médiane
+   B) Augmente linéairement par rapport au déplacement angulaire par rapport à la ligne médiane
+   C) Diminue proportionnellement au déplacement angulaire par rapport à la ligne médiane
+   D) Augmente linéairement par rapport à la distance à partir de la ligne médiane
+   ➜ Réponse : B
+   Source : Exercices VOR-DME-ILS Q54
+
+150) Le récepteur ILS d'un aéronef en approche et volant sur le plan de descente recevra :
+   A) La modulation des deux lobes à taux de modulation égale
+   B) Le même signal de fréquence de modulation des deux lobes avec le maximum d'amplitude
+   C) Pas de signal modulé car les lobes gauche et droit s'annulent le long de la ligne médiane
+   D) L'amplitude maximale de la différence entre les deux amplitudes
+   ➜ Réponse : A
+   Source : Exercices VOR-DME-ILS Q55
+
+151) La bande UHF est la bande de fréquence assignée :
+   A) Émetteur d'alignement de descente ILS
+   B) Les 3 Markers ILS
+   C) Émetteur d'alignement de piste ILS
+   D) Balise extérieure
+   ➜ Réponse : A
+   Source : Exercices VOR-DME-ILS Q56
+
+152) La fréquence de modulation du MM de l'ILS est :
+   A) 400 Hz
+   B) 3000Hz
+   C) Environ 1 500 Hz
+   D) 1300Hz
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q129 ; Exercices VOR-DME-ILS Q57
+
+153) En finale d'une approche ILS, vous survolez la balise extérieure. Vous pouvez vous attendre à être à :
+   A) 4 nm du seuil
+   B) 25 nm du seuil
+   C) 10 nm du seuil
+   D) 1 nm du seuil
+   ➜ Réponse : A
+   Source : Exercices VOR-DME-ILS Q58
+
+154) Le principe de base du fonctionnement de l'ILS est la différence de profondeur de modulation (DDM) entre les deux lobes.
+      1) Si l'avion s'écarte vers la droite, le lobe de tonalité supérieur sera reçu à une intensité plus élevée que le lobe de tonalité inférieur
+      2) Un DDM de zéro indique l'axe de piste exact
+      3) La profondeur de modulation augmente en s'éloignant de la ligne médiane
+      4) Un DDM de zéro indique un équilibre entre les modulations. La combinaison qui regroupe toutes les affirmations correctes est ?
+   A) 1, 2, 3 et 4
+   B) 1 et 3
+   C) 2, 3 et 4
+   D) 2 et 3
+   ➜ Réponse : A
+   Source : Exercices VOR-DME-ILS Q59
+
+155) Le principe de base du fonctionnement de l'ILS est la différence du taux de modulation (DDM) entre les lobes 90 Hz et 150 Hz. Un DDM de zéro indique :
+      1) Le lobe de tonalité supérieure est reçu avec une intensité plus élevée que le lobe de tonalité inférieure
+      2) L'axe de piste exact
+      3) L'avion est sur la trajectoire de descente
+      4) Un équilibre entre les modulations
+   A) 1, 2 et 4
+   B) 1 et 3
+   C) 2 et 3
+   D) 2, 3 et 4
+   ➜ Réponse : D
+   Source : Exercices VOR-DME-ILS Q60
+
+
+##############################################################################
+#  RADAR PRIMAIRE, RADAR SECONDAIRE (SSR/TRANSPONDEUR), RADAR MÉTÉO DE BORD
+##############################################################################
+
+156) Dans un radar primaire utilisant une technique d'impulsion, une largeur d'impulsion de 1,5 µs permet une discrimination en distance de :
+   A) 150 mètres
+   B) 75 mètres
+   C) 450 mètres
+   D) 225 mètres
+   ➜ Réponse : D
+   Remarque : Discrimination en distance = c·τ / 2 = 3·10⁸ × 1,5·10⁻⁶ / 2 = 225 m.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q142
+
+157) Un radar primaire émet des impulsions séparées de 1,25 milliseconde. La portée théorique sans ambiguïté de ce radar est estimée à :
+   A) 150 NM
+   B) 60 NM
+   C) 80 NM
+   D) 100 NM
+   ➜ Réponse : D
+   Remarque : Portée = c·T / 2 = 3·10⁸ × 1,25·10⁻³ / 2 = 187,5 km ≈ 101 NM.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q143
+
+158) Pour un radar primaire dont la durée de l'impulsion est de 1 microseconde, le pouvoir séparateur en distance permettant de distinguer deux objets nécessite que ceux-ci soient séparés par une distance supérieure à :
+   A) 30 m
+   B) 300 m
+   C) 300 km
+   D) 150 m
+   ➜ Réponse : D
+   Remarque : c·τ / 2 = 3·10⁸ × 10⁻⁶ / 2 = 150 m.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q144
+
+159) En considérant que la puissance disponible soit suffisante, la portée maximale d'un radar dont la fréquence de récurrence est de 450 Hz est de : (c = 300 000 km/s)
+   A) 150 km
+   B) 666 km
+   C) 1333 km
+   D) 333 km
+   ➜ Réponse : D
+   Remarque : T = 1 / 450 = 2,22 ms. Portée = c·T / 2 ≈ 333 km.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q145
+
+160) Le pouvoir séparateur en azimut du radar est déterminé par :
+   A) La fréquence de récurrence
+   B) La durée des impulsions
+   C) La vitesse de rotation de l'antenne
+   D) La directivité de l'antenne
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q146
+
+161) Les radars primaires basés sur le principe de l'écho fournissent des informations :
+   A) Distance et cap de l'avion
+   B) Distance, azimut et site
+   C) Distance et azimut
+   D) Distance seulement
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q147
+
+162) Avec une impulsion d'une durée de 1 µs, un radar ne peut pas détecter les échos d'obstacles situés à moins de 150 m de l'antenne. Ceci est dû au fait que :
+   A) L'écho revient alors qu'une impulsion a déjà été émise
+   B) Le signal revenant à l'antenne de réception est trop important, il y a saturation
+   C) L'écho revient alors que le radar est encore en émission
+   D) L'effet Doppler est trop faible pour des obstacles proches
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q148
+
+163) Le radar secondaire est une forme de radar à (i) qui fonctionne dans la bande de fréquence (ii) :
+   A) (i) impulsion (ii) UHF
+   B) (i) impulsion (ii) VHF
+   C) (i) impulsion (ii) SHF
+   D) (i) impulsion (ii) EHF
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q149
+
+164) Les fréquences de réception et d'émission d'un transpondeur de bord sont respectivement :
+   A) 1090 MHz - 1030 MHz
+   B) 1213 MHz - 962 MHz
+   C) 962 MHz - 1213 MHz
+   D) 1030 MHz - 1090 MHz
+   ➜ Réponse : D
+   Remarque : Le transpondeur reçoit sur 1 030 MHz et répond sur 1 090 MHz.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q150
+
+165) Une réponse mode A d'un transpondeur (SSR : Surveillance Secondary Radar) repose sur l'envoi de :
+   A) 12 impulsions présentes ou absentes
+   B) 12 impulsions dont les espacements varient de 8 à 21 microsecondes
+   C) 3 impulsions dont le niveau peut varier
+   D) 3 impulsions dont l'espacement peut varier
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q151
+
+166) La réponse du transpondeur de bord à l'interrogation de la station radar secondaire sol est définie par :
+   A) Les deux impulsions d'encadrement
+   B) La portée du radar secondaire
+   C) La fréquence de récurrence des impulsions
+   D) Le mode d'interrogation
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q152
+
+167) Les radars secondaires dit mode A ou C sont basés sur des (i), et des radars secondaires dit mode S, basé sur les (ii) :
+   A) (i) techniques analogiques (ii) techniques numériques
+   B) (i) techniques numériques (ii) techniques analogiques
+   C) (i) techniques analogiques et numériques (ii) techniques analogiques
+   D) (i) techniques numériques (ii) techniques analogiques et numériques
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q153
+
+168) Le code émis par un transpondeur est représenté par :
+   A) Une différence de fréquence
+   B) Des impulsions
+   C) Une différence de phase
+   D) Une différence d'amplitude
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q154
+
+169) Quand le mode C est choisi sur les avions équipés d'un transpondeur (SSR : Surveillance Secondary Radar). Le transpondeur envoie l'information :
+   A) Du niveau de vol basé sur la référence isobare de 1013,25 hPa
+   B) Hauteur avion basée sur QFE
+   C) Altitude avion basée sur le QNH régional
+   D) Altitude pression d'un aérodrome
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q155
+
+170) Le radar de surveillance secondaire est une forme de radar (i) avec des émissions de type (ii) fonctionnant dans la bande (iii) :
+   A) (i) primaire (ii) impulsion (iii) SHF
+   B) (i) primaire (ii) impulsion (iii) UHF
+   C) (i) secondaire (ii) FM (iii) SHF
+   D) (i) secondaire (ii) impulsion (iii) UHF
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q156
+
+171) Quelle est la distance théorique maximale pour un radar primaire avec un PRF de 324 pps (impulsion par seconde) ?
+   A) 463 nm
+   B) 250 nm
+   C) 500 nm
+   D) 463 nm
+   ➜ Réponse : B
+   Remarque : T = 1 / 324 ≈ 3,09 ms. Portée = c·T / 2 ≈ 463 km ≈ 250 NM (les propositions A et D sont identiques et en NM, donc fausses).
+   Source : Exercices RDO 2025 (mai/juin 2025) Q157
+
+172) Le radar météo de bord est un exemple de radar (i) fonctionnant à une fréquence de (ii) dans la bande de fréquence :
+   A) (i) Primaire (ii) 8880 MHz (iii) SHF
+   B) (i) Secondaire (ii) 9375 MHz (iii) UHF
+   C) (i) Secondaire (ii) 9375 MHz (iii) SHF
+   D) (i) Primaire (ii) 9375 MHz (iii) SHF
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q158
+
+173) Les fréquences d'émission et de réception d'un transpondeur de bord sont respectivement :
+   A) 1090 MHz ; 1030 MHz
+   B) 960 MHz ; 1215 MHz
+   C) 1030 MHz ; 1090 MHz
+   D) 1215 MHz ; 960 MHz
+   ➜ Réponse : A
+   Remarque : Le transpondeur émet sur 1 090 MHz et reçoit sur 1 030 MHz.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q159
+
+174) Lequel des éléments suivants constitue une liste complète des axes de stabilisation de l'antenne du radar météo de bord ?
+   A) Roulis, tangage et lacet
+   B) Tangage et lacet
+   C) Roulis et tangage
+   D) Roulis et tangage
+   ➜ Réponse : C
+   Remarque : Stabilisation en roulis et tangage (les propositions C et D sont identiques).
+   Source : Exercices RDO 2025 (mai/juin 2025) Q160
+
+175) Dans un radar météo de bord doté d'un tube à rayons cathodiques (CRT), l'intensité croissante de la pluie et des turbulences est généralement indiquée par un changement de couleur de :
+   A) Du vert au jaune et au rouge
+   B) Jaune à ambre à bleu
+   C) Du vert au rouge et au noir
+   D) Jaune à orange et au rouge
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q161
+
+176) Une fréquence de radar météo de bord est :
+   A) 9375 MHz
+   B) 9375 GHz
+   C) 9375 kHz
+   D) 93,75 MHz
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q162
+
+177) Dans le radar météo de bord (AWR), les principaux facteurs qui déterminent si un nuage sera détecté sont :
+   A) Taille des gouttelettes d'eau et longueur d'onde/fréquence utilisée
+   B) Portée depuis les nuages et longueur d'onde/fréquence utilisée
+   C) Taille des gouttelettes d'eau et diamètre du scanner
+   D) Vitesse de rotation du scanner radar et portée depuis les nuages
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q163
+
+178) Laquelle des listes suivantes répertorie des phénomènes qui NE PEUVENT PAS être détectés par un radar météo de bord ?
+   A) Grêle sèche ; turbulences en air clair
+   B) Neige ; turbulences en air clair
+   C) Turbulence d'air clair ; turbulence dans les nuages avec précipitations
+   D) Neige ; turbulence dans les nuages avec précipitations
+   ➜ Réponse : B
+   Remarque : La turbulence en air clair et la neige sèche ne donnent pas (ou très peu) d'écho.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q164
+
+179) Dans un AWR, les zones de plus grande turbulence sont généralement indiquées sur l'écran par les ?
+   A) Zones de couleur rouge ou magenta
+   B) Zones vierges où il n'y a pas de couleur
+   C) Zones de couleur verte ou jaune
+   D) Zones colorées en noir
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q165
+
+
+##############################################################################
+#  NAVIGATION DE SURFACE (RNAV)
+##############################################################################
+
+180) Quelle affirmation sur la RNAV est correcte ?
+   A) Les routes RNAV ne sont utilisées que dans les zones terminales afin d'utiliser plus efficacement les installations d'approche et d'atterrissage d'un aéroport
+   B) Une méthode de navigation qui permet à l'aéronef d'opérer sur n'importe quelle trajectoire de vol souhaitée
+   C) En général, les routes RNAV coïncident avec la route standard afin d'utiliser au mieux les stations VOR/DME disponibles
+   D) Tous les waypoints des routes RNAV sont appelés stations fantômes
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q130
+
+181) L'un des avantages de la RNAV est :
+   A) La RNAV permet aux aéronefs d'emprunter une trajectoire de vol plus directe sans avoir à survoler des installations au sol
+   B) RNAV permet aux aéronefs de voler en vol RNAV avec une séparation de 500 pieds
+   C) La RNAV permet aux pilotes de gérer la séparation horizontale et verticale avec d'autres aéronefs sans obtenir d'autorisation ATC
+   D) RNAV permet d'obtenir l'autorisation ATC par radio HF sans avoir à établir de contact radio
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q131
+
+182) Un système RNAV tridimensionnel a la capacité de naviguer sur :
+   A) Le plan horizontal et le système de gestion de croisière
+   B) Le plan horizontal et le système de gestion de la vitesse
+   C) Le plan horizontal, le plan vertical et la fonction de synchronisation
+   D) Le plan horizontal et le plan vertical
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q132
+
+183) La fonction de navigation de l'indicateur de situation horizontale (HSI) par rapport aux systèmes de navigation de surface est :
+   A) L'indication de l'écart latéral (XTK)
+   B) L'indication de la RNP
+   C) L'indication de la composante du vent
+   D) L'indication de l'erreur d'angle de route latérale (TKE)
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q133
+
+184) La RNAV de précision (P-RNAV) nécessitait une précision de suivi de :
+   A) Écart type de 0,25 NM ou mieux
+   B) Écart type de 1,00 NM ou mieux
+   C) Écart type de 1,5 NM ou mieux
+   D) Écart type de 0,5 NM ou mieux
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q134
+
+185) La RNAV de base nécessite une précision de suivi de :
+   A) ± 3 NM ou mieux pendant 90 % du temps de vol
+   B) ± 2 NM ou mieux pendant 75 % du temps de vol
+   C) ± 5 NM ou mieux pendant 95 % du temps de vol
+   D) ± 5 NM ou mieux tout au long du vol
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q135
+
+186) Laquelle des entrées suivantes d'un système de navigation de surface (R-NAV) provient d'un système externe et non embarqué ?
+   A) Radiale/distance du VOR/DME
+   B) Cap magnétique
+   C) Position du système de navigation inertielle (INS)
+   D) Altitude pression
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q136
+
+187) Le système RNAV 3D fournit :
+   A) Guidage de profil horizontal et vertical
+   B) RNAV 2D plus guidage horaire
+   C) Guidage horizontal, vertical et temporel
+   D) RNAV 2D plus contrôle de vitesse
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q137
+
+188) Parmi les combinaisons suivantes de sources de navigation, lesquelles fournissent suffisamment d'informations à l'équipement RNAV pour calculer le vecteur vent :
+   A) Système compas et IRS
+   B) Sortie GPS et boussole
+   C) IRS et GPS
+   D) IRS et calculateur de données aérodynamiques
+   ➜ Réponse : D
+   Remarque : L'IRS fournit la vitesse sol, la route et le cap ; l'ADC fournit la TAS. Le triangle des vitesses donne alors le vent.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q138
+
+189) Quelles informations sont requises pour entrer un waypoint ou une station fantôme dans un système RNAV (VOR/DME) ?
+   A) Radial et distance entre la station VOR/DME et le Waypoint ou la station fantôme
+   B) Route magnétique et distance entre l'avion et le Waypoint ou la station fantôme
+   C) Route magnétique et distance à la VOR/DME entre le Waypoint ou la station fantôme
+   D) Radial entre au minimum deux stations VOR et le Waypoint ou la station fantôme
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q139
+
+190) Quelle est l'écart latéral de route (XTK) indiquée sur un système RNAV ?
+   A) La distance le long d'une trace entre deux waypoints
+   B) La distance entre la position réelle et la trace orthodromique entre deux waypoints actifs
+   C) La distance entre la position aérienne et la trajectoire prévue
+   D) La distance entre la position aérienne et la trajectoire orthodromique entre deux waypoints actifs
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q140
+
+191) Les entrées d'informations utilisées pour atteindre la RNAV requise peuvent être :
+      1) NDB
+      2) IRS
+      3) VOR/DME
+      4) GNSS
+   La combinaison regroupant toutes les affirmations correctes est :
+   A) 2 et 4
+   B) 1, 2, 3 et 4
+   C) 2, 3 et 4
+   D) 1, 2 et 3
+   ➜ Réponse : C
+   Remarque : Le NDB n'est pas une source admise pour la RNAV.
+   Source : Exercices RDO 2025 (mai/juin 2025) Q141
+
+
+##############################################################################
+#  GNSS / GPS NAVSTAR
+##############################################################################
+
+192) Les éléments de base du système de navigation par satellite NAVSTAR/GPS sont :
+   A) Station de contrôle principale, station de surveillance et antennes au sol
+   B) Antenne, le récepteur et l'unité centrale de commande (CDU)
+   C) Horloge atomique, alimentation et transpondeur
+   D) Segments de contrôle, d'espace et d'utilisateurs
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q166
+
+193) L'une des tâches du segment de contrôle du système de navigation par satellite NAVSTAR/GPS est de :
+   A) Fabriquer et lancer les satellites
+   B) Surveiller l'état des satellites
+   C) Manipuler les signaux des satellites sélectionnés pour réduire la précision de la détermination de la position
+   D) Accorder et surveiller les autorisations des utilisateurs
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q167
+
+194) La tâche principale du segment utilisateur (récepteur) du système de navigation par satellite NAVSTAR/GPS est de calculer la position du récepteur en :
+   A) Sélectionnant automatiquement les satellites appropriés pour suivre les signaux et mesurer le temps mis par les signaux des satellites pour atteindre le récepteur
+   B) Transmettant des signaux qui, à partir du temps pris, servent à déterminer la distance au satellite
+   C) Pour surveiller l'état des satellites, déterminer leurs positions et mesurer le temps
+   D) Surveillant les plans orbitaux des satellites
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q168
+
+195) La forme géométrique du système de référence du système de navigation par satellite NAVSTAR/GPS, défini comme WGS 84, est :
+   A) Un modèle mathématique qui décrit la forme exacte de la Terre
+   B) Une sphère
+   C) Un ellipsoïde
+   D) Un géoïde
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q169
+
+196) Combien de temps faut-il à un satellite NAVSTAR/GPS pour orbiter autour de la Terre :
+   A) Environ 12 heures (1/2 journée sidérale)
+   B) Environ 24 heures (un jour sidéral)
+   C) 12 jours
+   D) 365 jours car les satellites sont situés sur une orbite géostationnaire
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q170
+
+197) À quelle hauteur approximative au-dessus de l'ellipsoïde WGS-84 les satellites NAVSTAR/GPS tournent-ils autour de la Terre ?
+   A) 10 900 km
+   B) 36 000 km
+   C) 19 500 km
+   D) 20200 km
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q171
+
+198) Les plans orbitaux du système de navigation par satellite NAVSTAR/GPS sont :
+   A) Incliné à 55° par rapport au plan équatorial
+   B) Incliné à 55° par rapport à l'axe de la terre
+   C) Incliné à 90° par rapport au plan équatorial
+   D) Parallèle au plan équatorial
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q172
+
+199) En ce qui concerne le système de navigation par satellite NAVSTAR/GPS, laquelle des affirmations suivantes décrit correctement le terme signal « bruit pseudo-aléatoire (PRN) » :
+   A) Le PRN est le brouillage atmosphérique qui affecte les signaux transmis par les satellites
+   B) PRN décrit le bruit de fond électromagnétique continu qui existe dans l'espace
+   C) Le PRN se produit dans le récepteur. Cela est dû au fait que le signal d'un satellite est reçu dans différentes directions (effet multitrajet)
+   D) PRN est un code utilisé pour l'identification des satellites et la mesure du temps mis par le signal pour atteindre le récepteur
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q173
+
+200) Parmi les codes suivants du système de navigation par satellite NAVSTAR/GPS, lesquels peuvent être traités par des récepteurs de l'aviation civile « non autorisés » ?
+   A) P
+   B) C/A
+   C) C/A et P
+   D) P et Y
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q174
+
+201) Les données d'almanach stockées dans le récepteur du système de navigation par satellite NAVSTAR/GPS sont utilisées pour :
+   A) Identification rapide des signaux reçus provenant de satellites visibles
+   B) Reconnaissance si la disponibilité sélective (SA) est opérationnelle
+   C) Attribution des codes PRN (bruit pseudo-aléatoire) reçus au satellite approprié
+   D) Correction de l'erreur d'horloge du récepteur
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q175
+
+202) Comment un récepteur de système de navigation par satellite NAVSTAR/GPS reconnaît-il lequel des signaux reçus appartient à quel satellite ?
+   A) Le décalage Doppler est unique à chaque satellite
+   B) Le récepteur détecte la direction à partir de laquelle les signaux sont reçus et compare ces informations avec les positions calculées des satellites
+   C) Chaque satellite transmet son signal sur une fréquence distincte
+   D) Chaque satellite transmet son signal, sur des fréquences communes, avec un code de bruit pseudo-aléatoire individuel
+   ➜ Réponse : D
+   Source : Exercices RDO 2025 (mai/juin 2025) Q176
+
+203) Laquelle des erreurs suivantes peut être compensée par un récepteur NAVSTAR/GPS comparant les fréquences L1 et L2 ?
+   A) Ionosphérique
+   B) Trajets multiples
+   C) Troposphérique
+   D) Bruit du récepteur
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q177
+
+204) La distance entre un satellite NAVSTAR/GPS et le récepteur est :
+   A) Calculé à partir du décalage Doppler des fréquences connues
+   B) Calculé, à l'aide du système de référence WGS-84, à partir des positions connues du satellite et du récepteur
+   C) Déterminé par le temps nécessaire au signal pour arriver du satellite multiplié par la vitesse de la lumière
+   D) Déterminé par le déphasage du code PRN (pseudo random noise) multiplié par la vitesse de la lumière
+   ➜ Réponse : C
+   Source : Exercices RDO 2025 (mai/juin 2025) Q178
+
+205) Quel est le nombre minimum de satellites NAVSTAR/GPS requis pour produire une position 3D indépendante et précise ?
+   A) 4
+   B) 5
+   C) 24
+   D) 3
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q179
+
+206) L'une des tâches du segment de contrôle GPS est :
+   A) Détecter les dysfonctionnements des satellites
+   B) Calculer et transmettre les corrections différentielles aux utilisateurs
+   C) Pour calculer la précision du GPS
+   D) Contrôler en permanence le mouvement des satellites GPS
+   ➜ Réponse : A
+   Source : Exercices RDO 2025 (mai/juin 2025) Q180
+
+207) En utilisant le GPS, les informations de position principales se présentent sous la forme :
+   A) Sphères avec l'avion au centre des sphères
+   B) Sphères avec les satellites au centre des sphères
+   C) Relèvement et distance aux satellites
+   D) Position tridimensionnelle, avec le centre de la Terre comme point de référence
+   ➜ Réponse : B
+   Source : Exercices RDO 2025 (mai/juin 2025) Q181
+
+208) Quelles sont les données transmises par les satellites GPS NAVSTAR ?
+      1) Décalage de l'horloge satellite par rapport à UTC
+      2) Données éphémérides
+      3) Données de santé
+      4) Retards ionosphériques
+      5) Activité solaire
+   A) 1, 2, 3, 4 et 5
+   B) 2, 3, 4 seulement
+   C) 1, 2 et 3 uniquement
+   D) 1, 2, 3 et 4 uniquement
+   ➜ Réponse : D
+   Remarque : Le message de navigation contient la correction d'horloge, les éphémérides, l'état de santé (et l'almanach) ainsi que le modèle de correction ionosphérique ; pas d'« activité solaire ».
+   Source : Exercices RDO 2025 (mai/juin 2025) Q182

@@ -1,0 +1,859 @@
+==============================================================================
+  NAVIGATION GÉNÉRALE (NAV, E-061 RAM) — RECUEIL DE QCM NETTOYÉ ET CORRIGÉ
+==============================================================================
+
+  90 questions uniques classées par thème, avec la réponse sous chaque question.
+  Recueil obtenu à partir de 5 documents d'origine (98 questions, dont 8 doublons fusionnés) :
+    - E-061 01 Éléments (29 Q)
+    - E-061 02 Compas (8 Q)
+    - E-061 03 Cartes (22 Q)
+    - E-061 04 Estime (27 Q)
+    - E-061 05 Suivi (12 Q)
+  Aucun document ne contenait de corrigé : toutes les réponses ont été établies et vérifiées
+  (calculs détaillés en remarque). Texte remis en forme : en-têtes et pieds de page
+  supprimés, lettres des propositions ramenées à A/B/C/D, fautes de saisie corrigées.
+
+  Légende :
+    ➜ Réponse     : la bonne réponse
+    Remarque      : explication, précision ou calcul
+    ⚠            : question défectueuse (figure manquante, énoncé ambigu) ou réponse discutable
+    Source        : document(s) d'origine et numéro de la question (doublons fusionnés)
+
+  SOMMAIRE
+    ÉLÉMENTS : TERRE, UNITÉS, HEURES, DIRECTIONS ET DISTANCES
+        Q1 à Q16 (16 questions)
+    COMPAS MAGNÉTIQUE : NORDS, DÉCLINAISON, DÉVIATION, ERREURS DU COMPAS
+        Q17 à Q28 (12 questions)
+    CARTES : ÉCHELLES, PROJECTIONS, ORTHODROMIE ET LOXODROMIE
+        Q29 à Q47 (19 questions)
+    NAVIGATION À L'ESTIME : CALAGES, TRIANGLE DES VITESSES, CAPS ET ROUTES, CALCULS
+        Q48 à Q73 (26 questions)
+    MÉTHODES ET SUIVI DE LA NAVIGATION : CORRECTIONS DE ROUTE, CARBURANT, DESCENTE
+        Q74 à Q90 (17 questions)
+
+
+##############################################################################
+#  ÉLÉMENTS : TERRE, UNITÉS, HEURES, DIRECTIONS ET DISTANCES
+##############################################################################
+
+1) La circonférence de la Terre est :
+   A) exactement de 40 000 km
+   B) aux environs de 40 000 km
+   C) obtenue avec le rayon de 6 357 km
+   D) aux environs de 40 000 NM
+   ➜ Réponse : B
+   Remarque : Environ 40 000 km, soit 21 600 NM (360° × 60'). Le rayon polaire de 6 357 km ne donne pas la circonférence moyenne.
+   Source : E-061 01 Éléments Q1
+
+2) La Terre tourne autour de l'axe des pôles :
+   A) dans le sens direct dans un repère de référence
+   B) en étant inclinée de 23°27' par rapport à l'équateur
+   C) en une période approximative d'une année
+   D) en exactement vingt-quatre heures et zéro minute
+   ➜ Réponse : A
+   Remarque : Rotation d'ouest en est (sens direct). Le jour sidéral dure 23 h 56 min ; les 23°27' mesurent l'inclinaison de l'axe sur la normale à l'écliptique.
+   Source : E-061 01 Éléments Q2
+
+3) La Terre tourne autour du Soleil :
+   A) en une période de 24 heures exactement
+   B) en un peu plus de 365 jours
+   C) dans le sens rétrograde dans un repère de référence
+   D) en étant inclinée de 23°27' par rapport à l'équateur
+   ➜ Réponse : B
+   Remarque : Année tropique ≈ 365,24 jours.
+   Source : E-061 01 Éléments Q3
+
+4) Par définition, un petit cercle est l'intersection de la surface terrestre avec un plan :
+   A) perpendiculaire à l'équateur
+   B) parallèle à l'axe des pôles
+   C) contenant le centre de la Terre
+   D) ne contenant pas le centre de la Terre
+   ➜ Réponse : D
+   Remarque : Un plan contenant le centre de la Terre définit un grand cercle.
+   Source : E-061 01 Éléments Q4
+
+5) Par définition, un nautical mile (1 NM) est la longueur obtenue avec :
+   A) une minute (1') sexagésimale d'arc de grand cercle
+   B) un degré (1°) sexagésimal d'arc de grand cercle
+   C) une minute (1') centésimale d'arc de grand cercle
+   D) la multiplication par 1,852 de la valeur en km
+   ➜ Réponse : A
+   Remarque : 1 NM = 1 852 m. Pour passer des NM aux km, on multiplie par 1,852 (et non l'inverse).
+   Source : E-061 01 Éléments Q5
+
+6) La valeur en km/h correspondant à 200 MPH est :
+   A) 370
+   B) 322
+   C) 270
+   D) 124
+   ➜ Réponse : B
+   Remarque : 1 mile terrestre = 1,609 km : 200 × 1,609 ≈ 322 km/h.
+   Source : E-061 01 Éléments Q6
+
+7) Déterminer l'heure UTC et l'heure locale Tcg à Ivato (18°49'S, 047°30'E) lorsqu'il est 10 h 00 en heure du fuseau :
+   A) 1300 UTC, 0950 Tcg
+   B) 0700 UTC, 0950 Tcg
+   C) 1300 UTC, 1010 Tcg
+   D) 0700 UTC, 1010 Tcg
+   ➜ Réponse : D
+   Remarque : Fuseau de Madagascar UTC+3 : 10 h 00 - 3 h donne 07 h 00 UTC. Longitude 47°30'E soit 3 h 10 min (4 min par degré) : Tcg = 07 h 00 + 3 h 10 = 10 h 10.
+   Source : E-061 01 Éléments Q11
+
+8) Vous entendez : « le vent est du 040 pour 20 kt ». Cela signifie que :
+   A) la couche d'inversion du vent est au niveau de vol 40 (FL 40)
+   B) l'angle entre le nord et la direction d'où vient le vent est de 40°
+   C) la vitesse du vent est exactement de 40 km/h
+   D) l'angle entre le nord et la direction où va le vent est de 40°
+   ➜ Réponse : B
+   Source : E-061 01 Éléments Q12
+
+9) La dérive est :
+   A) l'angle entre le cap magnétique et la route compas
+   B) l'angle qui va du nord vrai vers la trajectoire de l'avion
+   C) l'angle qui va de l'axe de l'avion vers la trajectoire
+   D) fonction de l'altitude de vol de l'avion
+   ➜ Réponse : C
+   Remarque : B définit la route vraie.
+   Source : E-061 01 Éléments Q13
+
+10) La distance entre FMMI (18°48'S ; 047°32'E), Dm 15°W, et Vangaindrano FMSU (23°22'S ; 047°31'E), Dm 21°W, est de :
+   A) 274 NM
+   B) 205 NM
+   C) 266 NM
+   D) 373 NM
+   ➜ Réponse : A
+   Remarque : Points quasiment sur le même méridien : Δlat = 4°34', soit 274' et donc 274 NM. Les déclinaisons sont sans effet sur la distance.
+   Source : E-061 01 Éléments Q14 ; E-061 01 Éléments Q24 ; E-061 01 Éléments Q25
+
+11) La distance entre MXT (18°07'S ; 044°04'E), Dm 12°W, et TMM (18°07'S ; 049°20'E), Dm 15°W, est de :
+   A) 556 NM
+   B) 316 NM
+   C) 300 NM
+   D) 144 NM
+   ➜ Réponse : C
+   Remarque : Même latitude : Δlong = 5°16', soit 316', × cos 18,1° ≈ 316 × 0,950 ≈ 300 NM.
+   Source : E-061 01 Éléments Q20
+
+12) La distance entre DIE (12°20'S ; 049°20'E), Dm 09°W, et TMM (18°07'S ; 049°20'E), Dm 15°W, est de :
+   A) 316 NM
+   B) 330 NM
+   C) 347 NM
+   D) 540 NM
+   ➜ Réponse : C
+   Remarque : Même méridien : Δlat = 5°47', soit 347 NM.
+   Source : E-061 01 Éléments Q21
+
+13) La route magnétique de MXT (18°07'S ; 044°04'E), Dm 11°W, vers TMM (18°07'S ; 049°20'E), Dm 15°W, avec X -12°, est de :
+   A) 090°
+   B) 283°
+   C) 103°
+   D) 115°
+   ➜ Réponse : C
+   Remarque : Route vraie plein est (090°). Déclinaison moyenne ≈ 13°W : Rm = Rv - Dm = 090 + 13 = 103°. ⚠ La donnée « X -12° » (et Dm 11°W au lieu de 12°W à MXT) est incohérente ; la dérive n'intervient pas dans une route.
+   Source : E-061 01 Éléments Q22
+
+14) Soient les points Vangaindrano FMSU (23°22'S ; 047°31'E), Dm 21°W, et Toliara FMST (23°22'S ; 043°43'E), Dm 19°W. La distance entre FMSU et FMST est de :
+   A) 178 NM
+   B) 209 NM
+   C) 228 NM
+   D) 456 NM
+   ➜ Réponse : B
+   Remarque : Même latitude : Δlong = 3°48', soit 228', × cos 23,37° ≈ 228 × 0,918 ≈ 209 NM.
+   Source : E-061 01 Éléments Q23 ; E-061 01 Éléments Q28
+
+15) La distance entre Ivato (18°48'S ; 047°29'E), Dm 15°W, et les Grandes Glorieuses (11°21'S ; 047°28'E), Dm 08°W, est de :
+   A) 453 NM
+   B) 447 NM
+   C) 438 NM
+   D) 99 NM
+   ➜ Réponse : B
+   Remarque : Quasiment le même méridien : Δlat = 7°27', soit 447 NM.
+   Source : E-061 01 Éléments Q26
+
+16) La distance entre Antsiranana (12°19'S ; 049°20'E), Dm 09°W, et Mohéli (12°18'S ; 043°50'E), Dm 08°W, est de :
+   A) 390 NM
+   B) 330 NM
+   C) 322 NM
+   D) 102 NM
+   ➜ Réponse : C
+   Remarque : Quasiment la même latitude : Δlong = 5°30', soit 330', × cos 12,3° ≈ 330 × 0,977 ≈ 322 NM.
+   Source : E-061 01 Éléments Q27
+
+
+##############################################################################
+#  COMPAS MAGNÉTIQUE : NORDS, DÉCLINAISON, DÉVIATION, ERREURS DU COMPAS
+##############################################################################
+
+17) Le cap magnétique est l'angle qui va du nord :
+   A) magnétique vers l'axe longitudinal de l'avion
+   B) magnétique vers la trajectoire de l'avion
+   C) vrai vers l'axe longitudinal de l'avion
+   D) vrai vers la trajectoire de l'avion
+   ➜ Réponse : A
+   Remarque : Question sans numéro dans le document (insérée entre Q13 et Q14). B : route magnétique ; C : cap vrai ; D : route vraie.
+   Source : E-061 01 Éléments Q13bis
+
+18) Le QFU (orientation de la piste) s'exprime par rapport au :
+   A) nord compas
+   B) nord magnétique
+   C) nord géographique
+   D) nord grille
+   ➜ Réponse : B
+   Source : E-061 01 Éléments Q15
+
+19) En un lieu donné, la déclinaison magnétique :
+   A) dépend du type de compas installé
+   B) dépend du cap magnétique
+   C) varie dans le temps
+   D) varie avec l'altitude
+   ➜ Réponse : C
+   Remarque : Variation séculaire (quelques minutes d'arc par an). C'est la déviation qui dépend du compas et du cap.
+   Source : E-061 01 Éléments Q16
+
+20) La déviation du compas est l'angle qui va du nord :
+   A) vrai vers le nord compas
+   B) magnétique vers le nord compas
+   C) compas vers le nord magnétique
+   D) compas vers le nord vrai
+   ➜ Réponse : B
+   Source : E-061 01 Éléments Q18
+
+21) Le compas est un instrument qui indique :
+   A) le cap vrai
+   B) la route magnétique
+   C) le cap magnétique
+   D) le cap compas
+   ➜ Réponse : D
+   Remarque : Le compas indique le cap compas ; le cap magnétique s'obtient en corrigeant la déviation.
+   Source : E-061 02 Compas Q1
+
+22) Dans l'hémisphère Sud, en cap à l'ouest, dans le cas d'une décélération, la rose d'un compas à lecture directe tourne :
+   A) dans le sens anti-horaire, avec un virage apparent vers le nord
+   B) dans le sens horaire, avec un virage apparent vers le sud
+   C) dans le sens horaire, avec un virage apparent vers le nord
+   D) dans le sens anti-horaire, avec un virage apparent vers le sud
+   ➜ Réponse : A
+   Remarque : Dans l'HS, l'erreur d'accélération est inversée par rapport à l'HN : l'accélération donne un virage apparent vers le sud, la décélération vers le nord. Cap 270° vers le nord : le cap affiché augmente, comme en virage à droite, et la rose tourne dans le sens anti-horaire (vue de dessus).
+   Source : E-061 02 Compas Q2
+
+23) Dans l'hémisphère Sud, en cap à l'ouest, dans le cas d'une accélération, la rose d'un compas à lecture directe tourne :
+   A) dans le sens horaire, avec un virage apparent vers le nord
+   B) dans le sens anti-horaire, avec un virage apparent vers le sud
+   C) dans le sens anti-horaire, avec un virage apparent vers le nord
+   D) dans le sens horaire, avec un virage apparent vers le sud
+   ➜ Réponse : D
+   Remarque : Accélération dans l'HS : virage apparent vers le sud. Cap 270° vers le sud : le cap diminue (virage apparent à gauche) et la rose tourne dans le sens horaire.
+   Source : E-061 02 Compas Q3
+
+24) Dans l'hémisphère Sud, en cap à l'est, dans le cas d'une accélération, la rose d'un compas à lecture directe tourne :
+   A) dans le sens horaire, avec un virage apparent vers le sud
+   B) dans le sens anti-horaire, avec un virage apparent vers le sud
+   C) dans le sens anti-horaire, avec un virage apparent vers le nord
+   D) dans le sens horaire, avec un virage apparent vers le nord
+   ➜ Réponse : B
+   Remarque : Accélération dans l'HS : virage apparent vers le sud. Cap 090° vers le sud : le cap augmente (virage apparent à droite) et la rose tourne dans le sens anti-horaire.
+   Source : E-061 02 Compas Q4
+
+25) Dans l'hémisphère Sud, en cap à l'est, dans le cas d'une décélération, la rose d'un compas à lecture directe tourne :
+   A) dans le sens anti-horaire, avec un virage apparent vers le nord
+   B) dans le sens horaire, avec un virage apparent vers le sud
+   C) dans le sens horaire, avec un virage apparent vers le nord
+   D) dans le sens anti-horaire, avec un virage apparent vers le sud
+   ➜ Réponse : C
+   Remarque : Décélération dans l'HS : virage apparent vers le nord. Cap 090° vers le nord : le cap diminue et la rose tourne dans le sens horaire. (Le document porte « ac décélération » : résidu de saisie.)
+   Source : E-061 02 Compas Q5
+
+26) Durant le décollage sur la piste 11 à Ivato, la rose du compas magnétique :
+   A) tourne en indiquant un virage apparent vers le nord
+   B) tourne en indiquant un virage apparent vers le sud
+   C) donne une indication stable (paresseuse) due au balourd
+   D) indique la direction de la piste, qui est de 114°
+   ➜ Réponse : B
+   Remarque : Accélération sur un cap proche de l'est, dans l'hémisphère Sud : virage apparent vers le sud.
+   Source : E-061 02 Compas Q6
+
+27) Le compas donne des indications erronées dans les conditions suivantes :
+      1) turbulence
+      2) virage
+      3) fort vent traversier
+      4) accélération et décélération
+   Choisir la combinaison correcte :
+   A) 1, 2, 3
+   B) 1, 2, 4
+   C) 1, 3, 4
+   D) 2, 3, 4
+   ➜ Réponse : B
+   Remarque : Le vent traversier n'a aucune action sur le compas.
+   Source : E-061 02 Compas Q7
+
+28) Durant l'atterrissage sur la piste 11 à Ivato, la rose du compas magnétique indiquera approximativement :
+   A) 011°
+   B) 100°
+   C) 114°
+   D) 130°
+   ➜ Réponse : B
+   Remarque : Décélération sur un cap proche de l'est, dans l'HS : virage apparent vers le nord, donc indication inférieure au QFU.
+   Source : E-061 02 Compas Q8
+
+
+##############################################################################
+#  CARTES : ÉCHELLES, PROJECTIONS, ORTHODROMIE ET LOXODROMIE
+##############################################################################
+
+29) Soient les points A TMM (18°05'S ; 049°25'E) et B FXE352 EUROPA (22°20'S ; 040°20'E). Si la route vraie de départ de l'orthodromie AB est 245°, quelle est la route vraie loxodromique AB ?
+   A) 255°
+   B) 247°
+   C) 243°
+   D) 238°
+   ➜ Réponse : B
+   Remarque : Convergence ≈ Δlong × sin(lat moyenne) ≈ 9°05' × sin 20,2° ≈ 3,1°, soit un écart de 1,6° entre ortho et loxo. L'orthodromie s'incurve vers le pôle (sud) : elle part plus au sud que la loxodromie, d'où Rv loxo ≈ 245° + 1,6° ≈ 247°.
+   Source : E-061 01 Éléments Q17
+
+30) La carte généralement utilisée pour la navigation dans les zones polaires est basée sur une :
+   A) projection Lambert conforme
+   B) projection stéréographique
+   C) projection gnomonique
+   D) projection Mercator directe
+   ➜ Réponse : B
+   Remarque : Stéréographique polaire.
+   Source : E-061 03 Cartes Q1
+
+31) La carte généralement utilisée pour la navigation à Madagascar est basée sur une projection :
+   A) gnomonique
+   B) Mercator directe
+   C) Lambert conforme
+   D) stéréographique
+   ➜ Réponse : C
+   Remarque : Cartes aéronautiques OACI (1/500 000, 1/1 000 000) en projection conique conforme de Lambert.
+   Source : E-061 03 Cartes Q2
+
+32) Sur une carte dont l'échelle est de 1/250 000, 4 centimètres représentent :
+   A) 1 mile nautique
+   B) 10 miles nautiques
+   C) 1 km
+   D) 10 km
+   ➜ Réponse : D
+   Remarque : 4 cm × 250 000 donne 1 000 000 cm, soit 10 km.
+   Source : E-061 03 Cartes Q3 ; E-061 03 Cartes Q4
+
+33) Une carte sur laquelle 5 centimètres représentent une distance au sol de 50 kilomètres est à l'échelle :
+   A) 1/250 000
+   B) 1/500 000
+   C) 1/100 000
+   D) 1/1 000 000
+   ➜ Réponse : D
+   Remarque : 50 km = 5 000 000 cm ; 5/5 000 000 donne 1/1 000 000.
+   Source : E-061 03 Cartes Q5 ; E-061 03 Cartes Q6
+
+34) Sur une carte de navigation, une distance de 49 NM est représentée par 7 cm. L'échelle de la carte est approximativement de :
+   A) 1/130 000
+   B) 1/1 300 000
+   C) 1/700 000
+   D) 1/7 000 000
+   ➜ Réponse : B
+   Remarque : 49 NM ≈ 90,7 km, soit 9 074 800 cm ; divisé par 7 cm, on obtient environ 1/1 296 000.
+   Source : E-061 03 Cartes Q7
+
+35) La distance mesurée entre deux points sur une carte de navigation est de 42 mm. L'échelle de la carte est de 1/500 000. La distance réelle en kilomètres entre ces deux points est de :
+   A) 210 km
+   B) 21 km
+   C) 2,1 km
+   D) 1,2 km
+   ➜ Réponse : B
+   Remarque : 42 mm × 500 000 donne 21 000 000 mm, soit 21 km.
+   Source : E-061 03 Cartes Q8
+
+36) Pour effectuer un trajet, vous mesurez une route sur la carte au 1/1 000 000. C'est une route :
+   A) compas
+   B) vraie
+   C) grille
+   D) magnétique
+   ➜ Réponse : B
+   Remarque : Sur la carte, les routes se mesurent par rapport aux méridiens (nord vrai).
+   Source : E-061 03 Cartes Q9 ; E-061 03 Cartes Q10
+
+37) Par 60°S, l'échelle d'une carte Mercator est de 1/5 000 000. La distance sur la carte entre C (60°S - 008°E) et D (60°S - 008°W) est de :
+   A) 4,4 cm (24 NM au 1/1 000 000)
+   B) 8,9 cm (48 NM au 1/1 000 000)
+   C) 17,8 cm (96 NM au 1/1 000 000)
+   D) 13,3 cm (72 NM au 1/1 000 000)
+   ➜ Réponse : C
+   Remarque : Δlong = 16°, soit 960', × cos 60° = 480 NM ≈ 889 km. 88 896 000 cm / 5 000 000 ≈ 17,8 cm.
+   Source : E-061 03 Cartes Q11 ; E-061 03 Cartes Q12
+
+38) Sur une carte Mercator, au parallèle 60°S, on mesure 20 cm entre les méridiens 002°W et 008°E. L'unité de cette carte en 60°S est :
+   A) 2/3 mm/NM
+   B) 3/2 mm/NM
+   C) 3 mm/NM
+   D) 15 mm/NM
+   ➜ Réponse : A
+   Remarque : 10° de longitude à 60°S, soit 600' × cos 60° = 300 NM. 200 mm / 300 NM donne 2/3 mm/NM. (Le document porte « 3 mm/NM NM/mm » en C.)
+   Source : E-061 03 Cartes Q13
+
+39) Sur une carte Mercator, on mesure 9 cm sur l'équateur entre les méridiens 001°W et 002°E. L'unité de cette carte en 60°S est :
+   A) 1 mm/NM
+   B) 1,8 mm/NM
+   C) 9 mm/NM
+   D) 18 mm/NM
+   ➜ Réponse : A
+   Remarque : À l'équateur : 90 mm pour 180 NM, soit 0,5 mm/NM. L'échelle Mercator croît en 1/cos(lat) : à 60°S, 0,5 × 2 = 1 mm/NM.
+   Source : E-061 03 Cartes Q14
+
+40) Sur une carte quelconque, la concavité :
+   A) de la loxodromie est tournée vers le point de concours des méridiens
+   B) de la loxodromie est tournée vers le lieu d'échelle minimum
+   C) de l'orthodromie est tournée vers le pôle
+   D) de l'orthodromie est tournée vers l'équateur
+   ➜ Réponse : A
+   Remarque : Règles générales : loxodromie concave vers le point de concours des méridiens, orthodromie concave vers le lieu d'échelle minimum. D n'est vrai que sur la Mercator.
+   Source : E-061 03 Cartes Q15
+
+41) Sur une carte quelconque, la concavité :
+   A) de l'orthodromie est tournée vers le point de concours des méridiens
+   B) de l'orthodromie est tournée vers le lieu d'échelle minimum
+   C) de la loxodromie est tournée vers le pôle
+   D) de la loxodromie est tournée vers l'équateur
+   ➜ Réponse : B
+   Remarque : Complément de la question précédente (règles générales de concavité).
+   Source : E-061 03 Cartes Q16
+
+42) Sur une carte Lambert conforme de parallèle origine L0 20°S, entre FMSU (23°22'S ; 047°31'E) et FMST (23°22'S ; 043°43'E) :
+   A) l'orthodromie et la loxodromie se trouvent au sud de la droite-carte
+   B) l'orthodromie se trouve au sud de la droite-carte et la loxodromie au nord
+   C) l'orthodromie se trouve au nord de la droite-carte et la loxodromie au sud
+   D) l'orthodromie et la loxodromie se trouvent au nord de la droite-carte
+   ➜ Réponse : B
+   Remarque : La loxodromie est concave vers le pôle Sud (point de concours), donc au nord de la droite-carte. L'orthodromie est concave vers L0 (au nord des points), donc au sud.
+   Source : E-061 03 Cartes Q17
+
+43) Sur une carte Lambert conforme de parallèle origine L0 10°S, entre MXT (18°07'S ; 044°04'E) et TMM (18°07'S ; 049°20'E) :
+   A) l'orthodromie se trouve au nord de la droite-carte et la loxodromie au sud
+   B) l'orthodromie et la loxodromie se trouvent au nord de la droite-carte
+   C) l'orthodromie et la loxodromie se trouvent au sud de la droite-carte
+   D) l'orthodromie se trouve au sud de la droite-carte et la loxodromie au nord
+   ➜ Réponse : D
+   Remarque : Points au sud de L0 : même configuration que pour FMSU-FMST.
+   Source : E-061 03 Cartes Q18
+
+44) Sur une carte Lambert conforme de parallèle origine L0 20°S, entre Antsiranana (12°19'S ; 049°20'E) et Mohéli (12°18'S ; 043°50'E) :
+   A) l'orthodromie et la loxodromie se trouvent au nord de la droite-carte
+   B) l'orthodromie et la loxodromie se trouvent au sud de la droite-carte
+   C) l'orthodromie se trouve au sud de la droite-carte et la loxodromie au nord
+   D) l'orthodromie se trouve au nord de la droite-carte et la loxodromie au sud
+   ➜ Réponse : A
+   Remarque : Points au nord de L0. L'orthodromie, concave vers L0 (au sud), passe au nord ; la loxodromie, concave vers le pôle Sud, passe au nord aussi.
+   Source : E-061 03 Cartes Q19
+
+45) Sur une carte Mercator directe, la droite-carte entre 2 points est :
+   A) une loxodromie
+   B) une orthodromie
+   C) un segment capable sphérique
+   D) le parallèle de contact
+   ➜ Réponse : A
+   Source : E-061 03 Cartes Q20
+
+46) Le canevas Mercator direct est un canevas :
+   A) cylindrique
+   B) quelconque
+   C) concentrique
+   D) conique
+   ➜ Réponse : A
+   Source : E-061 03 Cartes Q21
+
+47) Le canevas Lambert conforme est un canevas :
+   A) cylindrique
+   B) quelconque
+   C) concentrique
+   D) conique
+   ➜ Réponse : D
+   Source : E-061 03 Cartes Q22
+
+
+##############################################################################
+#  NAVIGATION À L'ESTIME : CALAGES, TRIANGLE DES VITESSES, CAPS ET ROUTES, CALCULS
+##############################################################################
+
+48) Vous suivez une route vraie Rv de 094° avec un vent du nord qui vous fait dériver d'environ 10°. La déclinaison magnétique étant de 10°W, vous adoptez un cap magnétique :
+   A) 074°
+   B) 114°
+   C) 084°
+   D) 094°
+   ➜ Réponse : D
+   Remarque : Vent du nord sur une route est : dérive à droite, donc correction à gauche. Cv = 094 - 10 = 084° ; Cm = Cv - Dm = 084 - (-10) = 094°.
+   Source : E-061 01 Éléments Q19
+
+49) Volant à 3 300 pieds au QNH de 1025 hPa, vous êtes :
+   A) au-dessous du FL 035
+   B) au-dessus du FL 035
+   C) au FL 035
+   D) à 3 660 ft
+   ➜ Réponse : A
+   Remarque : Le QNH dépasse 1013 de 12 hPa, soit 12 × 28 ≈ 336 ft. Altitude-pression ≈ 3 300 - 336 ≈ 2 960 ft, au-dessous du FL 035.
+   Source : E-061 04 Estime Q1
+
+50) Vous partez d'Ivato le mercredi 28 février 2018 à 22 h 00 légale, pour Nairobi située à 1 250 NM, avec une vitesse de 250 kt. L'heure d'arrivée est :
+   A) 03 h 00 UTC le 29 février
+   B) 00 h 00 UTC le 1er mars
+   C) 03 h 00 du fuseau le 29 février
+   D) 00 h 00 du fuseau le 1er mars
+   ➜ Réponse : B
+   Remarque : Départ 22 h 00 locale (UTC+3), soit 19 h 00 UTC ; vol de 1 250/250 = 5 h, arrivée 00 h 00 UTC. 2018 n'est pas bissextile : il n'y a pas de 29 février, on est donc le 1er mars.
+   Source : E-061 04 Estime Q2
+
+51) Le calage 1013 hPa est utilisé pour :
+   A) connaître son altitude par rapport au niveau de la mer
+   B) connaître sa hauteur par rapport à l'aérodrome
+   C) voler en niveau de vol au-dessous de la transition
+   D) voler en niveau de vol au-dessus de la transition
+   ➜ Réponse : D
+   Source : E-061 04 Estime Q3
+
+52) Le calage QNH est utilisé pour :
+   A) connaître son altitude par rapport au niveau de la mer
+   B) connaître sa hauteur par rapport à l'aérodrome
+   C) voler en niveau de vol au-dessous de la transition
+   D) voler en niveau de vol au-dessus de la transition
+   ➜ Réponse : A
+   Source : E-061 04 Estime Q4
+
+53) Le calage QFE est utilisé pour :
+   A) connaître son altitude par rapport au niveau de la mer
+   B) connaître sa hauteur par rapport à l'aérodrome
+   C) voler en niveau de vol au-dessous de la transition
+   D) voler en niveau de vol au-dessus de la transition
+   ➜ Réponse : B
+   Source : E-061 04 Estime Q5
+
+54) Sur un terrain d'altitude topographique 3 600 ft, le QNH est de 1024 hPa. En prenant un gradient de 30 ft/hPa, le QFE est de :
+   A) 984 hPa
+   B) 878 hPa
+   C) 904 hPa
+   D) 1004 hPa
+   ➜ Réponse : C
+   Remarque : 3 600 / 30 = 120 hPa ; QFE = 1024 - 120 = 904 hPa.
+   Source : E-061 04 Estime Q8
+
+55) Un avion équipé d'un anémomètre à erreur faible vole à une altitude de 15 000 ft. Sa vitesse propre est :
+   A) inférieure à sa vitesse indiquée
+   B) supérieure à sa vitesse indiquée
+   C) égale à sa vitesse indiquée
+   D) dépendante de la vitesse du vent
+   ➜ Réponse : B
+   Remarque : La densité diminue avec l'altitude : Vp ≈ Vi + 2 % par 1 000 ft, soit environ +30 % à 15 000 ft.
+   Source : E-061 04 Estime Q9
+
+56) Un avion de vitesse propre 100 kt suit une route vraie de 084° sur une distance de 120 NM, avec un vent moyen du 260°/20 kt. La vitesse-sol est de :
+   A) 110 kt
+   B) 80 kt
+   C) 120 kt
+   D) 100 kt
+   ➜ Réponse : C
+   Remarque : Le vent du 260° est presque arrière (4° d'écart) : Vs ≈ 100 + 20 = 120 kt.
+   Source : E-061 04 Estime Q10
+
+57) Un avion de vitesse propre 100 kt suit une route vraie de 084° sur une distance de 120 NM ; la déclinaison magnétique moyenne est de 16°W et le vent moyen du 260°/20 kt. Le cap magnétique est de :
+   A) 095°
+   B) 100°
+   C) 105°
+   D) 110°
+   ➜ Réponse : B
+   Remarque : Dérive négligeable (moins de 1°, vent arrière) : Cv ≈ 084-085°. Cm = Cv + 16 ≈ 100°.
+   Source : E-061 04 Estime Q11
+
+58) Un avion de vitesse propre 100 kt suit une route vraie de 084° sur une distance de 120 NM ; la déclinaison magnétique moyenne est de 16°W et le vent moyen du 260°/20 kt. Le temps de vol est de :
+   A) 0 h 40 min
+   B) 0 h 50 min
+   C) 1 h 00 min
+   D) 1 h 10 min
+   ➜ Réponse : C
+   Remarque : 120 NM à 120 kt : 1 h 00.
+   Source : E-061 04 Estime Q12
+
+59) Un avion de vitesse propre 100 kt suit une route vraie de 323° sur une distance de 120 NM, avec un vent moyen du 140°/20 kt. La vitesse-sol est de :
+   A) 110 kt
+   B) 115 kt
+   C) 120 kt
+   D) 125 kt
+   ➜ Réponse : C
+   Remarque : Vent quasi arrière (3° d'écart) : Vs ≈ 120 kt.
+   Source : E-061 04 Estime Q13
+
+60) La vitesse propre est de 100 kt sur une route vraie de 323°, avec une déclinaison magnétique de 16°W et un vent du 140°/20 kt. Le cap magnétique est de :
+   A) 335°
+   B) 340°
+   C) 345°
+   D) 350°
+   ➜ Réponse : B
+   Remarque : Dérive d'environ 0,6° : Cv ≈ 323,6° ; Cm = Cv + 16 ≈ 340°.
+   Source : E-061 04 Estime Q14
+
+61) Un avion de vitesse propre 100 kt suit une route vraie de 323° sur une distance de 120 NM ; la déclinaison magnétique moyenne est de 16°W et le vent moyen du 140°/20 kt. Le temps de vol est de :
+   A) 0 h 40 min
+   B) 0 h 50 min
+   C) 1 h 00 min
+   D) 1 h 10 min
+   ➜ Réponse : C
+   Remarque : 120 NM à 120 kt : 1 h 00.
+   Source : E-061 04 Estime Q15
+
+62) Vous mesurez sur votre carte une Rv de 050°. La déclinaison magnétique est de 6°W. La Rm est :
+   A) 006°
+   B) 044°
+   C) 050°
+   D) 056°
+   ➜ Réponse : D
+   Remarque : Rm = Rv - Dm = 050 - (-6) = 056°.
+   Source : E-061 04 Estime Q16
+
+63) Sur une route vraie de 270°, avec une dérive droite de 10°, une déclinaison magnétique de 14° ouest et une déviation de -2°, le cap compas est de :
+   A) 244°
+   B) 272°
+   C) 276°
+   D) 296°
+   ➜ Réponse : C
+   Remarque : Cv = Rv - X = 270 - 10 = 260° ; Cm = Cv - Dm = 260 + 14 = 274° ; Cc = Cm - d = 274 + 2 = 276°.
+   Source : E-061 04 Estime Q17
+
+64) La pression au FL 120 est de 644 hPa. Pour un avion qui reste à ce niveau 120, si la température indiquée augmente :
+   A) la pression va diminuer
+   B) la pression restera constante
+   C) la pression va augmenter
+   D) aucune des réponses ci-dessus n'est valable
+   ➜ Réponse : B
+   Remarque : Un niveau de vol est une surface isobare (altimètre calé sur 1013,25 hPa) : la pression reste 644 hPa, seule l'altitude vraie varie.
+   Source : E-061 04 Estime Q18
+
+65) La trajectoire à cap compas constant Cc cst est obtenue en adoptant la formule :
+   A) Cc cst = Rv loxo - X moy + Dm moy + d
+   B) Cc cst = Rv loxo - X moy - Dm moy - d
+   C) Cc cst = Rv loxo - X moy + Dm moy - d
+   D) Cc cst = Rv loxo - X moy - Dm moy + d
+   ➜ Réponse : B
+   Remarque : Conventions : X positive à droite, Dm positive est, d positive est. Cv = Rv - X ; Cm = Cv - Dm ; Cc = Cm - d.
+   Source : E-061 04 Estime Q19
+
+66) On donne Vp 480 kt, Cv 270°, vent du 090°/20 kt. La route et la vitesse-sol sont :
+   A) 250° - 500 kt
+   B) 270° - 500 kt
+   C) 290° - 480 kt
+   D) 270° - 460 kt
+   ➜ Réponse : B
+   Remarque : Vent arrière pur : pas de dérive, Vs = 480 + 20 = 500 kt.
+   Source : E-061 04 Estime Q20
+
+67) Un aéronef vole à la vitesse propre (TAS) de 180 kt sur la route vraie 090°. Le vent est du 045° pour 50 kt. En une heure de vol, jusqu'à quelle distance l'aéronef peut-il s'éloigner de sa base et revenir ?
+   A) 85 NM
+   B) 56 NM
+   C) 88 NM
+   D) 176 NM
+   ➜ Réponse : A
+   Remarque : Composantes : 35,4 kt de face et 35,4 kt de travers, dérive ≈ 11,3°. Vs aller ≈ 176,5 - 35,4 ≈ 141 kt ; Vs retour ≈ 176,5 + 35,4 ≈ 212 kt. Rayon d'action = 1 h × (141 × 212)/(141 + 212) ≈ 85 NM.
+   Source : E-061 04 Estime Q21
+
+68) On donne : M 0,80 ; température extérieure -50 °C ; FL 330 ; vitesse-sol 490 kt ; Dm 20°W ; Cm 140° ; dérive 11° droite. La valeur du vent vrai est :
+   A) 025°/45 kt
+   B) 200°/95 kt
+   C) 025°/47 kt
+   D) 020°/95 kt
+   ➜ Réponse : D
+   Remarque : Vp = 0,80 × 38,94 × √223 ≈ 465 kt. Cv = 140 - 20 = 120° ; Rv = 120 + 11 = 131°. Différence vectorielle (Vs au 131°/490 kt moins Vp au 120°/465 kt) : vent du 020°/95 kt environ.
+   Source : E-061 04 Estime Q22
+
+69) Un appareil survole le point A à 14 h 35 en route directe vers B. Distance A-B : 2 900 NM ; vitesse propre : 470 kt ; vent effectif moyen aller : +55 kt ; vent effectif moyen retour : -75 kt. L'heure estimée d'arrivée au point équitemps entre A et B est :
+   A) 17 h 44
+   B) 16 h 57
+   C) 18 h 46
+   D) 17 h 21
+   ➜ Réponse : B
+   Remarque : Vs aller (O) 525 kt, Vs retour (H) 395 kt. Distance au point équitemps = D × H/(O + H) = 2 900 × 395/920 ≈ 1 245 NM. Temps : 1 245/525 ≈ 2 h 22, soit 14 h 35 + 2 h 22 = 16 h 57.
+   Source : E-061 04 Estime Q23
+
+70) En considérant un vent nul, la distance parcourue par un appareil descendant de 15 000 pieds, avec une TAS de 320 kt et en maintenant un taux de descente de 3 000 pieds/min, est de :
+   A) 19,2 NM
+   B) 26,7 NM
+   C) 38,4 NM
+   D) 16,0 NM
+   ➜ Réponse : B
+   Remarque : 15 000/3 000 = 5 min ; 320 × 5/60 ≈ 26,7 NM.
+   Source : E-061 04 Estime Q24
+
+71) À 8 h 30 min, un aéronef relève une station NDB dans le gisement 315°, puis à 8 h 40 min dans le gisement 270°. Si la dérive est nulle et la vitesse-sol de 240 kt, l'aéronef est à 8 h 40 min à une distance approximative du NDB de :
+   A) 60 NM
+   B) 50 NM
+   C) 30 NM
+   D) 40 NM
+   ➜ Réponse : D
+   Remarque : Méthode 45°-90° (doublement de l'angle) : la distance au travers égale la distance parcourue, soit 240 kt × 10 min = 40 NM.
+   Source : E-061 04 Estime Q25
+
+72) Calculer le vent de face pour un vent du 035°/35 kt sur une piste orientée au 083° magnétique :
+   A) 26 kt
+   B) 31 kt
+   C) 34 kt
+   D) 24 kt
+   ➜ Réponse : D
+   Remarque : Angle de 48° : 35 × cos 48° ≈ 23,4 kt, soit environ 24 kt.
+   Source : E-061 04 Estime Q26
+
+73) Calculer le vent de travers pour un vent du 035°/35 kt sur une piste orientée au 083° magnétique :
+   A) 26 kt
+   B) 31 kt
+   C) 34 kt
+   D) 24 kt
+   ➜ Réponse : A
+   Remarque : 35 × sin 48° ≈ 26 kt (venant de la gauche).
+   Source : E-061 04 Estime Q27
+
+
+##############################################################################
+#  MÉTHODES ET SUIVI DE LA NAVIGATION : CORRECTIONS DE ROUTE, CARBURANT, DESCENTE
+##############################################################################
+
+74) En navigation, le cheminement consiste à :
+   A) suivre des lignes naturelles caractéristiques
+   B) altérer sa route pour rejoindre une ligne naturelle
+   C) prendre un cap déterminé pendant une durée déterminée
+   D) utiliser des moyens de radionavigation pour rallier un point
+   ➜ Réponse : A
+   Source : E-061 01 Éléments Q7
+
+75) En navigation, l'erreur systématique consiste à :
+   A) suivre des lignes naturelles caractéristiques
+   B) altérer sa route pour rejoindre une ligne naturelle
+   C) prendre un cap déterminé pendant une durée déterminée
+   D) utiliser des moyens de radionavigation pour rallier un point
+   ➜ Réponse : B
+   Remarque : Décalage volontaire pour savoir de quel côté tourner en arrivant sur la ligne naturelle.
+   Source : E-061 01 Éléments Q8
+
+76) En navigation, l'estime consiste à :
+   A) suivre des lignes naturelles caractéristiques
+   B) altérer sa route pour rejoindre une ligne naturelle
+   C) prendre un cap déterminé pendant une durée déterminée
+   D) utiliser des moyens de radionavigation pour rallier un point
+   ➜ Réponse : C
+   Source : E-061 01 Éléments Q9
+
+77) En navigation, la navigation radioélectrique consiste à :
+   A) suivre des lignes naturelles caractéristiques
+   B) altérer sa route pour rejoindre une ligne naturelle
+   C) prendre un cap déterminé pendant une durée déterminée
+   D) utiliser des moyens de radionavigation pour rallier un point
+   ➜ Réponse : D
+   Source : E-061 01 Éléments Q10
+
+78) En navigation, l'erreur systématique :
+   A) est l'erreur dont il faut tenir compte lorsqu'on pratique l'estime
+   B) est le cercle d'incertitude de votre position dû à des imprécisions
+   C) consiste à altérer sa route pour rejoindre une ligne naturelle
+   D) est l'incertitude que l'on tolère pour la connaissance de sa position
+   ➜ Réponse : C
+   Source : E-061 04 Estime Q6 ; E-061 04 Estime Q7
+
+79) Votre vitesse-sol est de 200 kt et votre consommation de 120 l/h. Pour effectuer un trajet de 150 NM, vous embarquez au minimum :
+   A) 90 litres plus les réserves de route
+   B) 90 litres plus la réserve réglementaire
+   C) 60 litres plus les réserves de route
+   D) 60 litres plus la réserve réglementaire
+   ➜ Réponse : B
+   Remarque : 150/200 = 0,75 h ; 0,75 × 120 = 90 l, auxquels s'ajoute la réserve réglementaire.
+   Source : E-061 05 Suivi Q1
+
+80) La formule correcte pour exprimer la pente est :
+   A) 3° ≈ 5 %
+   B) 10° ≈ 6 %
+   C) γ(%) = γ(°) × 0,6
+   D) γ(°) = γ(%) × 10/6
+   ➜ Réponse : A
+   Remarque : 1° ≈ 1,7 % (tan 3° ≈ 5,2 %), donc γ(%) ≈ γ(°) × 10/6 et γ(°) ≈ γ(%) × 0,6. C et D inversent les coefficients.
+   Source : E-061 05 Suivi Q2
+
+81) En passant la TMA 1 d'Ivato (à 60 NM de TNV) à 10 h 00 UTC, le VOR TNV est estimé à 10 h 12 UTC. L'ATC vous demande de retarder votre arrivée de 8 min (pour 10 h 20 UTC). La vitesse à adopter pour ce faire est :
+   A) 300 kt
+   B) 240 kt
+   C) 180 kt
+   D) 150 kt
+   ➜ Réponse : C
+   Remarque : 60 NM en 20 min, soit 180 kt (au lieu de 300 kt).
+   Source : E-061 05 Suivi Q3
+
+82) Au départ d'Ivato, le cap magnétique 116° est affiché pour rejoindre TE sur la route magnétique 116°. Après 6 min à une vitesse-sol de 150 kt, l'avion se trouve à 2 NM à droite de la route. Donner la dérive subie :
+   A) 4°
+   B) 6°
+   C) 8°
+   D) 10°
+   ➜ Réponse : C
+   Remarque : Distance parcourue : 15 NM. Règle du 1/60 : 2/15 × 60 = 8° (à droite).
+   Source : E-061 05 Suivi Q4
+
+83) Après 6 min à une vitesse-sol de 150 kt, l'avion se trouve à 2 NM à droite de la route. Donner la valeur du vent traversier subi :
+   A) 10 kt
+   B) 20 kt
+   C) 30 kt
+   D) 40 kt
+   ➜ Réponse : B
+   Remarque : 2 NM d'écart en 6 min : vent traversier de 20 kt (soit 150 × sin 8°).
+   Source : E-061 05 Suivi Q5
+
+84) En partant d'un point sur la radiale 225 du VOR TNV, vous lisez un gisement de 045°. Après 10 min de vol à une vitesse-sol de 120 kt, vous lisez un gisement de 090°. La distance du VOR TNV est alors de :
+   A) 10 NM
+   B) 20 NM
+   C) 30 NM
+   D) 40 NM
+   ➜ Réponse : B
+   Remarque : Doublement de l'angle (45° puis 90°) : distance égale au chemin parcouru, soit 120 kt × 10 min = 20 NM. (Le document place la proposition « D) 40NM » dans l'énoncé.)
+   Source : E-061 05 Suivi Q6
+
+85) En vous dirigeant vers le VOR TNV, à 09 h 55 UTC, vous lisez 45 NM sur le DME. À 13 h 05, heure légale, vous lisez 25 NM. Donner la vitesse-sol :
+   A) 100 kt
+   B) 120 kt
+   C) 130 kt
+   D) 140 kt
+   ➜ Réponse : B
+   Remarque : 13 h 05 légale (UTC+3) correspond à 10 h 05 UTC. 20 NM en 10 min donne 120 kt.
+   Source : E-061 05 Suivi Q7
+
+86) Voulant rejoindre le point B, qui se trouve à 30 NM sur la radiale 083° de votre départ A, vous affichez le cap magnétique 083°. À 15 NM, vous constatez que vous avez dérivé sur la gauche de la trajectoire, avec une dérive de -8°. Donner le cap magnétique à prendre pour vous diriger sur B :
+   A) 067°
+   B) 075°
+   C) 091°
+   D) 099°
+   ➜ Réponse : D
+   Remarque : À mi-parcours, on corrige du double de l'erreur : 8° pour annuler la dérive et 8° pour rejoindre B, d'où 083 + 16 = 099°.
+   Source : E-061 05 Suivi Q8
+
+87) Donner le taux de chute à prendre pour descendre dans le plan de 5 %, avec une vitesse de 120 kt :
+   A) 360 ft/min
+   B) 500 ft/min
+   C) 600 ft/min
+   D) 1 000 ft/min
+   ➜ Réponse : C
+   Remarque : Vz (ft/min) ≈ Vs (kt) × pente (%) : 120 × 5 = 600 ft/min.
+   Source : E-061 05 Suivi Q9
+
+88) Donner le taux de chute à prendre pour descendre dans le plan de 5 %, avec une vitesse de 100 kt :
+   A) 1 000 ft/min
+   B) 600 ft/min
+   C) 500 ft/min
+   D) 360 ft/min
+   ➜ Réponse : C
+   Remarque : 100 × 5 = 500 ft/min.
+   Source : E-061 05 Suivi Q10
+
+89) Donner le taux de chute à prendre pour descendre dans le plan de 6 %, avec une vitesse de 60 kt :
+   A) 360 ft/min
+   B) 500 ft/min
+   C) 600 ft/min
+   D) 1 000 ft/min
+   ➜ Réponse : A
+   Remarque : 60 × 6 = 360 ft/min.
+   Source : E-061 05 Suivi Q11
+
+90) Estimant l'arrivée à 10 h 01 UTC, l'heure de début de descente (TOD) si vous partez de 9 500 ft vers 5 500 ft, avec un taux de chute de 800 ft/min, est :
+   A) 09 h 46 UTC
+   B) 09 h 51 UTC
+   C) 09 h 56 UTC
+   D) 09 h 59 UTC
+   ➜ Réponse : C
+   Remarque : 4 000 ft / 800 ft/min = 5 min, d'où 10 h 01 - 5 min = 09 h 56.
+   Source : E-061 05 Suivi Q12
