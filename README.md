@@ -147,9 +147,78 @@ npm run dev
 - React, TypeScript, Vite, Tailwind CSS
 - Node.js, Express, Prisma, SQLite (développement)
 
+## API
+
+Base : `http://localhost:4000/api`
+
+### Authentification
+
+| Méthode | Route | Corps / En-tête |
+|---|---|---|
+| `POST` | `/auth/register` | `{ email, password, firstName, lastName }` |
+| `POST` | `/auth/login` | `{ email, password }` |
+| `GET` | `/auth/me` | `Authorization: Bearer <jeton>` |
+
+Les mots de passe sont hachés avec **scrypt** (module `crypto` de Node, aucune
+dépendance native). Les jetons sont des **JWT HS256** signés avec `JWT_SECRET`,
+valables 7 jours.
+
+### Épreuves et sessions
+
+| Méthode | Route | Rôle |
+|---|---|---|
+| `GET` | `/papers` | catalogue des épreuves (simple / groupée) |
+| `GET` | `/papers/:id` | composition détaillée |
+| `POST` | `/sessions` | démarrer une session |
+| `GET` | `/sessions` | historique du candidat |
+| `GET` | `/sessions/:id` | copie en cours (sans les réponses) |
+| `PATCH` | `/sessions/:id/questions/:position` | répondre / verrouiller / ouvrir |
+| `POST` | `/sessions/:id/finish` | terminer et corriger |
+| `POST` | `/sessions/:id/abandon` | abandonner (aucun résultat) |
+| `GET` | `/sessions/:id/results` | correction détaillée avec explications |
+
+Démarrage d'une session :
+
+```json
+{ "paperId": 11, "passThreshold": 50, "ignoreTopicQuotas": false }
+```
+
+- `passThreshold` (facultatif) : **seuil dérogatoire** pour un entraînement. Il
+  remplace les seuils officiels pour toutes les matières de la session
+  (`customThreshold = true`). Sans ce champ, le seuil officiel de 75 % s'applique.
+- `ignoreTopicQuotas` (facultatif) : tirage aléatoire sans respect des quotas
+  par chapitre.
+
+Répondre à une question :
+
+```json
+{ "selectedDisplay": "B", "lock": true }
+```
+
+`lock: true` **verrouille définitivement** la réponse : toute tentative de
+modification renvoie `409`. Sans `lock`, la réponse reste modifiable jusqu'à la
+fin de la session.
+
+### Garanties appliquées côté serveur
+
+| Règle | Mise en œuvre |
+|---|---|
+| Chronomètre | `endsAt` calculé à la création ; toute écriture après l'échéance clôt la session en `TIMEOUT` |
+| Une session à la fois | démarrer une nouvelle session abandonne automatiquement la précédente |
+| Mélange des options | `optionOrder` tiré au démarrage, figé pour la session |
+| Réponses non divulguées | la copie en cours ne renvoie ni `correctOption` ni `explanation` |
+| Verrouillage | `state = LOCKED` définitif, contrôlé à chaque `PATCH` |
+| Propriété | une session n'est accessible qu'à son candidat (`403` sinon) |
+| Correction | `SessionSubjectResult` par matière + score global, calculés en base |
+
+### Modes de seuil
+
+- `PER_SUBJECT` (défaut) : **75 % dans chaque matière** — norme CPL. Une seule
+  matière sous le seuil fait échouer l'épreuve.
+- `GLOBAL` : seuil appliqué à la moyenne pondérée.
+
 ## Prochaines étapes
 
-- Authentification (inscription, connexion, rôles `CANDIDATE` / `ADMIN`)
-- Moteur d'examen : tirage par quotas, mélange des options, verrouillage, correction
-- Interface candidat (écran d'examen, chronomètre, résultats détaillés)
+- Interface candidat : catalogue, écran d'examen (chronomètre, navigation,
+  verrouillage), écran de résultats avec explications
 - Back-office d'administration de la banque de questions
