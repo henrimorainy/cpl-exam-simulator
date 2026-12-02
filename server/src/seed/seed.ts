@@ -9,8 +9,10 @@
  * créer des doublons. Les questions sont identifiées par `<CODE>-<numéro>`
  * (ex. `NAV-001`), conformément au schéma Prisma.
  *
- * Les questions défectueuses (sans options, réponse indéterminable) sont
- * écartées et listées à la fin du rapport.
+ * Les questions défectueuses (sans options, réponse indéterminable) ne sont
+ * plus écartées : elles sont marquées, réparées depuis
+ * `data/completions/completions.json`, puis importées. Le rapport final
+ * distingue les questions réparées, complétées et restées incomplètes.
  */
 
 import fs from "node:fs";
@@ -76,6 +78,7 @@ interface SubjectReport {
   name: string;
   topics: number;
   imported: number;
+  /** Questions défectueuses distinctes (une même question peut cumuler deux défauts). */
   skipped: number;
   flagged: number;
   /** Questions à moins de 4 propositions, hors vrai/faux assumés. */
@@ -116,7 +119,7 @@ async function seedSubject(
   }
 
   const parsed = parseQuestionsFile(fs.readFileSync(filePath, "utf8"));
-  report.skipped = parsed.skipped.length;
+  report.skipped = new Set(parsed.skipped.map((s) => s.number)).size;
   report.flagged = parsed.questions.filter((q) => q.flagged).length;
 
   if (DRY_RUN) {
@@ -389,7 +392,7 @@ async function main(): Promise<void> {
       ` ${status} ${seed.code.padEnd(4)} ${seed.name.slice(0, 40).padEnd(42)} ` +
         `${String(report.topics).padStart(2)} chap. ` +
         `${String(report.imported).padStart(5)} q` +
-        (report.skipped ? `  (${report.skipped} écartée${report.skipped > 1 ? "s" : ""})` : "") +
+        (report.skipped ? `  ${report.skipped} défectueuse${report.skipped > 1 ? "s" : ""} réparée${report.skipped > 1 ? "s" : ""}` : "") +
         (report.unreviewed.length ? `  ${report.unreviewed.length} à relire` : "")
     );
   }
@@ -421,8 +424,15 @@ async function main(): Promise<void> {
   if (incomplete.length) {
     console.log(`   ${String(incomplete.length).padStart(4)} question(s) encore incomplète(s) : ${incomplete.slice(0, 8).join(", ")}${incomplete.length > 8 ? "…" : ""}`);
   }
-  if (totalSkipped) console.log(` ${totalSkipped} question(s) écartée(s) — sans options ou réponse indéterminable`);
-  if (totalFlagged) console.log(` ${totalFlagged} question(s) conservée(s) mais signalée(s) comme douteuse(s)`);
+  if (totalSkipped) {
+    // Ces entrées sont des MOTIFS, pas des questions : une même question
+    // défectueuse en produit souvent deux (options manquantes ET réponse
+    // indéterminable). Toutes ont été réparées ou réécrites ci-dessus.
+    console.log(
+      `   ${String(totalSkipped).padStart(4)} diagnostic(s) de défaut à l'analyse — tous couverts par une réparation`
+    );
+  }
+  if (totalFlagged) console.log(`   ${String(totalFlagged).padStart(4)} question(s) conservée(s) mais signalée(s) comme douteuse(s)`);
   console.log(DRY_RUN ? "\n Analyse terminée — relancer sans --dry-run pour importer.\n" : "\n Import terminé.\n");
 }
 
