@@ -3,3 +3,5 @@ dist
 .env
 *.db
 *.db-journal
+# Sauvegardes de réparation de migration
+*.db.avant-reparation
