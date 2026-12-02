@@ -4,7 +4,7 @@
 
 import { useEffect, type ReactNode } from "react";
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
-import { Layout } from "./components/Layout";
+import { MainLayout } from "./components/MainLayout";
 import { Spinner } from "./components/ui";
 import { AuthPage } from "./pages/Auth";
 import { DashboardPage } from "./pages/Dashboard";
@@ -13,11 +13,6 @@ import { HistoryPage } from "./pages/History";
 import { PapersPage } from "./pages/Papers";
 import { ResultsPage } from "./pages/Results";
 import { useAuth } from "./store/auth";
-
-/** Pages accessibles une fois connecté, avec l'en-tête de navigation. */
-function Shell({ children }: { children: ReactNode }) {
-  return <Layout>{children}</Layout>;
-}
 
 /** Redirige vers la connexion si aucun utilisateur n'est authentifié. */
 function Protected({ children }: { children: ReactNode }) {
@@ -70,9 +65,9 @@ function AppRoutes() {
         path="/"
         element={
           <Protected>
-            <Shell>
+            <MainLayout>
               <DashboardPage />
-            </Shell>
+            </MainLayout>
           </Protected>
         }
       />
@@ -80,9 +75,9 @@ function AppRoutes() {
         path="/epreuves"
         element={
           <Protected>
-            <Shell>
+            <MainLayout>
               <PapersPage />
-            </Shell>
+            </MainLayout>
           </Protected>
         }
       />
@@ -90,9 +85,9 @@ function AppRoutes() {
         path="/historique"
         element={
           <Protected>
-            <Shell>
+            <MainLayout>
               <HistoryPage />
-            </Shell>
+            </MainLayout>
           </Protected>
         }
       />
@@ -108,9 +103,9 @@ function AppRoutes() {
         path="/resultats/:id"
         element={
           <Protected>
-            <Shell>
+            <MainLayout>
               <ResultsPage />
-            </Shell>
+            </MainLayout>
           </Protected>
         }
       />
