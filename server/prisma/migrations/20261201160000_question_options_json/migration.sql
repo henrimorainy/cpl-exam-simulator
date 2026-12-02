@@ -4,6 +4,26 @@
 --
 -- Les questions complétées automatiquement (distracteurs ajoutés) sont tracées
 -- par `reviewed = false` et `revisionNote`.
+--
+-- ATTENTION — la reconstruction de `Question` casse les clés étrangères des
+-- tables qui la référencent (`SessionQuestion.questionId`). SQLite enregistre
+-- une violation pour chaque ligne enfant au moment du `DROP TABLE`, puis
+-- refuse le COMMIT même lorsque la table est recréée à l'identique, et le
+-- report (`PRAGMA defer_foreign_keys`) ne l'efface pas.
+--
+-- La parade : sauvegarder et vider les tables enfants avant la reconstruction,
+-- puis les restaurer une fois la nouvelle table en place. Les données des
+-- sessions en cours sont ainsi préservées à l'identique.
+
+-- 0. Sauvegarde des lignes qui référencent « Question ».
+--    Le `WHERE` conditionnel (toujours vrai pour une table existante) rend
+--    l'instruction inoffensive sur une base où la table n'existe pas encore,
+--    cas d'une installation neuve.
+CREATE TABLE "__backup_SessionQuestion" AS
+  SELECT * FROM "SessionQuestion"
+  WHERE 1 = (SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'SessionQuestion');
+DELETE FROM "SessionQuestion"
+  WHERE 1 = (SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'SessionQuestion');
 
 -- 1. Nouvelles colonnes
 ALTER TABLE "Question" ADD COLUMN "options" TEXT NOT NULL DEFAULT '[]';
@@ -60,3 +80,9 @@ ALTER TABLE "Question_new" RENAME TO "Question";
 
 CREATE INDEX "Question_subjectId_isActive_idx" ON "Question"("subjectId", "isActive");
 CREATE INDEX "Question_topicId_isActive_idx" ON "Question"("topicId", "isActive");
+
+-- 4. Restauration des lignes enfants, à l'identique.
+INSERT INTO "SessionQuestion"
+  SELECT * FROM "__backup_SessionQuestion"
+  WHERE 1 = (SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'SessionQuestion');
+DROP TABLE "__backup_SessionQuestion";
