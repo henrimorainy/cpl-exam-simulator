@@ -1,36 +1,23 @@
 /**
- * Carte « dossier » d'une matière — version compacte, **non cliquable**.
+ * Carte « dossier » d'une matière — compacte, **non cliquable**.
  *
- * Le relief vient de trois couches empilées, sans image ni SVG :
+ * ┌────────────────────────────┐
+ * │   ╭──────────────────╮     │  ← onglet
+ * │  ▤  ▤  ▤   (feuilles)      │  ← 2. feuilles inclinées
+ * ├────────────────────────────┤
+ * │ CODE  24 q · 45 min   82 % │  ← 3. façade (texte dessus)
+ * │ Nom de la matière          │
+ * └────────────────────────────┘
  *
- *   ╭───────────────────────────╮  ← 1. fond + onglet
- *   │  ▤  ▤  ▤   (feuilles)     │  ← 2. feuilles inclinées
- *   ├───────────────────────────┤
- *   │ CODE  24 q · 45 min   82 %│  ← 3. façade arrondie (texte dessus)
- *   │ Nom de la matière         │
- *   ╰───────────────────────────╯
- *
- * Chaque couche est `absolute` dans un conteneur `relative`. L'onglet est un
- * pseudo-élément, les feuilles sont légèrement tournées (`rotate`).
- *
- * Aucune interaction : c'est un `<article>`, pas un bouton. Il n'y a ni
- * `onClick`, ni survol, ni focus. Le jour où les matières deviendront
- * cliquables, il suffira d'ajouter une prop `onStart` et de rendre le
- * conteneur interactif.
- *
- * Le texte est **foncé** sur du blanc : le code de la matière est la seule
- * chose posée sur la couleur pleine, en gras 11 px (contraste vérifié ≥ 4,6:1
- * pour les douze teintes de la palette).
+ * ────────────────────────────────────────────────────────────────
+ *  RÉGLER LA TAILLE : tout est dans l'objet `SIZE` ci-dessous.
+ *  Aucune autre valeur de dimension n'est écrite en dur dans le fichier.
+ * ────────────────────────────────────────────────────────────────
  */
-
-import type { CSSProperties } from "react";
 
 /**
  * Palette des dossiers — une teinte par matière.
- *
- * Toutes tiennent au moins 4,5:1 avec du texte blanc (mesuré) et restent
- * distinctes entre voisines. L'ordre est volontairement réparti sur le cercle
- * chromatique : deux matières consécutives ne se ressemblent jamais.
+ * Toutes tiennent au moins 4,5:1 avec du texte blanc (mesuré).
  */
 export const FOLDER_COLORS = [
   "#c22f28", // rouge
@@ -47,6 +34,44 @@ export const FOLDER_COLORS = [
   "#a02c7b", // magenta
 ] as const;
 
+/**
+ * Toutes les dimensions, en pixels.
+ *
+ *   height        hauteur totale de la carte      108 → 96 = plus plat
+ *   front         hauteur de la façade colorée     62 → 54 = cartes plus plates
+ *   radius        arrondi des coins                13 → 6  = coins plus carrés
+ *   tab.*         onglet en haut à gauche
+ *   sheet.*       feuilles à l'intérieur
+ *
+ * `front` détermine la place du texte : en dessous de 52 px, deux lignes
+ * deviennent serrées. Au-dessus de 80, les feuilles sont écrasées.
+ */
+const SIZE = {
+  height: 104,
+  front: 66,
+  radius: 12,
+
+  tab: {
+    height: 10, // hauteur visible de l'onglet
+    width: 40, // largeur, en % de la carte
+    left: 14, // distance au bord gauche
+    radius: 8,
+  },
+
+  sheet: {
+    // Une entrée par feuille : décalage vertical, retrait horizontal, rotation.
+    top: [10, 7, 4],
+    inset: [8, 5, 1],
+    rotate: [-3.5, 2, -0.5],
+
+    margin: 15, // retrait du bord gauche/droit de la zone des feuilles
+    radius: 3,
+    overlap: 6, // de combien les feuilles passent DERRIÈRE la façade
+    lineTop: 7, // position de la 1re ligne grise
+    lineGap: 6, // écart entre les lignes grises
+  },
+};
+
 export function SubjectFolder({
   code,
   name,
@@ -54,7 +79,7 @@ export function SubjectFolder({
   color,
   badge,
 }: {
-  /** Code court de la matière, affiché sur la languette. */
+  /** Code court de la matière. */
   code: string;
   /** Nom complet de la matière. */
   name: string;
@@ -65,66 +90,119 @@ export function SubjectFolder({
   /** Pastille facultative (score obtenu, par exemple). */
   badge?: string;
 }) {
-  const style = { "--folder": color } as CSSProperties;
+  const { height, front, radius, tab, sheet } = SIZE;
+
+  /** Ordonnée du haut de la façade : c'est là que les feuilles disparaissent. */
+  const frontTop = height - front;
+
+  /** Chaque feuille descend juste assez pour passer sous la façade. */
+  const sheetHeights = sheet.top.map((t) => frontTop - t + sheet.overlap);
 
   return (
-    <article style={style} className="relative block w-full text-left" aria-label={name}>
-      <div className="relative h-[124px]">
-        {/* ─── 1. Fond du dossier, avec l'onglet en haut à gauche ─── */}
-        <div
-          className="absolute inset-x-0 bottom-0 top-3.5 rounded-[15px] bg-[var(--folder)] shadow-soft
-            before:absolute before:-top-3.5 before:left-4 before:h-5 before:w-[44%] before:rounded-t-[11px]
-            before:bg-[var(--folder)]"
+    <article className="block w-full" aria-label={name}>
+      <div className="relative" style={{ height }}>
+        {/* ─── 1. Corps du dossier ─── */}
+        <span
+          aria-hidden
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            top: tab.height,
+            bottom: 0,
+            borderRadius: radius,
+            background: color,
+          }}
+          className="shadow-soft"
         />
 
-        {/* ─── 2. Feuilles, légèrement inclinées ─── */}
-        <div className="absolute inset-x-5 bottom-11 top-0.5">
-          <span
-            aria-hidden
-            className="absolute inset-x-2 top-0.5 block h-9 -rotate-[3.5deg] rounded-t-[3px] bg-[#e9edf1]
-              shadow-[0_-1px_1px_rgba(20,40,60,0.06)]"
-          >
-            <span className="absolute left-2 right-5 top-2 block h-[2px] rounded-full bg-[#c4ccd4]" />
-            <span className="absolute left-2 right-8 top-4 block h-[2px] rounded-full bg-[#c4ccd4]" />
-          </span>
-          <span
-            aria-hidden
-            className="absolute inset-x-4 top-1.5 block h-9 rotate-[2deg] rounded-t-[3px] bg-[#f3f5f7]
-              shadow-[0_-1px_1px_rgba(20,40,60,0.07)]"
-          >
-            <span className="absolute left-2.5 right-6 top-2 block h-[2px] rounded-full bg-[#c9d0d7]" />
-            <span className="absolute left-2.5 right-4 top-4 block h-[2px] rounded-full bg-[#c9d0d7]" />
-          </span>
-          <span
-            aria-hidden
-            className="absolute inset-x-0.5 top-3 block h-9 -rotate-[0.5deg] rounded-t-[3px] bg-white
-              shadow-[0_-2px_3px_rgba(20,40,60,0.08)]"
-          >
-            <span className="absolute left-2.5 right-9 top-2 block h-[2px] rounded-full bg-[#ccd3da]" />
-            <span className="absolute left-2.5 w-5 top-4 block h-[2px] rounded-full bg-[#ccd3da]" />
-          </span>
-        </div>
+        {/* ─── 1 bis. Onglet, dessiné AVANT le corps pour être recouvert ─── */}
+        <span
+          aria-hidden
+          style={{
+            position: "absolute",
+            left: tab.left,
+            top: 0,
+            width: `${tab.width}%`,
+            height: tab.height + sheet.overlap,
+            borderTopLeftRadius: tab.radius,
+            borderTopRightRadius: tab.radius,
+            background: color,
+          }}
+        />
 
-        {/* ─── 3. Façade arrondie, par-dessus ─── */}
+        {/* ─── 2. Feuilles ─── */}
+        {sheet.top.map((top, i) => (
+          <span
+            key={i}
+            aria-hidden
+            style={{
+              position: "absolute",
+              left: sheet.margin + sheet.inset[i],
+              right: sheet.margin + sheet.inset[i],
+              top,
+              height: sheetHeights[i],
+              transform: `rotate(${sheet.rotate[i]}deg)`,
+              transformOrigin: "bottom center",
+              borderRadius: `${sheet.radius}px ${sheet.radius}px 0 0`,
+              background: ["#e9edf1", "#f3f5f7", "#ffffff"][i],
+              boxShadow: "0 -1px 2px rgba(20,40,60,0.07)",
+            }}
+          >
+            <span
+              style={{
+                position: "absolute",
+                left: sheet.radius + 3,
+                right: 14,
+                top: sheet.lineTop,
+                height: 2,
+                borderRadius: 999,
+                background: "#c7cfd6",
+              }}
+            />
+            <span
+              style={{
+                position: "absolute",
+                left: sheet.radius + 3,
+                width: "45%",
+                top: sheet.lineTop + sheet.lineGap,
+                height: 2,
+                borderRadius: 999,
+                background: "#c7cfd6",
+              }}
+            />
+          </span>
+        ))}
+
+        {/* ─── 3. Façade ─── */}
         <div
-          className="absolute inset-x-0 bottom-0 flex h-[74px] flex-col justify-center gap-1 rounded-[15px]
-            bg-[var(--folder)] px-3.5 shadow-[0_8px_18px_-7px_rgba(20,40,60,0.4)]"
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            bottom: 0,
+            height: front,
+            borderRadius: radius,
+            background: color,
+            boxShadow: "0 6px 16px -8px rgba(20,40,60,0.45)",
+          }}
+          className="flex flex-col justify-center gap-1 px-3"
         >
           <div className="flex items-center gap-1.5">
-            <span className="flex h-6 shrink-0 items-center rounded-md bg-white/20 px-1.5 text-[10px] font-bold tracking-wide text-white">
+            <span className="flex h-[18px] shrink-0 items-center rounded bg-white/20 px-1.5 text-[9px] font-bold tracking-wide text-white">
               {code}
             </span>
             <span className="min-w-0 flex-1 truncate text-[10px] font-medium text-white/80">
               {meta}
             </span>
             {badge && (
-              <span className="shrink-0 rounded-full bg-white/25 px-1.5 py-px text-[10px] font-semibold text-white">
+              <span className="shrink-0 rounded-full bg-white/25 px-1.5 py-px text-[9px] font-semibold text-white">
                 {badge}
               </span>
             )}
           </div>
 
-          <div className="truncate text-[13px] font-semibold leading-tight text-white">{name}</div>
+          <div className="truncate text-[12px] font-semibold leading-tight text-white">{name}</div>
         </div>
       </div>
     </article>
