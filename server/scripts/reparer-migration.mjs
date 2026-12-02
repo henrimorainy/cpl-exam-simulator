@@ -113,7 +113,24 @@ function trackMigration(stepCount) {
   ).run(stepCount, MIGRATION);
 }
 
+/** Supprime les tables de travail laissées par une tentative interrompue. */
+function removeLeftovers() {
+  const leftovers = db
+    .prepare(
+      `SELECT name FROM sqlite_master
+       WHERE type = 'table' AND (name = 'Question_new' OR name LIKE '__backup_%')`
+    )
+    .all()
+    .map((r) => String(r.name));
+  for (const name of leftovers) {
+    db.exec(`DROP TABLE "${name}"`);
+    console.log(`  résidu d'une tentative précédente supprimé : ${name}`);
+  }
+}
+
 function main() {
+  removeLeftovers();
+
   const questionColumns = columns("Question");
   const hasJsonOptions = questionColumns.includes("options");
   const hasLegacyColumns = questionColumns.includes("optionA");
