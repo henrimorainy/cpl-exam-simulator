@@ -114,7 +114,7 @@ export function DashboardPage() {
 
           <div className="mt-8">
             <SectionLabel>Matières du programme</SectionLabel>
-            <div className="grid gap-3 md:grid-cols-2">
+            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
               {simplePapers.map((paper, index) => {
                 const subject = paper.subjects[0];
                 const best = bestBySubject.get(subject?.code ?? "");
@@ -123,10 +123,9 @@ export function DashboardPage() {
                     key={paper.id}
                     code={subject?.code ?? paper.code}
                     name={subject?.name ?? paper.name}
-                    meta={`${paper.questionCount} questions · ${paper.durationMinutes} min`}
+                    meta={`${paper.questionCount} q · ${paper.durationMinutes} min`}
                     color={FOLDER_COLORS[index % FOLDER_COLORS.length]}
                     badge={best ? `${best.percentage} %` : undefined}
-                    onStart={() => navigate(`/epreuves/${paper.id}`)}
                   />
                 );
               })}
