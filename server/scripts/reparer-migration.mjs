@@ -117,6 +117,8 @@ function main() {
   const questionColumns = columns("Question");
   const hasJsonOptions = questionColumns.includes("options");
   const hasLegacyColumns = questionColumns.includes("optionA");
+  const hasReviewed = questionColumns.includes("reviewed");
+  const hasRevisionNote = questionColumns.includes("revisionNote");
 
   // ── Cas 1 : base déjà migrée ──
   if (hasJsonOptions && !hasLegacyColumns) {
@@ -134,7 +136,14 @@ function main() {
     return 1;
   }
 
-  console.log("État détecté : ancien schéma (optionA..optionD), migration à reprendre.");
+  if (hasJsonOptions) {
+    console.log(
+      "État détecté : migration interrompue en cours de route " +
+        "(colonnes `options`/`reviewed`/`revisionNote` déjà ajoutées, reconstruction non faite)."
+    );
+  } else {
+    console.log("État détecté : ancien schéma (optionA..optionD), migration à reprendre.");
+  }
 
   const sessions = scalar(`SELECT COUNT(*) FROM "ExamSession"`);
   const sessionQuestions = scalar(`SELECT COUNT(*) FROM "SessionQuestion"`);
@@ -150,7 +159,21 @@ function main() {
   console.log(`  sauvegarde : ${path.relative(ROOT, BACKUP)}`);
 
   // ── Application de la migration corrigée ──
-  const stmts = statements(fs.readFileSync(SQL_FILE, "utf8"));
+  // Sur une base interrompue, les ALTER peuvent déjà avoir été exécutés :
+  // Prisma ne rejoue pas toute la migration, mais ceux déjà passés
+  // échoueraient avec « duplicate column name ».
+  const alreadyAdded = new Set(
+    ["options", "reviewed", "revisionNote"].filter((c) => questionColumns.includes(c))
+  );
+  const stmts = statements(fs.readFileSync(SQL_FILE, "utf8")).filter((stmt) => {
+    if (!stmt.startsWith("ALTER TABLE")) return true;
+    const added = stmt.match(/ADD COLUMN "(\w+)"/i);
+    if (added && alreadyAdded.has(added[1])) {
+      console.log(`  colonne ${added[1]} déjà présente : instruction ignorée`);
+      return false;
+    }
+    return true;
+  });
   console.log(`  application de ${stmts.length} instruction(s)…`);
 
   db.exec("PRAGMA foreign_keys = ON");
