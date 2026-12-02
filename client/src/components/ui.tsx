@@ -8,15 +8,26 @@ import { MdArrowBack } from "react-icons/md";
 /* ─────────────── Mise en page ─────────────── */
 
 /**
- * Colonne de contenu.
+ * Largeur maximale du contenu des pages.
  *
- * `max-w-[1440px]` : sur un écran large, la page occupe la place disponible au
- * lieu de rester une colonne étroite centrée (gouttières vides de chaque côté).
- * Au-delà de 1440 px on arrête d'étirer pour garder des lignes lisibles.
+ * C'est LE réglage à toucher pour élargir ou resserrer toute l'application :
+ * une seule valeur, ici, sans rien changer ailleurs. `max-w-full` = pleine
+ * largeur sans plafond.
+ *
+ *   "max-w-[900px]"   colonne étroite
+ *   "max-w-[1100px]"  réglage actuel (dense, lisible)
+ *   "max-w-[1280px]"  large
+ *   "max-w-full"      aucun plafond
+ *
+ * Pourquoi 1100 : la colonne de droite fait 19 rem et le texte des cartes
+ * reste lisible en dessous de ~75 caractères par ligne. Au-delà, l'œil perd
+ * le début de ligne en revenant à la gauche.
  */
+export const PAGE_WIDTH = "max-w-[1100px]";
+
 export function Page({
   children,
-  width = "max-w-[1440px]",
+  width = PAGE_WIDTH,
 }: {
   children: ReactNode;
   width?: string;

@@ -3,8 +3,7 @@
  *
  * Deux blocs empilés :
  *   1. calendrier du mois ;
- *   2. les indicateurs, sous forme de petites cartes blanches
- *      (motif Information / Success / Error / Warning).
+ *   2. les indicateurs, une carte colorée par indicateur.
  *
  * Composant présentationnel : il ne lit aucune API, tout arrive en props.
  */
@@ -26,7 +25,6 @@ export interface DashboardIndicators {
 
 export function DashboardRail({ indicators }: { indicators: DashboardIndicators }) {
   const { attempts, passed, best, available } = indicators;
-  const taux = attempts > 0 ? Math.round((passed / attempts) * 100) : 0;
 
   return (
     <aside className="flex flex-col gap-4">
@@ -35,37 +33,31 @@ export function DashboardRail({ indicators }: { indicators: DashboardIndicators 
         <Calendar />
       </section>
 
-      {/* ── Indicateurs ── */}
+      {/* ── Indicateurs : une couleur par carte ── */}
       <div className="flex flex-col gap-2.5">
         <MsgCard
-          variant="info"
-          icon={<MdBarChart size={13} />}
+          variant="sky"
+          icon={<MdBarChart size={14} />}
           title="Épreuves passées"
-          value={attempts}
-          description={
-            attempts === 0 ? "Aucune épreuve terminée pour l'instant." : `${taux} % du total réussi`
-          }
+          description={String(attempts)}
         />
         <MsgCard
-          variant="success"
-          icon={<MdCheckCircle size={13} />}
-          title="Épreuves réussies"
-          value={passed}
-          description="Seuil de validation : 75 % par matière."
+          variant="turquoise"
+          icon={<MdCheckCircle size={14} />}
+          title="Réussies"
+          description={String(passed)}
         />
         <MsgCard
-          variant="warning"
-          icon={<MdLightbulb size={13} />}
+          variant="orange"
+          icon={<MdLightbulb size={14} />}
           title="Meilleur score"
-          value={best === null ? "—" : `${best} %`}
-          description={best === null ? "Passez une épreuve pour établir un record." : undefined}
+          description={best === null ? "—" : `${best} %`}
         />
         <MsgCard
-          variant="info"
-          icon={<MdPlayArrow size={13} />}
-          title="Épreuves disponibles"
-          value={available}
-          description="Au catalogue, prêtes à démarrer."
+          variant="coral"
+          icon={<MdPlayArrow size={14} />}
+          title="Disponibles"
+          description={String(available)}
         />
       </div>
     </aside>

@@ -1,87 +1,100 @@
 /**
- * Petite carte d'information — déclinaison du motif « Information / Error /
- * Success » : une pastille colorée à gauche, un titre, un texte, une action
- * facultative.
+ * Petite carte d'information — motif « Information / Success / Error /
+ * Warning », revisité en version colorée : fond teinté, liseré à gauche,
+ * pastille pleine et libellé dans la couleur de la carte.
  *
- * Les valeurs viennent du thème (`index.css`), pas de constantes en dur :
- * changer une couleur du thème suffit à mettre les cartes à jour.
+ * Quatre variantes, quatre couleurs distinctes du thème :
+ *
+ *   bleu    (sky)        information
+ *   turquoise            réussite
+ *   orange               attention
+ *   corail   (coral)     alerte
+ *
+ * Les couleurs viennent de `index.css` (`@theme`) via `var(--color-…)` :
+ * changer une teinte du thème met les cartes à jour partout.
  */
 
 import type { ReactNode } from "react";
 
-type Variante = "info" | "success" | "error" | "warning";
+type Variante = "sky" | "turquoise" | "orange" | "coral";
 
-const STYLES: Record<
-  Variante,
-  { icone: string; pastille: string; titre: string; action: string }
-> = {
-  info: {
-    icone: "text-sky",
-    pastille: "bg-sky",
-    titre: "text-ink",
-    action: "text-sky",
+/**
+ * `text` : couleur du libellé et du chiffre.
+ * `bg`   : fond de la carte, très dilué pour ne pas gêner la lecture.
+ * `ring` : liseré à gauche, couleur pleine.
+ * `pill` : pastille du pictogramme.
+ */
+const STYLES: Record<Variante, { text: string; bg: string; ring: string; pill: string }> = {
+  // `--color-…` en style inline : les fractions d'opacité de Tailwind ne
+  // s'appliquent pas aux couleurs déclarées en variables CSS.
+  sky: {
+    text: "color-mix(in srgb, var(--color-sky) 68%, #0b3a52)",
+    bg: "color-mix(in srgb, var(--color-sky) 7%, white)",
+    ring: "var(--color-sky)",
+    pill: "color-mix(in srgb, var(--color-sky) 16%, white)",
   },
-  success: {
-    icone: "text-turquoise",
-    pastille: "bg-turquoise",
-    titre: "text-ink",
-    action: "text-turquoise",
+  turquoise: {
+    text: "color-mix(in srgb, var(--color-turquoise) 72%, #0d3f42)",
+    bg: "color-mix(in srgb, var(--color-turquoise) 9%, white)",
+    ring: "var(--color-turquoise)",
+    pill: "color-mix(in srgb, var(--color-turquoise) 22%, white)",
   },
-  error: {
-    icone: "text-coral",
-    pastille: "bg-coral",
-    titre: "text-ink",
-    action: "text-coral",
+  orange: {
+    text: "color-mix(in srgb, var(--color-orange) 78%, #5a2c05)",
+    bg: "color-mix(in srgb, var(--color-orange) 8%, white)",
+    ring: "var(--color-orange)",
+    pill: "color-mix(in srgb, var(--color-orange) 18%, white)",
   },
-  warning: {
-    icone: "text-orange",
-    pastille: "bg-orange",
-    titre: "text-ink",
-    action: "text-orange",
+  coral: {
+    text: "color-mix(in srgb, var(--color-coral) 82%, #521a12)",
+    bg: "color-mix(in srgb, var(--color-coral) 7%, white)",
+    ring: "var(--color-coral)",
+    pill: "color-mix(in srgb, var(--color-coral) 16%, white)",
   },
 };
 
 export function MsgCard({
-  variant = "info",
+  variant,
   icon,
   title,
-  value,
   description,
-  action,
 }: {
-  variant?: Variante;
+  variant: Variante;
   /** Pictogramme affiché dans la pastille. */
   icon?: ReactNode;
   title: string;
-  /** Chiffre mis en avant, à la place du simple titre si fourni. */
-  value?: string | number;
   description?: string;
-  action?: ReactNode;
 }) {
   const s = STYLES[variant];
 
   return (
-    <div className="rounded-2xl bg-white p-3.5 shadow-soft">
-      <div className="flex items-start gap-2.5">
+    <div
+      className="relative overflow-hidden rounded-2xl py-3 pl-4 pr-3.5 shadow-soft"
+      style={{ backgroundColor: s.bg }}
+    >
+      {/* Liseré de gauche, dans la couleur pleine de la carte. */}
+      <span
+        aria-hidden
+        className="absolute inset-y-0 left-0 w-1"
+        style={{ backgroundColor: s.ring }}
+      />
+
+      <div className="flex items-center gap-2.5">
         <span
-          className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${s.pastille}/12 ${s.icone}`}
+          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full"
+          style={{ backgroundColor: s.pill, color: s.text }}
           aria-hidden
         >
           {icon}
         </span>
 
-        <div className="min-w-0 flex-1">
-          <div className="flex items-baseline justify-between gap-2">
-            <span className={`text-[13px] font-semibold ${s.titre}`}>{title}</span>
-            {value !== undefined && (
-              <span className="numeral shrink-0 text-xl leading-none text-ink">{value}</span>
-            )}
-          </div>
-          {description && (
-            <p className="mt-0.5 text-[11px] leading-snug text-muted">{description}</p>
-          )}
-          {action && <div className={`mt-1.5 text-[11px] font-semibold ${s.action}`}>{action}</div>}
-        </div>
+        <span className="min-w-0 flex-1 text-[13px] font-semibold leading-tight" style={{ color: s.text }}>
+          {title}
+        </span>
+
+        {description && (
+          <span className="shrink-0 text-[11px] font-medium text-muted">{description}</span>
+        )}
       </div>
     </div>
   );
