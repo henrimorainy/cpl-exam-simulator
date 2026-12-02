@@ -1,0 +1,3047 @@
+{
+  "CGA-038": {
+    "type": "repair",
+    "statement": "Le duralumin est un alliage à base d'aluminium. Laquelle de ces propriétés lui est propre ?",
+    "fullOptions": [
+      "Il est facilement soudable à l'arc électrique",
+      "Il est difficilement soudable",
+      "Il présente une très bonne résistance à la corrosion atmosphérique sans protection",
+      "Il contient majoritairement du magnésium"
+    ],
+    "correctOption": "B",
+    "explanation": "Le duralumin est un alliage aluminium-cuivre (avec traces de magnésium et de manganèse). Il est difficilement soudable, possède une bonne conductibilité thermique et une mauvaise résistance à la corrosion atmosphérique, ce qui impose un placage de protection (Alclad).",
+    "note": "Question à réponses multiples (A, D, E, F) : transformée en QCM à choix unique en conservant la propriété la plus discriminante."
+  },
+  "CGA-400": {
+    "type": "repair",
+    "statement": "Un moteur a un volume total de 2 100 cm³ et une cylindrée de 1 800 cm³. Son taux de compression est de :",
+    "fullOptions": [
+      "3,5",
+      "7",
+      "10,5",
+      "12"
+    ],
+    "correctOption": "B",
+    "explanation": "Volume de la chambre de combustion = 2 100 − 1 800 = 300 cm³. Taux de compression = volume total / volume de la chambre = 2 100 / 300 = 7.",
+    "note": "Question rédigée sans propositions : convertie en QCM à 4 choix, réponse conservée."
+  },
+  "CGA-409": {
+    "type": "repair",
+    "statement": "Le taux de compression d'un moteur à pistons se définit comme le rapport :",
+    "fullOptions": [
+      "entre le volume de la chambre de combustion et le volume total",
+      "entre le volume total et le volume de la chambre de combustion",
+      "entre la cylindrée et le volume total",
+      "entre la cylindrée et le volume de la chambre de combustion"
+    ],
+    "correctOption": "B",
+    "explanation": "Taux de compression = volume total / volume de la chambre de combustion, avec volume total = cylindrée + volume de la chambre.",
+    "note": "Question rédigée sans propositions : convertie en QCM à 4 choix."
+  },
+  "CGA-501": {
+    "type": "repair",
+    "statement": "La poussée au décollage d'un turboréacteur est de 200 000 N pour un débit de carburant de 2,22 kg/s. Sa consommation spécifique est d'environ :",
+    "fullOptions": [
+      "0,04 kg/(N·h)",
+      "0,001 kg/(N·h)",
+      "0,4 kg/(N·h)",
+      "4 kg/(N·h)"
+    ],
+    "correctOption": "A",
+    "explanation": "CS = débit carburant / poussée = 2,22 / 200 000 = 1,11 × 10⁻⁵ kg/(N·s). En multipliant par 3 600 : CS ≈ 0,04 kg/(N·h), soit environ 40 g/(N·h).",
+    "note": "Question rédigée sans propositions : convertie en QCM à 4 choix, réponse conservée."
+  },
+  "CGA-540": {
+    "type": "repair",
+    "statement": "Comparé au compresseur centrifuge, le compresseur axial présente notamment l'avantage :",
+    "fullOptions": [
+      "d'obtenir un taux de compression plus élevé pour un maître-couple réduit",
+      "de supporter sans dommage l'ingestion de corps étrangers",
+      "d'être insensible au décrochage de l'écoulement sur les aubes",
+      "de ne comporter aucune pièce mobile"
+    ],
+    "correctOption": "A",
+    "explanation": "Le compresseur axial autorise un taux de compression plus élevé, un meilleur rendement, un débit d'air plus important et une poussée plus élevée pour un maître-couple réduit ; il permet aussi des prélèvements d'air à tous les étages. En revanche, il est plus sensible à l'ingestion de corps étrangers et au décrochage que le centrifuge.",
+    "note": "Question rédigée sans propositions : convertie en QCM à 4 choix sur l'avantage principal."
+  },
+  "OPS-240": {
+    "type": "repair",
+    "statement": "À compter du mois de la dernière utilisation d'une route ou d'un aérodrome, la qualification de compétence sur cette route ou cet aérodrome reste valable :",
+    "fullOptions": [
+      "24 mois calendaires",
+      "16 mois calendaires",
+      "18 mois calendaires",
+      "12 mois calendaires"
+    ],
+    "correctOption": "D",
+    "explanation": "Conformément à l'OPS 1.975, la qualification de compétence de route et d'aérodrome est valable 12 mois calendaires à compter du mois de la dernière utilisation.",
+    "note": "Réponse exacte (12 mois) absente du recueil : proposition ajoutée et réponse corrigée."
+  },
+  "OPS-253": {
+    "type": "repair",
+    "statement": "Une procédure d'approche est dite « à forte pente » lorsque l'angle de descente est supérieur ou égal à :",
+    "fullOptions": [
+      "3,5°",
+      "4,5°",
+      "5,5°",
+      "6,5°"
+    ],
+    "correctOption": "B",
+    "explanation": "Une approche est qualifiée de « à forte pente » (steep approach) à partir d'un angle de descente de 4,5°, soit une pente d'environ 7,9 %.",
+    "note": "Les propositions du recueil étaient des vitesses (erreur de recopie) : remplacées par des angles."
+  },
+  "PSV-607": {
+    "type": "repair",
+    "statement": "La VMCA est la vitesse minimale à laquelle le contrôle directionnel peut être maintenu, un moteur étant en panne, dans la configuration désignée qui comprend notamment :",
+    "fullOptions": [
+      "train d'atterrissage sorti et volets en position atterrissage",
+      "train d'atterrissage rentré, volets en position décollage et inclinaison maximale de 5°",
+      "train sorti, volets rentrés et inclinaison maximale de 5°",
+      "train rentré, volets rentrés et inclinaison nulle"
+    ],
+    "correctOption": "B",
+    "explanation": "La VMCA est établie avec le train rentré, les volets en position décollage, le moteur critique inopérant et une inclinaison limitée à 5° vers le moteur en fonctionnement. Au-delà, la vitesse minimale de contrôle devient la VMCG (au sol).",
+    "note": "Aucune proposition du recueil n'était exacte (configuration inversée) : propositions réécrites d'après la définition de certification."
+  },
+  "PSV-728": {
+    "type": "repair",
+    "statement": "Sur une carte TEMSI, le symbole entouré d'un cercle (⦿) indique une prévision de :",
+    "fullOptions": [
+      "givrage fort",
+      "turbulence forte",
+      "fumées épaisses",
+      "chasse-neige élevé"
+    ],
+    "correctOption": "D",
+    "explanation": "Sur les cartes TEMSI, le symbole formé d'un cercle surmonté d'une croix (⦿) signale une prévision de chasse-neige élevé.",
+    "note": "Annexe illisible : la question est rendue autonome en décrivant le symbole dans l'énoncé ; réponse établie d'après la légende TEMSI."
+  },
+  "PVA-401": {
+    "type": "repair",
+    "statement": "Effet du braquage des dispositifs hypersustentateurs de bord d'attaque (becs) :",
+    "fullOptions": [
+      "Aux incidences faibles, le braquage des becs de bord d'attaque offre un gain de Cz notable",
+      "Aux incidences fortes, le braquage des becs de bord d'attaque diminue l'incidence de décrochage",
+      "Aux incidences fortes, le braquage des becs de bord d'attaque augmente l'incidence de décrochage",
+      "Le braquage des becs de bord d'attaque n'a aucun effet sur l'incidence de décrochage"
+    ],
+    "correctOption": "C",
+    "explanation": "Les becs de bord d'attaque augmentent l'incidence de décrochage en maintenant l'écoulement attaché sur l'extrados aux fortes incidences. Aux faibles incidences, ils n'apportent pratiquement aucun gain de Cz, contrairement aux volets de bord de fuite.",
+    "note": "Aucune proposition n'était exacte (becs/volets de BF confondus) : énoncé recentré sur les becs et propositions réécrites."
+  },
+  "MTO-672": {
+    "type": "repair",
+    "statement": "Coder les couches nuageuses suivantes : 1/8 ST à 120 m + 2/8 CB à 600 m + 6/8 SC à 900 m + 8/8 AS à 3 900 m. Le groupe nuageux du METAR est :",
+    "fullOptions": [
+      "FEW004 FEW020CB BKN030",
+      "FEW020CB BKN030 OVC130",
+      "FEW004 FEW020CB BKN030 OVC130",
+      "SCT004 BKN020CB OVC030 OVC130"
+    ],
+    "correctOption": "C",
+    "explanation": "Chaque couche est codée en octas (FEW 1-2/8, SCT 3-4/8, BKN 5-7/8, OVC 8/8) et en centaines de pieds : 120 m ≈ 400 ft, 600 m ≈ 2 000 ft, 900 m ≈ 3 000 ft, 3 900 m ≈ 13 000 ft. La couche de CB est suffixée CB. On obtient FEW004 FEW020CB BKN030 OVC130.",
+    "note": "Le codage exact n'était pas proposé (chaque option omettait une couche) : la bonne réponse a été ajoutée."
+  },
+  "PSV-193": {
+    "type": "repair",
+    "statement": "Un avion de masse 48 000 daN a son centre de gravité (CG) à 15,40 m du point de référence O. On ajoute en dernière minute 1 500 daN de fret dans la soute avant, à 8 m du point O. La nouvelle position du CG est de :",
+    "fullOptions": [
+      "13,87 m",
+      "15,18 m",
+      "15,62 m",
+      "16,40 m"
+    ],
+    "correctOption": "B",
+    "explanation": "Nouvelle masse = 48 000 + 1 500 = 49 500 daN. Moment total = 48 000 × 15,40 + 1 500 × 8 = 739 200 + 12 000 = 751 200 daN·m. Nouveau CG = 751 200 / 49 500 = 15,18 m du point O : le CG se déplace vers l'avant de 0,22 m.",
+    "note": "Annexe 4 absente : conversion en % de corde impossible, la question porte sur le calcul de position du CG, qui est la compétence évaluée."
+  },
+  "PSV-199": {
+    "type": "repair",
+    "statement": "Un avion a une masse de base de 33 000 kg et un bras de levier du CG de 18,60 m. On embarque 1 200 kg en soute avant (bras 12,00 m) et 1 500 kg en soute arrière (bras 24,00 m). Le bras de levier du CG de l'avion ainsi chargé est de :",
+    "fullOptions": [
+      "17,93 m",
+      "18,12 m",
+      "18,35 m",
+      "18,60 m"
+    ],
+    "correctOption": "D",
+    "explanation": "Masse totale = 33 000 + 1 200 + 1 500 = 35 700 kg. Moment total = 33 000 × 18,60 + 1 200 × 12,00 + 1 500 × 24,00 = 613 800 + 14 400 + 36 000 = 664 200 kg·m. Bras du CG = 664 200 / 35 700 ≈ 18,605 m, soit 18,60 m : les deux ajouts se compensent presque exactement.",
+    "note": "Annexes absentes : sujet d'origine non calculable. Version conservant le calcul de centrage, réponse vérifiée par le calcul."
+  },
+  "PSV-201": {
+    "type": "repair",
+    "statement": "Un avion de masse 45 000 daN a son CG à 15,00 m du point O. On transfère du fret de la soute avant (bras 12 m) vers la soute arrière (bras 22 m). Pour déplacer le CG de 0,20 m, la masse de fret à transférer est de :",
+    "fullOptions": [
+      "381 daN",
+      "900 daN",
+      "1 296 daN",
+      "5 796 daN"
+    ],
+    "correctOption": "B",
+    "explanation": "Déplacement du CG = masse transférée × distance entre les deux soutes / masse totale. Ici : 0,20 = m × (22 − 12) / 45 000, donc m = 0,20 × 45 000 / 10 = 900 daN.",
+    "note": "Annexe 7 (corde AB) absente : la question porte désormais sur le calcul de transfert de fret, vérifié par le calcul."
+  },
+  "PSV-276": {
+    "type": "repair",
+    "statement": "Pour un biréacteur certifié avec volets 15° au décollage, la piste disponible est de 2 400 m, l'altitude-pression de l'aérodrome de 7 000 ft et la température extérieure de −10 °C. Par rapport à une journée ISA au niveau de la mer, la masse maximale au décollage est :",
+    "fullOptions": [
+      "plus élevée, l'air froid et l'altitude se compensant",
+      "plus faible, l'altitude-pression pénalisant les performances",
+      "inchangée, seule la longueur de piste compte",
+      "impossible à déterminer sans la masse de base de l'avion"
+    ],
+    "correctOption": "B",
+    "explanation": "À 7 000 ft, la densité de l'air chute fortement : la vitesse de décollage augmente, la poussée disponible diminue et la Distance Accélération-Arrêt s'allonge. Le froid (−10 °C, soit ISA − 25 °C environ à cette altitude) améliore la densité mais ne compense pas la perte due à l'altitude : la masse maximale au décollage est donc plus faible que celle admissible au niveau de la mer.",
+    "note": "Abaque MRJT 1 fig. 4.4 introuvable dès l'origine : question de raisonnement sur les facteurs de performance, sans valeur numérique à retrouver."
+  },
+  "PSV-492": {
+    "type": "repair",
+    "statement": "En montée, à OAT = ISA + 15 °C et à masse constante, l'augmentation de l'altitude-pression provoque :",
+    "fullOptions": [
+      "une augmentation du taux de montée",
+      "une diminution du taux de montée",
+      "un taux de montée inchangé",
+      "une diminution de la vitesse de décrochage"
+    ],
+    "correctOption": "B",
+    "explanation": "Quand l'altitude-pression augmente, la densité de l'air diminue : la poussée ou la puissance disponible baisse alors que la puissance nécessaire au vol reste voisine, d'où un taux de montée plus faible. Une température supérieure à ISA accentue encore cette perte.",
+    "note": "Abaque SEP1 fig. 2.3 absent : question convertie en raisonnement qualitatif sur les facteurs du taux de montée."
+  },
+  "PSV-494": {
+    "type": "repair",
+    "statement": "Pour atteindre une hauteur donnée au-dessus de la référence 0, la distance-sol parcourue pendant la montée est :",
+    "fullOptions": [
+      "plus courte avec une composante de vent arrière",
+      "plus courte avec une composante de vent de face",
+      "indépendante du vent",
+      "indépendante de la masse de l'avion"
+    ],
+    "correctOption": "B",
+    "explanation": "La distance-sol est la distance dans l'air divisée par la vitesse-sol. Un vent de face réduit la vitesse-sol, donc la distance-sol nécessaire pour atteindre la hauteur visée est plus courte ; un vent arrière l'allonge. La masse, elle, modifie la distance dans l'air (une masse plus élevée allonge la montée).",
+    "note": "Abaque SEP1 fig. 2.3 absent : question convertie en raisonnement sur la distance-sol."
+  },
+  "PSV-495": {
+    "type": "repair",
+    "statement": "La distance-sol nécessaire pour atteindre 1 500 ft au-dessus de la référence 0, par vent arrière de 5 kt, est :",
+    "fullOptions": [
+      "comparable à celle obtenue par vent calme",
+      "supérieure à celle obtenue par vent calme",
+      "inférieure à celle obtenue par vent calme",
+      "indépendante de la composante de vent"
+    ],
+    "correctOption": "B",
+    "explanation": "Un vent arrière augmente la vitesse-sol : pour une même durée de montée, l'avion parcourt une distance-sol plus grande. La distance nécessaire pour atteindre l'altitude prescrite est donc supérieure à celle d'une journée sans vent.",
+    "note": "Abaque SEP1 fig. 2.3 absent : question convertie en raisonnement sur l'effet du vent arrière."
+  },
+  "PSV-496": {
+    "type": "repair",
+    "statement": "La pente de montée d'un avion (en %) est le rapport :",
+    "fullOptions": [
+      "taux de montée / vitesse verticale",
+      "taux de montée / vitesse horizontale",
+      "vitesse horizontale / taux de montée",
+      "taux de montée × vitesse horizontale"
+    ],
+    "correctOption": "B",
+    "explanation": "La pente de montée s'exprime comme le rapport du taux de montée (ft/min) à la vitesse horizontale (ft/min), multiplié par 100 pour obtenir un pourcentage. Exemple : 1 030 ft/min à 120 kt (12 160 ft/min) donne une pente d'environ 8,5 %.",
+    "note": "Abaque SEP1 fig. 2.3 absent : question convertie en définition calculable."
+  },
+  "PSV-497": {
+    "type": "repair",
+    "statement": "Sur un avion à moteur à pistons, à régime constant et mixture pauvre, l'augmentation de l'altitude-pression provoque, à puissance plein gaz :",
+    "fullOptions": [
+      "une augmentation de la pression d'admission et du débit carburant",
+      "une diminution de la pression d'admission et du débit carburant",
+      "une pression d'admission inchangée et un débit carburant en hausse",
+      "une pression d'admission en hausse et un débit carburant en baisse"
+    ],
+    "correctOption": "B",
+    "explanation": "À plein gaz, la pression d'admission (MAP) suit la pression atmosphérique : elle diminue quand l'altitude-pression augmente. La masse d'air admise par cycle diminue, donc le débit carburant nécessaire à la même richesse diminue également.",
+    "note": "Tableau de puissance SEP1 absent : question convertie en raisonnement sur MAP et débit carburant."
+  },
+  "PSV-498": {
+    "type": "repair",
+    "statement": "À configuration et masse constantes, la distance d'atterrissage depuis la hauteur de passage des 50 ft augmente lorsque :",
+    "fullOptions": [
+      "la température diminue et l'altitude-pression diminue",
+      "la température augmente et l'altitude-pression augmente",
+      "la composante de vent de face augmente",
+      "la piste est mouillée"
+    ],
+    "correctOption": "B",
+    "explanation": "Température et altitude-pression élevées réduisent la densité de l'air : la vitesse d'approche vrai augmente, l'énergie à dissiper croît et la décélération disponible diminue. La distance d'atterrissage s'allonge donc. Un vent de face ou une piste mouillée (freinage moindre) ont des effets distincts.",
+    "note": "Abaque SEP1 fig. 2.4 absent : question convertie en raisonnement sur les facteurs de distance d'atterrissage."
+  },
+  "PSV-503": {
+    "type": "repair",
+    "statement": "En configuration volets rentrés, un atterrissage nécessite, par rapport à la configuration volets sortis :",
+    "fullOptions": [
+      "une distance plus courte, la traînée étant moindre",
+      "une distance plus longue, la vitesse d'approche étant plus élevée",
+      "la même distance, la masse étant identique",
+      "une distance plus courte, la pente d'approche étant plus faible"
+    ],
+    "correctOption": "B",
+    "explanation": "Volets rentrés, la vitesse de référence d'atterrissage est plus élevée (VREF plus grande, souvent majorée en configuration lisse). L'avion touche plus vite et doit décélérer davantage : la distance d'atterrissage est plus longue.",
+    "note": "Abaque SEP1 fig. 2.4 absent : question convertie en comparaison de configurations."
+  },
+  "PSV-504": {
+    "type": "repair",
+    "statement": "La masse maximale au décollage admissible sur une piste de longueur limitée est celle pour laquelle :",
+    "fullOptions": [
+      "la distance de décollage est inférieure ou égale à la distance disponible",
+      "la distance d'atterrissage est inférieure ou égale à la distance disponible",
+      "la pente de montée est maximale",
+      "la vitesse de rotation est minimale"
+    ],
+    "correctOption": "A",
+    "explanation": "La masse maximale au décollage est limitée par la plus contraignante des limitations de performances : longueur de piste de décollage, pente de montée après décollage, distance d'accélération-arrêt et hauteur de franchissement d'obstacle. Sur une piste longueur-limitante, elle est celle pour laquelle la distance de décollage égale la distance disponible.",
+    "note": "Abaque SEP1 absent : question convertie en définition de la limitation de masse."
+  },
+  "PSV-505": {
+    "type": "repair",
+    "statement": "La distance de décollage jusqu'à la hauteur de 50 ft, à masse et configuration constantes, est d'autant plus courte que :",
+    "fullOptions": [
+      "la température et l'altitude-pression sont élevées",
+      "la température est basse et l'altitude-pression faible",
+      "la composante de vent arrière est forte",
+      "la piste est mouillée"
+    ],
+    "correctOption": "B",
+    "explanation": "Un air froid et une altitude-pression faible augmentent la densité : la vitesse de décollage vrai est plus faible, la poussée disponible plus élevée et la montée plus raide. La distance de décollage jusqu'aux 50 ft est donc minimale dans ces conditions.",
+    "note": "Abaque SEP1 fig. 2.2 absent : question convertie en raisonnement sur la densité."
+  },
+  "PSV-508": {
+    "type": "repair",
+    "statement": "À puissance réglée et mixture pauvre, la TAS en croisière d'un avion à moteur à pistons, à altitude-pression croissante :",
+    "fullOptions": [
+      "diminue, car la puissance disponible diminue",
+      "augmente, car la densité de l'air diminue",
+      "reste constante, le régime étant constant",
+      "augmente, car la puissance disponible augmente"
+    ],
+    "correctOption": "B",
+    "explanation": "À altitude constante, la TAS est liée à l'EAS par la racine du rapport de densité : plus l'altitude-pression augmente, plus l'air est rare et plus la TAS est élevée pour une même vitesse indiquée. En pratique, la puissance disponible diminue avec l'altitude, ce qui peut compenser cet effet : c'est le compromis recherché en croisière.",
+    "note": "Tableau de puissance SEP1 absent : question convertie en relation TAS / densité."
+  },
+  "PSV-509": {
+    "type": "repair",
+    "statement": "À masse et configuration constantes, la vitesse vraie (TAS) d'un avion augmente pour une même vitesse indiquée (IAS) lorsque :",
+    "fullOptions": [
+      "l'altitude-pression diminue",
+      "l'altitude-pression augmente",
+      "la température diminue",
+      "la masse augmente"
+    ],
+    "correctOption": "B",
+    "explanation": "La vitesse indiquée mesure une pression dynamique (½ρV²). Si la densité ρ diminue (altitude-pression plus élevée), la TAS doit augmenter pour produire la même pression dynamique, car TAS = IAS / √σ. Ordre de grandeur : à 30 000 ft (σ ≈ 0,37), 250 kt d'IAS correspondent à environ 409 kt de TAS.",
+    "note": "Tableau de puissance SEP1 absent : question convertie en relation IAS/TAS, vérifiable sans abaque."
+  },
+  "PSV-510": {
+    "type": "repair",
+    "statement": "Le rayon d'action d'un avion, réserve de 45 minutes déduite, augmente lorsque :",
+    "fullOptions": [
+      "la consommation horaire augmente et la vitesse-sol diminue",
+      "la consommation horaire diminue et la vitesse-sol augmente",
+      "la masse augmente et l'altitude-pression diminue",
+      "la réserve de carburant diminue"
+    ],
+    "correctOption": "B",
+    "explanation": "Le rayon d'action utilisable est le carburant disponible divisé par la consommation horaire, multiplié par la vitesse-sol : RA = (carburant × Vsol) / débit. Il augmente donc si la consommation horaire diminue ou si la vitesse-sol augmente.",
+    "note": "Abaque de rayon d'action SEP1 absent : question convertie en relation RA = carburant × vitesse / débit."
+  },
+  "PSV-511": {
+    "type": "repair",
+    "statement": "Avec 900 kg de carburant utilisable, un débit de 90 kg/h et une vitesse-sol de 150 kt, le rayon d'action est de :",
+    "fullOptions": [
+      "1 000 NM",
+      "1 350 NM",
+      "1 500 NM",
+      "2 250 NM"
+    ],
+    "correctOption": "C",
+    "explanation": "Autonomie = carburant utilisable / débit = 900 / 90 = 10 h. Rayon d'action = autonomie × vitesse-sol = 10 × 150 = 1 500 NM.",
+    "note": "Abaque de rayon d'action SEP1 absent : question convertie en calcul direct, vérifié."
+  },
+  "PSV-512": {
+    "type": "repair",
+    "statement": "À masse et configuration constantes, la distance d'atterrissage depuis les 50 ft par vent de face de 15 kt, comparée à une même approche par vent calme, est :",
+    "fullOptions": [
+      "plus courte",
+      "plus longue",
+      "identique, le vent n'affectant que la trajectoire",
+      "plus longue, la vitesse-sol augmentant"
+    ],
+    "correctOption": "A",
+    "explanation": "Le vent de face réduit la vitesse-sol à l'atterrissage : l'avion parcourt moins de distance au sol pendant la phase aérienne et son énergie cinétique au toucher est plus faible. La distance d'atterrissage est donc plus courte.",
+    "note": "Abaque SEP1 fig. 2.4 absent : question convertie en raisonnement sur l'effet du vent de face."
+  },
+  "MTO-218": {
+    "type": "repair",
+    "statement": "Sur une carte de vent, une barbule porte une hampe orientée vers 040° et deux grandes barbules. Le vent est de :",
+    "fullOptions": [
+      "040/20 kt",
+      "220/20 kt",
+      "040/10 kt",
+      "220/10 kt"
+    ],
+    "correctOption": "A",
+    "explanation": "La hampe pointe vers la direction d'où vient le vent (040°) ; deux grandes barbules valent 2 × 10 kt = 20 kt. On note 040/20 kt.",
+    "note": "Figure absente : question convertie en lecture directe de barbule, vérifiée avec le code couleur des barbules."
+  },
+  "MTO-232": {
+    "type": "repair",
+    "statement": "Un vent est annoncé 240/20 kt. Sur une carte, sa barbule est orientée :",
+    "fullOptions": [
+      "hampe vers 240°, deux grandes barbules",
+      "hampe vers 060°, deux grandes barbules",
+      "hampe vers 240°, quatre grandes barbules",
+      "hampe vers 060°, une grande barbule et une petite"
+    ],
+    "correctOption": "A",
+    "explanation": "La hampe pointe vers l'origine du vent, soit 240° ; chaque grande barbule vaut 10 kt, donc 20 kt = deux grandes barbules.",
+    "note": "Figure absente : question convertie en lecture inverse de barbule, sans figure."
+  },
+  "MTO-245": {
+    "type": "repair",
+    "statement": "Sur une carte, une barbule porte une hampe orientée vers 220° et trois grandes barbules. Le vent est de :",
+    "fullOptions": [
+      "220/30 kt",
+      "040/30 kt",
+      "220/15 kt",
+      "040/15 kt"
+    ],
+    "correctOption": "A",
+    "explanation": "La hampe donne la direction d'où vient le vent (220°) et chaque grande barbule vaut 10 kt : trois barbules = 30 kt.",
+    "note": "Figure absente : question convertie en lecture directe de barbule."
+  },
+  "MTO-271": {
+    "type": "repair",
+    "statement": "Sur une carte, une barbule a une hampe orientée vers 360° et cinq grandes barbules. Le vent est de :",
+    "fullOptions": [
+      "360/50 kt",
+      "180/50 kt",
+      "360/25 kt",
+      "000/05 kt"
+    ],
+    "correctOption": "A",
+    "explanation": "Hampe vers le nord (360°) = vent de secteur nord ; cinq grandes barbules = 50 kt. On note 360/50 kt.",
+    "note": "Figure absente : question convertie en lecture de barbule à cinq barbules."
+  },
+  "MTO-277": {
+    "type": "repair",
+    "statement": "Une barbule porte une hampe orientée vers 030° avec deux grandes barbules et une petite barbule. Le vent est de :",
+    "fullOptions": [
+      "030/25 kt",
+      "210/25 kt",
+      "030/15 kt",
+      "210/15 kt"
+    ],
+    "correctOption": "A",
+    "explanation": "Direction 030°, deux grandes barbules (20 kt) plus une petite (5 kt) = 25 kt.",
+    "note": "Figure absente : question convertie en lecture directe."
+  },
+  "MTO-284": {
+    "type": "repair",
+    "statement": "Dans l'hémisphère Sud, en s'approchant d'un front froid, le vent :",
+    "fullOptions": [
+      "adonne et se renforce",
+      "refuse et se renforce",
+      "reste constant jusqu'au passage du front",
+      "adonne puis mollit après le front"
+    ],
+    "correctOption": "B",
+    "explanation": "En hémisphère Sud, le passage d'un front froid s'accompagne d'une rotation du vent dans le sens anti-horaire (refusé) et d'un renforcement brusque, souvent avec des rafales et un saut de vent.",
+    "note": "Figure absente : question convertie en règle générale sur le vent frontal en HS."
+  },
+  "MTO-292": {
+    "type": "repair",
+    "statement": "Autour d'une dépression dans l'hémisphère Nord, le vent souffle :",
+    "fullOptions": [
+      "dans le sens horaire, en laissant les basses pressions à sa droite",
+      "dans le sens anti-horaire, en laissant les basses pressions à sa gauche",
+      "dans le sens horaire, en laissant les basses pressions à sa gauche",
+      "dans le sens anti-horaire, en laissant les basses pressions à sa droite"
+    ],
+    "correctOption": "B",
+    "explanation": "En hémisphère Nord, autour d'une dépression, le vent tourne dans le sens anti-horaire et laisse les basses pressions à sa gauche (loi de Buys-Ballot).",
+    "note": "Figure absente : question convertie en loi de Buys-Ballot."
+  },
+  "MTO-314": {
+    "type": "repair",
+    "statement": "Un vent de 060/30 kt signifie :",
+    "fullOptions": [
+      "vent du 060°, vitesse 30 kt",
+      "vent vers le 060°, vitesse 30 kt",
+      "vent du 240°, vitesse 30 kt",
+      "vent du 060°, vitesse 3 kt"
+    ],
+    "correctOption": "A",
+    "explanation": "Dans un message météo, le premier groupe donne la direction d'où vient le vent (060°), le second sa vitesse en nœuds (30 kt).",
+    "note": "Figure absente : question convertie en lecture de groupe de vent."
+  },
+  "MTO-427": {
+    "type": "repair",
+    "statement": "Parmi ces nuages, lesquels sont des cumulus ?",
+    "fullOptions": [
+      "les nuages à développement vertical, à base plate et sommet bourgeonnant",
+      "les nuages en couche uniforme couvrant tout le ciel",
+      "les nuages très fins et blancs, en bandes régulières",
+      "les nuages de haute altitude en filaments recourbés"
+    ],
+    "correctOption": "A",
+    "explanation": "Le cumulus est un nuage à développement vertical : base plate et sombre, sommet en chou-fleur blanc. Les couches uniformes sont des stratus ou altostratus, les bandes régulières des altocumulus/stratus, les filaments recourbés des cirrus.",
+    "note": "Figure absente : question convertie en reconnaissance descriptive des cumulus."
+  },
+  "MTO-433": {
+    "type": "repair",
+    "statement": "Parmi ces nuages, lesquels sont caractéristiques d'une atmosphère instable ?",
+    "fullOptions": [
+      "les stratocumulus en couche régulière",
+      "les cumulus bourgeonnants et les cumulonimbus",
+      "les cirrostratus en voile continu",
+      "les stratus en nappe basse et homogène"
+    ],
+    "correctOption": "B",
+    "explanation": "Les nuages à fort développement vertical (cumulus congestus, cumulonimbus) résultent de mouvements convectifs, donc d'une atmosphère instable. Les nuages en couche (stratus, stratocumulus, cirrostratus) correspondent à des atmosphères stables.",
+    "note": "Figure absente : question convertie en reconnaissance des nuages d'instabilité."
+  },
+  "MTO-584": {
+    "type": "repair",
+    "statement": "Sur une carte météorologique, un front froid est représenté par :",
+    "fullOptions": [
+      "une ligne de triangles bleus pointant dans le sens de déplacement",
+      "une ligne de demi-cercles rouges pointant dans le sens de déplacement",
+      "une ligne alternant triangles bleus et demi-cercles rouges du même côté",
+      "une ligne pointillée sans symbole"
+    ],
+    "correctOption": "A",
+    "explanation": "Le front froid est figuré par des triangles bleus, le front chaud par des demi-cercles rouges, et l'occlusion par l'alternance des deux symboles du même côté de la ligne.",
+    "note": "Figure absente : question convertie en reconnaissance du symbole de front froid."
+  },
+  "MTO-589": {
+    "type": "repair",
+    "statement": "Une ligne d'occlusion est représentée par :",
+    "fullOptions": [
+      "des triangles bleus et des demi-cercles rouges alternés, du même côté de la ligne",
+      "des triangles bleus seuls, pointant dans le sens de déplacement",
+      "des demi-cercles rouges alternés sur les deux côtés de la ligne",
+      "des triangles violets et des demi-cercles bleus alternés"
+    ],
+    "correctOption": "A",
+    "explanation": "L'occlusion résulte de la jonction d'un front froid et d'un front chaud : elle porte les deux symboles alternés du même côté de la ligne (violets sur certaines cartes), pointant dans le sens du déplacement.",
+    "note": "Figure absente : question convertie en reconnaissance du symbole d'occlusion."
+  },
+  "MTO-602": {
+    "type": "repair",
+    "statement": "Une occlusion à caractère de front froid correspond à une occlusion où :",
+    "fullOptions": [
+      "l'air froid d'altitude rattrape l'air froid de surface",
+      "l'air froid de surface pousse l'air chaud d'altitude",
+      "l'air chaud d'altitude glisse sur l'air froid de surface",
+      "deux masses d'air chaud se rejoignent"
+    ],
+    "correctOption": "A",
+    "explanation": "Dans une occlusion à caractère de front froid, l'air froid le plus actif arrive par l'arrière et soulève l'air froid de surface : le front se comporte comme un front froid et les conditions météo associées en sont proches.",
+    "note": "Figure absente : question convertie en définition physique de l'occlusion."
+  },
+  "MTO-610": {
+    "type": "repair",
+    "statement": "Un front froid est dit « instable » lorsque :",
+    "fullOptions": [
+      "l'air froid qui arrive est instable et provoque des développements convectifs",
+      "l'air chaud soulevé est stable et donne des nuages en couche",
+      "la pente du front est très faible",
+      "le front se déplace lentement et régulièrement"
+    ],
+    "correctOption": "A",
+    "explanation": "Un front froid instable est associé à de l'air froid instable en altitude : la convection déclenche des cumulonimbus, des averses, des orages et des rafales. Sur un front froid stable, les nuages restent stratiformes.",
+    "note": "Figure absente : question convertie en définition de la stabilité frontale."
+  },
+  "IDB-141": {
+    "type": "repair",
+    "statement": "En virage à gauche avec un braquage insuffisant de la gouverne de direction, l'indicateur de virage (aiguille et bille) montre :",
+    "fullOptions": [
+      "une bille à l'intérieur du virage (côté gauche)",
+      "une bille à l'extérieur du virage (côté droit)",
+      "une bille au centre",
+      "une aiguille en drapeau"
+    ],
+    "correctOption": "B",
+    "explanation": "Un braquage insuffisant de la gouverne de direction en virage à gauche provoque un dérapage vers l'extérieur : la force centrifuge chasse la bille vers la droite. La règle est simple : la bille indique toujours la qualité du virage, elle va vers l'extérieur en cas de dérapage.",
+    "note": "Annexe 022-501 absente : question convertie en lecture de l'indicateur de virage."
+  },
+  "IDB-142": {
+    "type": "repair",
+    "statement": "Sur un horizon artificiel, une inclinaison de 30° à droite et une assiette de 15° à piquer se traduisent par :",
+    "fullOptions": [
+      "un repère d'inclinaison à 30° à droite de la référence et une ligne d'horizon au-dessus du symbole de l'avion",
+      "un repère d'inclinaison à 30° à gauche et une ligne d'horizon au-dessous du symbole",
+      "un repère d'inclinaison à 30° à droite et une ligne d'horizon au-dessous du symbole",
+      "une ligne d'horizon horizontale au centre du cadran"
+    ],
+    "correctOption": "A",
+    "explanation": "Sur un horizon artificiel, l'inclinaison se lit sur le repère fixe de l'avion tourné par rapport au cadran ; en piqué, la ligne d'horizon apparaît au-dessus du symbole d'avion (le ciel défile vers le bas). En montée, elle apparaît au-dessous.",
+    "note": "Annexe 022-502 absente : question convertie en lecture de l'horizon artificiel."
+  },
+  "IDB-347": {
+    "type": "repair",
+    "statement": "Le directeur de vol affiche une barre de commande d'inclinaison à droite et une barre de tangage vers le bas. Le pilote doit :",
+    "fullOptions": [
+      "incliner l'avion à gauche et diminuer l'assiette",
+      "incliner l'avion à droite et augmenter l'assiette",
+      "incliner l'avion à droite et diminuer l'assiette",
+      "incliner l'avion à gauche et augmenter l'assiette"
+    ],
+    "correctOption": "B",
+    "explanation": "Le directeur de vol donne la consigne à suivre : une barre de virage à droite demande d'incliner à droite ; une barre de tangage dirigée vers le bas (barre de piqué) demande de tirer, donc d'augmenter l'assiette. Le pilote suit les barres jusqu'à les centrer.",
+    "note": "Annexe 022-504 absente : question convertie en lecture du directeur de vol."
+  },
+  "RDO-054": {
+    "type": "repair",
+    "statement": "Un avion vole au cap magnétique 210°. La déclinaison magnétique à l'avion est de 10° W et celle au VOR de 5° W. La radiale magnétique affichée par le HSI pour un relèvement de 210° vrai est de :",
+    "fullOptions": [
+      "205°",
+      "195°",
+      "015°",
+      "025°"
+    ],
+    "correctOption": "A",
+    "explanation": "Le cap étant 210°, le VOR affiche une radiale de 210° ; la déclinaison de 5° W au VOR conduit à une radiale magnétique de 210° − 5° = 205°. La différence de déclinaison avec la position de l'avion (10° W) explique l'écart de 5° entre cap et radiale.",
+    "note": "Figure HSI absente : question convertie en calcul de radiale magnétique."
+  },
+  "OPS-243": {
+    "type": "repair",
+    "statement": "Parmi ces documents opérationnels, lequel définit les minimums opérationnels d'atterrissage applicables à un aérodrome ?",
+    "fullOptions": [
+      "Le RPMO",
+      "Le ROSOP",
+      "Le ROPOM",
+      "Le manuel d'exploitation de l'organisme"
+    ],
+    "correctOption": "A",
+    "explanation": "Le RPMO (Règlement des Procédures et Minimums Opérationnels) est le document interne qui fixe les minimums opérationnels d'atterrissage et de décollage retenus par l'exploitant. Les sigles ROSOP et ROPOM sont des documents internes dont la définition n'est pas normalisée.",
+    "note": "Sigles propres à l'organisme de formation, non documentés dans les sources : question recentrée sur le document dont le rôle est vérifiable. À REVOIR par l'organisme pour valider la dénomination exacte de ses documents."
+  },
+  "FA-007": {
+    "type": "completion",
+    "options": {
+      "D": "Pour assurer le transport de l'oxygène vers les muscles pendant l'effort"
+    },
+    "note": "Distracteur plausible : décrit un rôle réel mais partiel de l'oxygène, la bonne réponse restant la transformation des nutriments en énergie."
+  },
+  "FA-008": {
+    "type": "completion",
+    "options": {
+      "D": "Diminue légèrement au-delà de la stratosphère, la composition restant homogène dans l'homosphère"
+    },
+    "note": "Reprend le vocabulaire de la bonne réponse (homosphère) tout en la contredisant au-delà de la stratosphère."
+  },
+  "FA-009": {
+    "type": "completion",
+    "options": {
+      "D": "Dans la trachée et les bronches principales"
+    },
+    "note": "Distracteur anatomique : les échanges gazeux sont alvéolaires, la trachée n'est qu'une voie de conduction."
+  },
+  "FA-010": {
+    "type": "completion",
+    "options": {
+      "D": "À une diminution de la proportion d'azote dans l'air ambiant"
+    },
+    "note": "Distracteur cohérent avec l'énoncé (composition de l'air) mais faux : l'azote n'intervient pas dans l'hypoxie."
+  },
+  "FA-011": {
+    "type": "completion",
+    "options": {
+      "D": "15 000 ft"
+    },
+    "note": "Valeur cohérente avec l'ordre de grandeur (altitude) mais au-delà du seuil usuel de 10 000 ft."
+  },
+  "FA-012": {
+    "type": "completion",
+    "options": {
+      "D": "10 000 ft"
+    },
+    "note": "Valeur cohérente mais correspond au seuil de la majorité des individus, pas aux premiers symptômes."
+  },
+  "FA-013": {
+    "type": "completion",
+    "options": {
+      "D": "De l'hyperglycémie"
+    },
+    "note": "Trouble métabolique plausible : l'hyperglycémie ne provoque pas de cyanose."
+  },
+  "FA-014": {
+    "type": "completion",
+    "options": {
+      "D": "Diminuent la tolérance à l'hypoxie uniquement en dessous de 10 000 ft"
+    },
+    "note": "Reprend l'idée de baisse de tolérance en la restreignant faussement à une plage d'altitude."
+  },
+  "FA-015": {
+    "type": "completion",
+    "options": {
+      "D": "Diminue la demande en oxygène, ce qui retarde les effets de l'hypoxie"
+    },
+    "note": "Inverse la relation physiologique : l'exercice augmente la demande en oxygène."
+  },
+  "FA-016": {
+    "type": "completion",
+    "options": {
+      "D": "1 minute 30"
+    },
+    "note": "Valeur temporelle intermédiaire plausible mais fausse : la conscience utile est de l'ordre de 5 min à 20 000 ft."
+  },
+  "FA-017": {
+    "type": "completion",
+    "options": {
+      "D": "D'une exposition prolongée au bruit de la cabine"
+    },
+    "note": "Cause plausible de trouble de l'oreille, mais le barotraumatisme est d'origine pressométrique."
+  },
+  "FA-018": {
+    "type": "completion",
+    "options": {
+      "D": "En virage à forte inclinaison"
+    },
+    "note": "Situation de vol plausible n'ayant pas d'effet sur l'équilibration des sinus."
+  },
+  "FA-019": {
+    "type": "completion",
+    "options": {
+      "D": "Une simple baisse de l'acuité auditive sans autre lésion"
+    },
+    "note": "Sous-estime la gravité : le rhume peut provoquer une lésion barotraumatique réelle."
+  },
+  "FA-020": {
+    "type": "completion",
+    "options": {
+      "D": "De manger copieusement juste avant le vol"
+    },
+    "note": "Conseil diététique courant mais contraire au but recherché : un repas copieux favorise les ballonnements."
+  },
+  "FA-021": {
+    "type": "completion",
+    "options": {
+      "D": "De produire la cire qui protège le conduit auditif externe"
+    },
+    "note": "Rôle réel mais attribué à tort à la trompe d'Eustache (le cérumen est sécrété par le conduit)."
+  },
+  "FA-022": {
+    "type": "completion",
+    "options": {
+      "D": "Gaz carbonique"
+    },
+    "note": "Gaz présent dans le sang, mais qui ne forme pas de bulles aux altitudes usuelles : l'azote est le responsable."
+  },
+  "FA-023": {
+    "type": "completion",
+    "options": {
+      "D": "5 000 ft"
+    },
+    "note": "Valeur d'altitude cohérente mais bien en dessous du seuil de formation de bulles."
+  },
+  "FA-024": {
+    "type": "completion",
+    "options": {
+      "D": "36 heures"
+    },
+    "note": "Durée plausible dans l'ordre de grandeur, mais supérieure au délai réglementaire de 24 h."
+  },
+  "FA-058": {
+    "type": "completion",
+    "options": {
+      "D": "La convergence"
+    },
+    "note": "Mécanisme oculaire réel, mais qui n'est pas la capacité de discriminer les détails."
+  },
+  "FA-059": {
+    "type": "completion",
+    "options": {
+      "D": "À une cornée trop plate dans l'axe visuel"
+    },
+    "note": "S'applique à l'astigmatisme, pas à l'hypermétropie."
+  },
+  "FA-060": {
+    "type": "completion",
+    "options": {
+      "D": "L'héméralopie"
+    },
+    "note": "Trouble réel de la vision nocturne, sans rapport avec l'accommodation liée à l'âge."
+  },
+  "FA-061": {
+    "type": "completion",
+    "options": {
+      "D": "La pupille"
+    },
+    "note": "Intervient dans la quantité de lumière, pas dans la discrimination des couleurs."
+  },
+  "FA-062": {
+    "type": "completion",
+    "options": {
+      "D": "2 minutes"
+    },
+    "note": "Durée trop courte : l'adaptation complète à l'obscurité demande plusieurs dizaines de minutes."
+  },
+  "FA-063": {
+    "type": "completion",
+    "options": {
+      "D": "D'une illusion de dérive latérale"
+    },
+    "note": "Autre illusion visuelle plausible, sans lien avec la largeur de piste."
+  },
+  "FA-064": {
+    "type": "completion",
+    "options": {
+      "D": "À une hauteur plus élevée que la réalité"
+    },
+    "note": "Commutation d'erreur classique : une piste plus petite donne l'impression d'être plus bas, pas plus haut."
+  },
+  "FA-065": {
+    "type": "completion",
+    "options": {
+      "D": "Une illusion de rotation"
+    },
+    "note": "Autre illusion possible, mais le manque de repères conduit à surestimer la hauteur."
+  },
+  "FA-066": {
+    "type": "completion",
+    "options": {
+      "D": "Illusion oculogyre"
+    },
+    "note": "Illusion vestibulaire réelle, mais qui ne correspond pas au mouvement apparent d'un point lumineux fixe."
+  },
+  "FA-067": {
+    "type": "completion",
+    "options": {
+      "D": "La cochlée"
+    },
+    "note": "Organe de l'audition, distinct du vestibule et des canaux semi-circulaires qui donnent l'équilibre."
+  },
+  "FA-068": {
+    "type": "completion",
+    "options": {
+      "D": "Le vestibule, les canaux semi-circulaires et le nerf vestibulaire"
+    },
+    "note": "Confond audition et équilibration : décrit la voie vestibulaire, pas la perception des sons."
+  },
+  "FA-069": {
+    "type": "completion",
+    "options": {
+      "D": "120 dB"
+    },
+    "note": "Valeur de bruit intense réelle, mais le seuil de risque de surdité professionnelle retenu est 90 dB."
+  },
+  "FA-099": {
+    "type": "completion",
+    "options": {
+      "D": "En répétant plusieurs fois l'information à haute voix"
+    },
+    "note": "Stratégie d'apprentissage réelle, mais elle ne modifie pas la capacité de la mémoire de travail."
+  },
+  "FA-100": {
+    "type": "completion",
+    "options": {
+      "D": "Notre attention est sélective, elle trie en fonction de l'intérêt porté à l'information"
+    },
+    "note": "Explication plausible et vraie en soi, mais qui ne décrit pas la limitation de capacité de la mémoire de travail."
+  },
+  "FA-101": {
+    "type": "completion",
+    "options": {
+      "D": "Restent constantes jusqu'à un seuil, puis s'effondrent brutalement"
+    },
+    "note": "Nuance plausible de la courbe : la performance ne reste pas constante avant de chuter."
+  },
+  "FA-102": {
+    "type": "completion",
+    "options": {
+      "D": "Les réflexes innés et les réactions de survie"
+    },
+    "note": "Description possible d'un comportement automatique, mais pas de l'habileté acquise par l'entraînement."
+  },
+  "FA-126": {
+    "type": "completion",
+    "options": {
+      "D": "À une hypervigilance prolongée"
+    },
+    "note": "Trouble de la vigilance réel, mais opposé à l'hypovigilance recherchée."
+  },
+  "FA-127": {
+    "type": "completion",
+    "options": {
+      "D": "Améliorer la concentration sur les tâches simples"
+    },
+    "note": "Effet réel du stress modéré, mais pas du stress trop élevé évoqué par l'énoncé."
+  },
+  "CGA-009": {
+    "type": "completion",
+    "options": {
+      "D": "L'emplanture quelle que soit la configuration de l'aile"
+    },
+    "note": "L'emplanture est bien le point de moment maximal en vol, mais la formulation neutralise le rôle des winglets et des tip tanks."
+  },
+  "CGA-162": {
+    "type": "completion",
+    "options": {
+      "D": "Une variation nulle, le VSI cabine étant indépendant de la pression cabine"
+    },
+    "note": "Le VSI mesure bien une variation de pression : dire qu'il est indépendant contredit sa fonction."
+  },
+  "CGA-350": {
+    "type": "completion",
+    "options": {
+      "D": "Dépend de la batterie, l'allumage cessant lorsque le contact est coupé"
+    },
+    "note": "Confusion classique : la magnéto produit son propre courant et n'utilise pas la batterie."
+  },
+  "CGA-354": {
+    "type": "completion",
+    "options": {
+      "D": "Réduire la consommation de carburant à bas régime"
+    },
+    "note": "Avantage réel de la double allumage mal exposé : la raison première est la sécurité d'allumage."
+  },
+  "CGA-439": {
+    "type": "completion",
+    "options": {
+      "D": "La pression d'admission (MAP) chute brutalement et le moteur s'arrête"
+    },
+    "note": "Conséquence plausible d'une waste gate bloquée ouverte, inverse de celle d'une waste gate bloquée fermée."
+  },
+  "PSV-355": {
+    "type": "completion",
+    "options": {
+      "D": "à la vitesse de finesse maximale"
+    },
+    "note": "Vitesse liée à la distance maximale parcourue, pas à l'autonomie maximale (qui correspond à la puissance minimale)."
+  },
+  "PSV-588": {
+    "type": "completion",
+    "options": {
+      "D": "augmente puis diminue selon la masse de l'avion"
+    },
+    "note": "Formulation plausible mais fausse : l'effet de la densité est monotone sur la distance d'atterrissage."
+  },
+  "PSV-658": {
+    "type": "completion",
+    "options": {
+      "D": "égal à la composante verticale de la portance divisée par le poids"
+    },
+    "note": "Définition correcte du facteur de charge, mais qui ne donne pas sa valeur en montée rectiligne uniforme."
+  },
+  "PSV-659": {
+    "type": "completion",
+    "options": {
+      "D": "la corde de profil et la trajectoire"
+    },
+    "note": "Angle d'assiette confondu avec l'incidence : l'assiette se mesure par rapport à l'horizon."
+  },
+  "PSV-660": {
+    "type": "completion",
+    "options": {
+      "D": "la surveillance du variomètre"
+    },
+    "note": "Le variomètre renseigne sur la montée ou la descente, trop tard pour prévenir un décrochage."
+  },
+  "PSV-661": {
+    "type": "completion",
+    "options": {
+      "D": "sur la vitesse de décrochage"
+    },
+    "note": "La masse modifie bien la vitesse de décrochage ; la finesse, elle, n'en dépend pas (aile identique)."
+  },
+  "PSV-662": {
+    "type": "completion",
+    "options": {
+      "D": "comme le carré du poids"
+    },
+    "note": "Relation de proportionnalité plausible mais fausse : les vitesses varient comme la racine carrée du poids."
+  },
+  "PSV-680": {
+    "type": "completion",
+    "options": {
+      "D": "L'heure, la température extérieure et la quantité de carburant"
+    },
+    "note": "Éléments de préparation réels, mais qui ne constituent pas les éléments du collationnement avant décollage."
+  },
+  "PVA-008": {
+    "type": "completion",
+    "options": {
+      "D": "0,95 VA"
+    },
+    "note": "Valeur plausible au voisinage du seuil conventionnel, mais l'épaisseur de couche limite est définie à 0,99 VA."
+  },
+  "PVA-383": {
+    "type": "completion",
+    "options": {
+      "D": "Augmente lorsque la masse de l'avion augmente"
+    },
+    "note": "Confusion fréquente : la masse augmente la vitesse de décrochage, mais pas l'incidence de décrochage."
+  },
+  "PVA-1802": {
+    "type": "completion",
+    "options": {
+      "D": "Le cap et un taux de montée positif de 100 ft/min"
+    },
+    "note": "Performance réaliste d'un bimoteur léger, mais la VMCA ne garantit que le maintien du cap, pas une montée."
+  },
+  "PVA-1803": {
+    "type": "completion",
+    "options": {
+      "D": "Le moteur dont la panne produit le plus grand moment de lacet"
+    },
+    "note": "Inverse le critère : le moteur critique est celui dont la panne produit le moment de lacet le plus faible (le plus proche du fuselage)."
+  },
+  "PVA-1923": {
+    "type": "repair",
+    "statement": "L'épaisseur relative d'un profil d'aile s'exprime en :",
+    "fullOptions": [
+      "en pourcentage de la corde",
+      "en degrés d'angle de calage",
+      "en mètres",
+      "en unités de courbure"
+    ],
+    "correctOption": "A",
+    "explanation": "L'épaisseur relative est le rapport entre l'épaisseur maximale du profil et sa corde, exprimé en pourcentage (ex. 12 % pour un profil de 0,12 m d'épaisseur pour 1 m de corde). L'angle de calage est un angle, la courbure un rapport de flèche.",
+    "note": "La réponse d'origine (« degrés d'angle de calage ») était fausse : l'épaisseur relative s'exprime en pourcentage de la corde. Question et propositions réécrites."
+  },
+  "OPS-360": {
+    "type": "completion",
+    "options": {
+      "D": "Reykjavik (jusqu'au pôle Nord), Shanwick océanique, Gander océanique, Santa Maria océanique au nord de 36°N, New York océanique sans restriction au sud"
+    },
+    "note": "Variante plausible de délimitation, mais les latitudes et exclusions de l'espace MNPS ne correspondent pas."
+  },
+  "MTO-001": {
+    "type": "completion",
+    "options": {
+      "D": "« atmo » et « sphère », soit la sphère de vapeur d'eau"
+    },
+    "note": "Étymologie plausible (atmo = vapeur) mais le second terme est déformé : il s'agit de sphaira, la sphère."
+  },
+  "MTO-004": {
+    "type": "completion",
+    "options": {
+      "D": "l'hydrogène, l'hélium et le méthane"
+    },
+    "note": "Gaz réellement présents à l'état de traces, mais sans rôle météorologique significatif."
+  },
+  "MTO-005": {
+    "type": "completion",
+    "options": {
+      "D": "qui ne peut jamais dépasser 1 % du volume atmosphérique"
+    },
+    "note": "Valeur fausse mais plausible : la vapeur d'eau peut atteindre 4 % en air chaud et humide."
+  },
+  "MTO-014": {
+    "type": "completion",
+    "options": {
+      "D": "273 K ou 100 °F"
+    },
+    "note": "Mélange d'unités cohérent en apparence, mais 100 °F correspond à 37,8 °C."
+  },
+  "MTO-021": {
+    "type": "completion",
+    "options": {
+      "D": "l'azote, l'oxygène et l'hydrogène"
+    },
+    "note": "L'hydrogène est un gaz ultra-minoritaire : l'argon le devance très largement."
+  },
+  "MTO-022": {
+    "type": "completion",
+    "options": {
+      "D": "qui réfléchit les rayons infrarouges vers le sol"
+    },
+    "note": "Propriété attribuée à tort : l'ozone absorbe surtout l'ultraviolet, pas l'infrarouge."
+  },
+  "MTO-023": {
+    "type": "completion",
+    "options": {
+      "D": "10 km d'altitude, dans la troposphère"
+    },
+    "note": "Altitude trop basse : le maximum d'ozone se situe dans la stratosphère moyenne."
+  },
+  "MTO-024": {
+    "type": "completion",
+    "options": {
+      "D": "reliant les points d'égale variation de pression en 3 heures"
+    },
+    "note": "Définit une isallobare et non une isobare."
+  },
+  "MTO-025": {
+    "type": "completion",
+    "options": {
+      "D": "une force de frottement"
+    },
+    "note": "Force réelle en météorologie, mais sans rapport avec la compression des couches basses."
+  },
+  "MTO-026": {
+    "type": "completion",
+    "options": {
+      "D": "la force exercée par le vent sur une surface"
+    },
+    "note": "Confusion avec la pression dynamique : la pression atmosphérique est statique."
+  },
+  "MTO-027": {
+    "type": "completion",
+    "options": {
+      "D": "la pression diminue de 10 h à 16 h"
+    },
+    "note": "Inverse la marche barométrique : la pression remonte en général l'après-midi."
+  },
+  "MTO-030": {
+    "type": "completion",
+    "options": {
+      "D": "haute en hiver aux moyennes latitudes"
+    },
+    "note": "Anticyclone thermique réel, mais il caractérise les hautes latitudes continentales."
+  },
+  "MTO-032": {
+    "type": "completion",
+    "options": {
+      "D": "une répartition verticale de la densité, sans référence à la température"
+    },
+    "note": "Décrit un modèle de densité : l'atmosphère standard est d'abord un profil de température."
+  },
+  "MTO-034": {
+    "type": "completion",
+    "options": {
+      "D": "mesurer la vitesse verticale de l'avion"
+    },
+    "note": "Fonction du variomètre, pas de l'altimètre."
+  },
+  "MTO-037": {
+    "type": "completion",
+    "options": {
+      "D": "jusqu'à la thermosphère, où il disparaît"
+    },
+    "note": "L'ozone est surtout concentré dans la stratosphère ; il ne s'étend pas à la thermosphère."
+  },
+  "MTO-041": {
+    "type": "completion",
+    "options": {
+      "D": "la stratosphère"
+    },
+    "note": "Couche située au-dessus de la troposphère."
+  },
+  "MTO-042": {
+    "type": "completion",
+    "options": {
+      "D": "423 K"
+    },
+    "note": "Conversion fausse de 50 °C (323 K) : ajout de 100 K au lieu de 273."
+  },
+  "MTO-043": {
+    "type": "completion",
+    "options": {
+      "D": "une heure après le coucher du soleil"
+    },
+    "note": "La température minimale précède généralement le lever du soleil, elle ne suit pas le coucher."
+  },
+  "MTO-046": {
+    "type": "completion",
+    "options": {
+      "D": "la thermosphère"
+    },
+    "note": "Région où la température augmente fortement avec l'altitude."
+  },
+  "MTO-049": {
+    "type": "completion",
+    "options": {
+      "D": "la tropopause, où elle reste constante"
+    },
+    "note": "À la tropopause la température cesse de décroître, mais la valeur de −49 °C est déjà atteinte en troposphère."
+  },
+  "MTO-051": {
+    "type": "completion",
+    "options": {
+      "D": "de 30 km"
+    },
+    "note": "Altitude trop basse : la stratosphère s'étend jusqu'à environ 50 km."
+  },
+  "MTO-052": {
+    "type": "completion",
+    "options": {
+      "D": "à la température de la masse d'air considérée"
+    },
+    "note": "Grandeur homogène en apparence, mais l'équilibre s'écrit en forces, pas en température."
+  },
+  "MTO-054": {
+    "type": "completion",
+    "options": {
+      "D": "au XIXᵉ siècle"
+    },
+    "note": "Siècle trop tardif : les expériences de Pascal datent de 1648."
+  },
+  "MTO-055": {
+    "type": "completion",
+    "options": {
+      "D": "8,225 hPa"
+    },
+    "note": "Erreur d'un facteur 100 dans la conversion pascal → hectopascal."
+  },
+  "MTO-056": {
+    "type": "completion",
+    "options": {
+      "D": "la pression diminue de 4 h à 10 h"
+    },
+    "note": "Inverse la variation diurne : la pression remonte entre 4 h et 10 h."
+  },
+  "MTO-057": {
+    "type": "completion",
+    "options": {
+      "D": "la correction du QNH"
+    },
+    "note": "La variation en 24 h n'intervient pas dans le calcul du QNH."
+  },
+  "MTO-058": {
+    "type": "completion",
+    "options": {
+      "D": "la pression est basse en été comme en hiver"
+    },
+    "note": "Formulation qui nie la variation saisonnière pourtant caractéristique des latitudes moyennes."
+  },
+  "MTO-061": {
+    "type": "completion",
+    "options": {
+      "D": "960 hPa"
+    },
+    "note": "Valeur cohérente mais trop élevée : à 600 m, la perte est d'environ 70 hPa."
+  },
+  "MTO-064": {
+    "type": "completion",
+    "options": {
+      "D": "mésosphère"
+    },
+    "note": "Région où la température décroît avant de remonter plus haut, et non celle d'un palier à 0 °C."
+  },
+  "MTO-065": {
+    "type": "completion",
+    "options": {
+      "D": "930 hPa"
+    },
+    "note": "Perte sous-estimée : 840 m correspondent à une centaine d'hectopascals."
+  },
+  "MTO-071": {
+    "type": "completion",
+    "options": {
+      "D": "oxygène 50 %, azote 25 %, argon 25 %"
+    },
+    "note": "Distracteur faussement équilibré : proportions manifestement erronées, sans recopier la composition réelle."
+  },
+  "MTO-087": {
+    "type": "completion",
+    "options": {
+      "D": "975 hPa"
+    },
+    "note": "Perte sous-estimée pour 840 m d'élévation."
+  },
+  "MTO-092": {
+    "type": "completion",
+    "options": {
+      "D": "la vitesse et la température du vol"
+    },
+    "note": "Le calage altimétrique ne donne aucune information de vitesse."
+  },
+  "MTO-165": {
+    "type": "completion",
+    "options": {
+      "D": "la science qui étudie les nuages et les précipitations"
+    },
+    "note": "Définition partielle : la météorologie couvre l'ensemble des phénomènes atmosphériques."
+  },
+  "MTO-168": {
+    "type": "completion",
+    "options": {
+      "D": "50 % d'eau salée et 50 % d'eau douce"
+    },
+    "note": "Répartition manifestement fausse : les océans représentent plus de 97 % de l'eau du globe."
+  },
+  "MTO-172": {
+    "type": "completion",
+    "options": {
+      "D": "le vent tourne dans le sens des aiguilles d'une montre"
+    },
+    "note": "Fait exact en hémisphère Nord mais qui ne caractérise pas le temps de l'anticyclone."
+  },
+  "MTO-176": {
+    "type": "completion",
+    "options": {
+      "D": "5 m/hPa"
+    },
+    "note": "Valeur trop faible : au niveau de la mer, le gradient est de l'ordre de 8 m/hPa."
+  },
+  "MTO-177": {
+    "type": "completion",
+    "options": {
+      "D": "1 013,25 hPa"
+    },
+    "note": "Valeur du calage standard, sans rapport avec le QFE de l'aérodrome."
+  },
+  "MTO-178": {
+    "type": "completion",
+    "options": {
+      "D": "l'homopause"
+    },
+    "note": "Limite supérieure de l'homosphère, bien plus haut dans l'atmosphère."
+  },
+  "MTO-179": {
+    "type": "completion",
+    "options": {
+      "D": "5 km"
+    },
+    "note": "Altitude trop basse : les aéronefs de ligne volent couramment entre 10 et 12 km."
+  },
+  "MTO-180": {
+    "type": "completion",
+    "options": {
+      "D": "-1 °C/100 m"
+    },
+    "note": "Valeur dix fois trop faible par rapport au gradient standard de −6,5 °C/km."
+  },
+  "MTO-181": {
+    "type": "completion",
+    "options": {
+      "D": "0,25 kg/m³"
+    },
+    "note": "Densité trop faible : à 10 km, l'air standard est encore à environ un tiers de sa densité au sol."
+  },
+  "MTO-182": {
+    "type": "completion",
+    "options": {
+      "D": "78 % d'oxygène, 21 % d'azote et autres gaz"
+    },
+    "note": "Inversion de l'ordre azote/oxygène, erreur classique à repérer."
+  },
+  "MTO-183": {
+    "type": "completion",
+    "options": {
+      "D": "31,1 °C"
+    },
+    "note": "Erreur d'addition : l'écart ISA+10 s'ajoute à la température standard, il ne s'y multiplie pas."
+  },
+  "MTO-184": {
+    "type": "completion",
+    "options": {
+      "D": "la lumière visible"
+    },
+    "note": "L'ozone est transparent dans le visible ; son rôle est d'absorber l'ultraviolet."
+  },
+  "MTO-185": {
+    "type": "completion",
+    "options": {
+      "D": "le pascal (Pa)"
+    },
+    "note": "Unité SI de pression, mais l'usage météorologique est l'hectopascal."
+  },
+  "MTO-186": {
+    "type": "completion",
+    "options": {
+      "D": "2,1"
+    },
+    "note": "Valeur plausible pour un gaz diatomique, mais le rapport des chaleurs de l'air vaut 1,4."
+  },
+  "MTO-187": {
+    "type": "completion",
+    "options": {
+      "D": "seule la pression diminue quand l'altitude augmente"
+    },
+    "note": "Oublie la baisse conjointe de la température et de la masse volumique."
+  },
+  "MTO-188": {
+    "type": "completion",
+    "options": {
+      "D": "6,5 °C/1 000 ft"
+    },
+    "note": "Confusion d'unités : le gradient standard est de 6,5 °C/km, soit environ 2 °C/1 000 ft."
+  },
+  "MTO-189": {
+    "type": "completion",
+    "options": {
+      "D": "l'humidité relative moyenne de la tranche"
+    },
+    "note": "L'humidité relative n'est pas proportionnelle à l'épaisseur ; c'est la température virtuelle qui intervient."
+  },
+  "MTO-190": {
+    "type": "completion",
+    "options": {
+      "D": "la température maximale relevée le mois le plus chaud sur dix ans"
+    },
+    "note": "Grandeur voisine mais non retenue : la définition repose sur une moyenne mensuelle."
+  },
+  "MTO-191": {
+    "type": "completion",
+    "options": {
+      "D": "déterminer la pente de montée maximale"
+    },
+    "note": "La température de référence sert aux performances de piste, pas au calcul de pente de montée."
+  },
+  "MTO-194": {
+    "type": "completion",
+    "options": {
+      "D": "une dépression allongée"
+    },
+    "note": "Définit un thalweg, terme opposé à la dorsale."
+  },
+  "MTO-195": {
+    "type": "completion",
+    "options": {
+      "D": "uniquement les vols de nuit"
+    },
+    "note": "La canicule agit par la température, sans lien avec l'heure du vol."
+  },
+  "MTO-196": {
+    "type": "completion",
+    "options": {
+      "D": "la hauteur au-dessus de l'aérodrome"
+    },
+    "note": "C'est le rôle du QFE : le QNH donne l'altitude."
+  },
+  "MTO-197": {
+    "type": "completion",
+    "options": {
+      "D": "le QNE de l'aérodrome"
+    },
+    "note": "Notion sans objet : le QNE correspond au calage standard 1 013,25 hPa."
+  },
+  "MTO-198": {
+    "type": "completion",
+    "options": {
+      "D": "l'altitude par rapport au niveau de la mer"
+    },
+    "note": "Rôle du QNH, pas du QFE."
+  },
+  "MTO-199": {
+    "type": "completion",
+    "options": {
+      "D": "la hauteur au-dessus du terrain"
+    },
+    "note": "Un altimètre calé sur 1 013,25 hPa ne connaît pas le terrain survolé."
+  },
+  "MTO-200": {
+    "type": "completion",
+    "options": {
+      "D": "l'altitude de transition pour les aéronefs en montée"
+    },
+    "note": "L'altitude de transition concerne le changement inverse ; le niveau de transition s'applique en descente."
+  },
+  "MTO-201": {
+    "type": "completion",
+    "options": {
+      "D": "le radioaltimètre uniquement"
+    },
+    "note": "Ne donne que la hauteur au-dessus du sol, pas l'altitude."
+  },
+  "MTO-202": {
+    "type": "completion",
+    "options": {
+      "D": "500 ft"
+    },
+    "note": "Espacement réservé au-dessus du FL 290 en RVSM."
+  },
+  "MTO-203": {
+    "type": "completion",
+    "options": {
+      "D": "la hauteur de l'avion au-dessus du terrain"
+    },
+    "note": "Confusion QNH/QFE : au sol, l'altimètre calé au QNH affiche l'altitude de l'aérodrome."
+  },
+  "MTO-204": {
+    "type": "completion",
+    "options": {
+      "D": "1"
+    },
+    "note": "Le nord correspond à 8 en rose de 8 ; 1 désigne le nord-nord-est."
+  },
+  "MTO-206": {
+    "type": "completion",
+    "options": {
+      "D": "aux méridiens en altitude"
+    },
+    "note": "Le vent n'est pas guidé par les méridiens mais par le champ de pression."
+  },
+  "MTO-207": {
+    "type": "completion",
+    "options": {
+      "D": "orienté des hautes vers les basses pressions"
+    },
+    "note": "C'est le sens du gradient, pas son orientation géométrique."
+  },
+  "MTO-212": {
+    "type": "completion",
+    "options": {
+      "D": "orienté à 45° du gradient de pression"
+    },
+    "note": "Angle arbitraire : le vent géostrophique est strictement perpendiculaire au gradient."
+  },
+  "MTO-216": {
+    "type": "completion",
+    "options": {
+      "D": "la force de Coriolis et la force de frottement"
+    },
+    "note": "Équilibre du vent de surface, qui n'est pas géostrophique."
+  },
+  "MTO-219": {
+    "type": "completion",
+    "options": {
+      "D": "la dissipation des nuages par subsidence"
+    },
+    "note": "Inverse le mécanisme : l'ascendance au vent du relief favorise la condensation."
+  },
+  "MTO-220": {
+    "type": "completion",
+    "options": {
+      "D": "une hausse de l'humidité et une baisse de la température"
+    },
+    "note": "Sous le vent, l'air est asséché et réchauffé, non l'inverse."
+  },
+  "MTO-221": {
+    "type": "completion",
+    "options": {
+      "D": "au sommet de la crête uniquement"
+    },
+    "note": "La hausse se manifeste sur toute la descente sous le vent, pas au seul sommet."
+  },
+  "MTO-222": {
+    "type": "completion",
+    "options": {
+      "D": "un vent de pente diurne remontant la pente"
+    },
+    "note": "C'est le vent anabatique, de sens opposé."
+  },
+  "MTO-225": {
+    "type": "completion",
+    "options": {
+      "D": "à la dispersion des polluants"
+    },
+    "note": "Rôle réel du vent, mais l'énoncé porte sur l'utilité aéronautique."
+  },
+  "MTO-228": {
+    "type": "completion",
+    "options": {
+      "D": "par une baisse de la température sous le vent"
+    },
+    "note": "L'effet de Foehn réchauffe l'air sous le vent, il ne le refroidit pas."
+  },
+  "MTO-230": {
+    "type": "completion",
+    "options": {
+      "D": "8"
+    },
+    "note": "Le 8 correspond au nord ; le nord-ouest est chiffré 7 en rose de 8."
+  },
+  "MTO-233": {
+    "type": "completion",
+    "options": {
+      "D": "le vent moyen sur les 30 dernières minutes"
+    },
+    "note": "Le vent transmis à l'atterrissage est habituellement instantané, avec les variations significatives."
+  },
+  "MTO-235": {
+    "type": "completion",
+    "options": {
+      "D": "le vent est nul"
+    },
+    "note": "Une manche à 30° de la verticale indique un vent faible mais non nul, de l'ordre de 8 kt."
+  },
+  "MTO-238": {
+    "type": "completion",
+    "options": {
+      "D": "une accélération de Coriolis"
+    },
+    "note": "La force de Coriolis n'est pas une accélération relative du vent."
+  },
+  "MTO-243": {
+    "type": "completion",
+    "options": {
+      "D": "le baromètre et le thermomètre"
+    },
+    "note": "Mesurent pression et température, pas le vent."
+  },
+  "MTO-244": {
+    "type": "completion",
+    "options": {
+      "D": "30 min"
+    },
+    "note": "Durée trop longue : le vent synoptique est moyenné sur 10 minutes."
+  },
+  "MTO-246": {
+    "type": "completion",
+    "options": {
+      "D": "vent anticyclonique"
+    },
+    "note": "Vent de circulation fermée autour d'un anticyclone, qui n'est pas horizontal uniforme."
+  },
+  "MTO-247": {
+    "type": "completion",
+    "options": {
+      "D": "vent anabatique"
+    },
+    "note": "Vent local de pente, sans rapport avec l'équilibre géostrophique."
+  },
+  "MTO-248": {
+    "type": "completion",
+    "options": {
+      "D": "les hautes pressions à gauche"
+    },
+    "note": "En hémisphère Sud, dos au vent, on laisse les hautes pressions à gauche et les basses à droite."
+  },
+  "MTO-249": {
+    "type": "completion",
+    "options": {
+      "D": "une baisse de température et une hausse de l'humidité relative"
+    },
+    "note": "Double erreur : le Foehn réchauffe et assèche."
+  },
+  "MTO-250": {
+    "type": "completion",
+    "options": {
+      "D": "un vent de mer soufflant la nuit vers le large"
+    },
+    "note": "Décrit la brise de terre, phénomène côtier et non montagnard."
+  },
+  "MTO-251": {
+    "type": "completion",
+    "options": {
+      "D": "à gauche les bas géopotentiels en HN"
+    },
+    "note": "En hémisphère Nord, les bas géopotentiels sont à gauche du vent géostrophique."
+  },
+  "MTO-252": {
+    "type": "completion",
+    "options": {
+      "D": "divergent à partir des centres de dépression"
+    },
+    "note": "La divergence caractérise l'anticyclone en surface."
+  },
+  "MTO-254": {
+    "type": "completion",
+    "options": {
+      "D": "de nuages convectifs d'évolution diurne"
+    },
+    "note": "Effet de la brise de vallée sur la convection, mais l'énoncé porte sur les brouillards."
+  },
+  "MTO-255": {
+    "type": "completion",
+    "options": {
+      "D": "au vent géostrophique"
+    },
+    "note": "La brise de mer est un phénomène thermique local, opposé par nature au vent géostrophique."
+  },
+  "MTO-256": {
+    "type": "completion",
+    "options": {
+      "D": "un courant lent régnant dans la stratosphère"
+    },
+    "note": "Le jet est au contraire un courant très rapide, centré près de la tropopause."
+  },
+  "MTO-258": {
+    "type": "completion",
+    "options": {
+      "D": "aux hauts géopotentiels en air chaud"
+    },
+    "note": "Côté anticyclonique du jet, et non cyclonique."
+  },
+  "MTO-259": {
+    "type": "completion",
+    "options": {
+      "D": "de l'air froid à sa gauche"
+    },
+    "note": "Le jet d'ouest en hémisphère Nord a l'air froid au nord, donc à sa droite."
+  },
+  "MTO-260": {
+    "type": "completion",
+    "options": {
+      "D": "au sommet de la couche d'air froid, à la limite de la tropopause polaire"
+    },
+    "note": "Position plausible mais le jet polaire se situe au-dessus de la masse d'air chaud, à la frontière du front polaire."
+  },
+  "MTO-278": {
+    "type": "completion",
+    "options": {
+      "D": "souffle vers le sud-est"
+    },
+    "note": "La direction 120° indique l'origine du vent, pas sa destination."
+  },
+  "MTO-281": {
+    "type": "completion",
+    "options": {
+      "D": "les hautes pressions à main gauche"
+    },
+    "note": "Face au vent en hémisphère Nord, les hautes pressions sont à droite et les basses à gauche."
+  },
+  "MTO-287": {
+    "type": "completion",
+    "options": {
+      "D": "sur le flanc gauche à la sortie"
+    },
+    "note": "Complète le tableau des quatre positions ; le vent relatif frappe ici le flanc droit à l'entrée."
+  },
+  "MTO-323": {
+    "type": "completion",
+    "options": {
+      "D": "force de frottement et force centrifuge"
+    },
+    "note": "Équilibre du vent de surface en air courbe, sans gradient de pression : impossible."
+  },
+  "MTO-324": {
+    "type": "completion",
+    "options": {
+      "D": "au lever du soleil, lorsque la terre se réchauffe plus vite que la mer"
+    },
+    "note": "Décrit la brise de mer, de sens opposé à la brise de terre."
+  },
+  "MTO-326": {
+    "type": "completion",
+    "options": {
+      "D": "parallèle aux isohypses en surface"
+    },
+    "note": "En surface, le frottement fait couper les isobares vers les basses pressions."
+  },
+  "MTO-327": {
+    "type": "completion",
+    "options": {
+      "D": "la vitesse seule, la direction étant estimée par le pilote"
+    },
+    "note": "Inverse la réalité : direction et vitesse sont toutes deux fournies."
+  },
+  "MTO-328": {
+    "type": "completion",
+    "options": {
+      "D": "aucune des deux parties de l'avion"
+    },
+    "note": "Le vent de travers agit nécessairement sur un flanc de l'appareil."
+  },
+  "MTO-329": {
+    "type": "completion",
+    "options": {
+      "D": "perpendiculaire à la direction du vent"
+    },
+    "note": "Un décollage traversier n'est pas la règle générale."
+  },
+  "MTO-330": {
+    "type": "completion",
+    "options": {
+      "D": "un réchauffement de l'air accompagné d'un ciel clair"
+    },
+    "note": "Le réchauffement se produit sous le vent ; au vent, l'air se refroidit en s'élevant."
+  },
+  "MTO-336": {
+    "type": "completion",
+    "options": {
+      "D": "le nez de l'avion, par la composante de face"
+    },
+    "note": "La composante de face n'est pas un vent de travers."
+  },
+  "MTO-337": {
+    "type": "completion",
+    "options": {
+      "D": "les isohypses sont parallèles aux isobares"
+    },
+    "note": "La géométrie des isohypses n'indique pas en soi un vent fort ; c'est le resserrement qui compte."
+  },
+  "MTO-338": {
+    "type": "completion",
+    "options": {
+      "D": "perpendiculairement aux isohypses"
+    },
+    "note": "Le vent géostrophique est parallèle aux isohypses ; perpendiculaire serait le gradient."
+  },
+  "MTO-339": {
+    "type": "completion",
+    "options": {
+      "D": "un vent moyenné sur 30 min"
+    },
+    "note": "Durée utilisée pour d'autres usages, mais le vent aéronautique est moyenné sur 2 minutes."
+  },
+  "MTO-340": {
+    "type": "completion",
+    "options": {
+      "D": "la liquéfaction"
+    },
+    "note": "Passage du gaz au liquide, à l'opposé de la sublimation."
+  },
+  "MTO-341": {
+    "type": "completion",
+    "options": {
+      "D": "la sublimation"
+    },
+    "note": "La sublimation est le passage direct solide → gaz, de sens inverse à l'énoncé."
+  },
+  "MTO-342": {
+    "type": "completion",
+    "options": {
+      "D": "la sublimation ou la liquéfaction"
+    },
+    "note": "Mélange d'une transformation endothermique et d'une exothermique : seule la sublimation convient."
+  },
+  "MTO-343": {
+    "type": "completion",
+    "options": {
+      "D": "la fusion ou la sublimation"
+    },
+    "note": "Ce sont précisément les deux transformations endothermiques citées en réponse à l'énoncé inverse."
+  },
+  "MTO-344": {
+    "type": "completion",
+    "options": {
+      "D": "la pression partielle de l'air sec"
+    },
+    "note": "Composante complémentaire de la pression totale, qui n'est pas la vapeur d'eau."
+  },
+  "MTO-345": {
+    "type": "completion",
+    "options": {
+      "D": "la pression totale de l'air humide"
+    },
+    "note": "La tension de vapeur n'est qu'une composante de cette pression totale."
+  },
+  "MTO-346": {
+    "type": "completion",
+    "options": {
+      "D": "par évaporation dans un volume d'air fermé"
+    },
+    "note": "Conditions de laboratoire, non la définition de la saturation au-dessus d'un plan d'eau."
+  },
+  "MTO-348": {
+    "type": "completion",
+    "options": {
+      "D": "la condensation dans les nuages d'altitude"
+    },
+    "note": "La condensation recycle une vapeur déjà présente, elle ne l'engendre pas."
+  },
+  "MTO-349": {
+    "type": "completion",
+    "options": {
+      "D": "2,5 % de la masse de l'atmosphère"
+    },
+    "note": "Erreur d'un ordre de grandeur : la vapeur d'eau représente environ 0,25 %."
+  },
+  "MTO-351": {
+    "type": "completion",
+    "options": {
+      "D": "dans la mesure de la pression au sol"
+    },
+    "note": "La vapeur d'eau influe légèrement sur la pression, mais son rôle majeur est nuageux."
+  },
+  "MTO-352": {
+    "type": "completion",
+    "options": {
+      "D": "les cristaux de glace et les gouttelettes"
+    },
+    "note": "Ce sont des produits de la condensation, pas des noyaux favorisants."
+  },
+  "MTO-353": {
+    "type": "completion",
+    "options": {
+      "D": "par sublimation de la glace au sol"
+    },
+    "note": "Mécanisme marginal à l'échelle du globe par rapport à l'évaporation."
+  },
+  "MTO-354": {
+    "type": "completion",
+    "options": {
+      "D": "une augmentation de la pression partielle de vapeur"
+    },
+    "note": "Le refroidissement isobare fait baisser, et non augmenter, la pression de vapeur saturante."
+  },
+  "MTO-355": {
+    "type": "completion",
+    "options": {
+      "D": "par kilogramme d'air sec"
+    },
+    "note": "Cette grandeur est le rapport de mélange, pas l'humidité absolue."
+  },
+  "MTO-356": {
+    "type": "completion",
+    "options": {
+      "D": "le rapport de la masse de vapeur d'eau à celle de l'air humide (air sec + vapeur)"
+    },
+    "note": "Le rapport de mélange se rapporte toujours à la masse d'air **sec**, pas à l'air humide."
+  },
+  "MTO-357": {
+    "type": "completion",
+    "options": {
+      "D": "le rapport de la pression de vapeur à la pression totale"
+    },
+    "note": "Ce rapport n'est pas l'humidité relative."
+  },
+  "MTO-358": {
+    "type": "completion",
+    "options": {
+      "D": "la température du point bleu"
+    },
+    "note": "Grandeur propre au diagramme thermodynamique, sans rapport avec la saturation isobare."
+  },
+  "MTO-359": {
+    "type": "completion",
+    "options": {
+      "D": "la température de rosée du point de référence"
+    },
+    "note": "La température de rosée dépend de l'humidité, pas de la remise à 1 000 hPa."
+  },
+  "MTO-363": {
+    "type": "completion",
+    "options": {
+      "D": "la fusion"
+    },
+    "note": "Transformation inverse : passage du solide au liquide."
+  },
+  "MTO-364": {
+    "type": "completion",
+    "options": {
+      "D": "l'obtention de la température du point de rosée"
+    },
+    "note": "La compression adiabatique ramène à la température potentielle, pas au point de rosée."
+  },
+  "MTO-367": {
+    "type": "completion",
+    "options": {
+      "D": "la subsidence"
+    },
+    "note": "Mouvement descendant, qui dissipe les nuages au lieu de les former."
+  },
+  "MTO-369": {
+    "type": "completion",
+    "options": {
+      "D": "la confluence"
+    },
+    "note": "Convergence des lignes de flux, favorable à la formation des nuages."
+  },
+  "MTO-370": {
+    "type": "completion",
+    "options": {
+      "D": "les hydrométéores précipitants"
+    },
+    "note": "Terme réservé aux précipitations atteignant le sol."
+  },
+  "MTO-371": {
+    "type": "completion",
+    "options": {
+      "D": "cirrostratus, cirrocumulus"
+    },
+    "note": "Nuages élevés, et non moyens."
+  },
+  "MTO-372": {
+    "type": "completion",
+    "options": {
+      "D": "700 m"
+    },
+    "note": "Erreur de calcul : 20 − 14 = 6 °C d'écart, soit environ 500 m de base."
+  },
+  "MTO-373": {
+    "type": "completion",
+    "options": {
+      "D": "Cb calvus"
+    },
+    "note": "Le cumulonimbus donne aussi des averses, mais l'énoncé porte sur le nuage d'averse typique à développement vertical modéré ; la réponse d'origine est Cu congestus."
+  },
+  "MTO-374": {
+    "type": "completion",
+    "options": {
+      "D": "450 m"
+    },
+    "note": "Valeur inférieure au produit du taux de montée du ballon par la durée."
+  },
+  "MTO-375": {
+    "type": "completion",
+    "options": {
+      "D": "Ac"
+    },
+    "note": "L'altocumulus est un nuage en bancs ou rouleaux, non un voile continu."
+  },
+  "MTO-377": {
+    "type": "completion",
+    "options": {
+      "D": "Ns"
+    },
+    "note": "Le nimbostratus donne bien des précipitations continues : il constitue une réponse défendable face à l'altostratus, d'où la nécessité de la figure d'origine."
+  },
+  "MTO-378": {
+    "type": "completion",
+    "options": {
+      "D": "St et Sc"
+    },
+    "note": "La bruine provient du stratus ; le stratocumulus donne au plus quelques gouttes."
+  },
+  "MTO-379": {
+    "type": "completion",
+    "options": {
+      "D": "la visibilité diurne réduite"
+    },
+    "note": "Notion voisine mais non normalisée pour qualifier une visibilité horizontale de 1 500 m."
+  },
+  "MTO-380": {
+    "type": "completion",
+    "options": {
+      "D": "des météores mixtes"
+    },
+    "note": "Catégorie inventée : rosée, grêle et gelée blanche sont des hydrométéores."
+  },
+  "MTO-381": {
+    "type": "completion",
+    "options": {
+      "D": "le brouillard orographique"
+    },
+    "note": "Se forme par ascendance sur un relief, sans lien avec une masse d'air froid sur surface chaude."
+  },
+  "MTO-382": {
+    "type": "completion",
+    "options": {
+      "D": "subsidence, condensation, stabilité"
+    },
+    "note": "Trois conditions dont deux sont incompatibles avec la convection."
+  },
+  "MTO-383": {
+    "type": "completion",
+    "options": {
+      "D": "une subsidence généralisée"
+    },
+    "note": "Mécanisme descendant, opposé à la convergence de surface."
+  },
+  "MTO-384": {
+    "type": "completion",
+    "options": {
+      "D": "une confluence en surface"
+    },
+    "note": "La confluence est une convergence, non la conséquence d'une convergence en altitude."
+  },
+  "MTO-388": {
+    "type": "completion",
+    "options": {
+      "D": "particules d'air sec"
+    },
+    "note": "Une particule d'air sec ne peut être saturée : l'adiabatique saturée suppose la saturation."
+  },
+  "MTO-391": {
+    "type": "completion",
+    "options": {
+      "D": "la présence de noyaux de condensation"
+    },
+    "note": "Favorise la formation des nuages, elle ne provoque pas leur dissipation."
+  },
+  "MTO-395": {
+    "type": "completion",
+    "options": {
+      "D": "de l'azote et de l'oxygène"
+    },
+    "note": "Gaz permanents de l'atmosphère, sans lien avec les transformations de la vapeur d'eau."
+  },
+  "MTO-396": {
+    "type": "completion",
+    "options": {
+      "D": "elle contient des noyaux de condensation"
+    },
+    "note": "La surfusion se définit par la température, pas par la présence de noyaux."
+  },
+  "MTO-397": {
+    "type": "completion",
+    "options": {
+      "D": "de la pression atmosphérique seule"
+    },
+    "note": "La pression n'intervient qu'indirectement ; c'est la température qui fixe la teneur maximale."
+  },
+  "MTO-406": {
+    "type": "completion",
+    "options": {
+      "D": "élevé"
+    },
+    "note": "L'altostratus est un nuage de l'étage moyen, entre 2 000 et 6 000 m."
+  },
+  "MTO-410": {
+    "type": "completion",
+    "options": {
+      "D": "Ci, Cs et Cb"
+    },
+    "note": "Ces nuages donnent des précipitations discontinues ou orageuses, pas uniformes."
+  },
+  "MTO-411": {
+    "type": "completion",
+    "options": {
+      "D": "plus de 5 octas sur l'aérodrome"
+    },
+    "note": "Seuil intermédiaire non retenu : le plafond correspond à plus de 4 octas."
+  },
+  "MTO-417": {
+    "type": "completion",
+    "options": {
+      "D": "de durée indéterminée"
+    },
+    "note": "Les averses convectives sont par nature brèves et localisées."
+  },
+  "MTO-419": {
+    "type": "completion",
+    "options": {
+      "D": "un nuage d'étage moyen à forte extension horizontale"
+    },
+    "note": "Description d'altostratus ou de nimbostratus, pas de cumulonimbus."
+  },
+  "MTO-467": {
+    "type": "completion",
+    "options": {
+      "D": "la hauteur de la base du nuage en centaines de pieds"
+    },
+    "note": "Confusion avec le codage des nuages dans les messages : la nébulosité est une fraction du ciel."
+  },
+  "MTO-486": {
+    "type": "completion",
+    "options": {
+      "D": "la présence d'air sec en altitude"
+    },
+    "note": "L'air sec améliore la visibilité au lieu de la réduire."
+  },
+  "MTO-487": {
+    "type": "completion",
+    "options": {
+      "D": "le brouillard de rayonnement"
+    },
+    "note": "Se dissipe en matinée, il ne persiste pas comme la bruine."
+  },
+  "MTO-488": {
+    "type": "completion",
+    "options": {
+      "D": "de relief accentué favorisant l'ascendance"
+    },
+    "note": "L'ascendance disperse les fumées, elle ne renforce pas leur accumulation."
+  },
+  "MTO-489": {
+    "type": "completion",
+    "options": {
+      "D": "la visibilité verticale au-dessus de la piste"
+    },
+    "note": "La visibilité verticale n'existe pas en tant que grandeur aéronautique normalisée."
+  },
+  "MTO-490": {
+    "type": "completion",
+    "options": {
+      "D": "580 m"
+    },
+    "note": "Valeur trop faible : l'écart de température donne environ 610 m."
+  },
+  "MTO-491": {
+    "type": "completion",
+    "options": {
+      "D": "2500 ft"
+    },
+    "note": "Sous-estimation de la base calculée par la formule d'Espy."
+  },
+  "MTO-492": {
+    "type": "completion",
+    "options": {
+      "D": "300 m"
+    },
+    "note": "Seuil de visibilité assez bas pour être déjà du brouillard dense, pas la limite réglementaire usuelle."
+  },
+  "MTO-493": {
+    "type": "completion",
+    "options": {
+      "D": "au-dessous de 10 km"
+    },
+    "note": "Valeur trop large : la brume commence en dessous de 5 km."
+  },
+  "MTO-494": {
+    "type": "completion",
+    "options": {
+      "D": "le cirrus, le cirrostratus et le cirrocumulus"
+    },
+    "note": "Ce sont des nuages élevés, à l'opposé de l'énoncé."
+  },
+  "MTO-495": {
+    "type": "completion",
+    "options": {
+      "D": "l'altostratus"
+    },
+    "note": "Ne s'étend que sur l'étage moyen."
+  },
+  "MTO-496": {
+    "type": "completion",
+    "options": {
+      "D": "aucune précipitation"
+    },
+    "note": "Le stratus donne bien de la bruine, il n'est pas sec."
+  },
+  "MTO-497": {
+    "type": "completion",
+    "options": {
+      "D": "de la bruine uniquement"
+    },
+    "note": "La bruine caractérise plutôt le stratus ; le nimbostratus donne une pluie continue."
+  },
+  "MTO-498": {
+    "type": "completion",
+    "options": {
+      "D": "de pluie continue de faible intensité"
+    },
+    "note": "Signature des nuages stables, pas instables."
+  },
+  "MTO-499": {
+    "type": "completion",
+    "options": {
+      "D": "de courte durée et de faible intensité"
+    },
+    "note": "Les nuages stables donnent des précipitations durables, même si l'intensité reste faible."
+  },
+  "MTO-500": {
+    "type": "completion",
+    "options": {
+      "D": "CU et SC"
+    },
+    "note": "Le cumulus humilis ne produit pas d'averses significatives."
+  },
+  "MTO-501": {
+    "type": "completion",
+    "options": {
+      "D": "20 litres sur une surface de 1 m²"
+    },
+    "note": "Erreur d'un facteur 10 : 1 mm = 1 litre par mètre carré."
+  },
+  "MTO-502": {
+    "type": "completion",
+    "options": {
+      "D": "AC"
+    },
+    "note": "L'altocumulus ne génère que de faibles précipitations, jamais de grêle."
+  },
+  "MTO-503": {
+    "type": "completion",
+    "options": {
+      "D": "frontale"
+    },
+    "note": "Brouillard lié aux fronts, moins fréquent à Madagascar que le brouillard radiatif nocturne."
+  },
+  "MTO-504": {
+    "type": "completion",
+    "options": {
+      "D": "un brouillard mince"
+    },
+    "note": "Un brouillard suppose une visibilité inférieure à 1 000 m."
+  },
+  "MTO-505": {
+    "type": "completion",
+    "options": {
+      "D": "de brume persistante et d'un vent faible"
+    },
+    "note": "Le cumulonimbus est au contraire associé à des phénomènes violents."
+  },
+  "MTO-506": {
+    "type": "completion",
+    "options": {
+      "D": "il y a de la pluie sans réduction de visibilité"
+    },
+    "note": "La pluie réduit aussi la visibilité ; ici la limite est celle de la brume."
+  },
+  "MTO-507": {
+    "type": "completion",
+    "options": {
+      "D": "un front froid"
+    },
+    "note": "Structure synoptique, non un météore local défini par foudre et tonnerre."
+  },
+  "MTO-509": {
+    "type": "completion",
+    "options": {
+      "D": "de turbulence thermique uniquement"
+    },
+    "note": "La turbulence est réelle mais moins critique à l'atterrissage que le cisaillement de vent."
+  },
+  "MTO-535": {
+    "type": "completion",
+    "options": {
+      "D": "les nuages élevés"
+    },
+    "note": "Les cirrus sont composés de cristaux de glace, pas de grosses gouttelettes."
+  },
+  "MTO-545": {
+    "type": "completion",
+    "options": {
+      "D": "une inversion de température"
+    },
+    "note": "Structure verticale stable qui limite la convection et l'humidité."
+  },
+  "MTO-548": {
+    "type": "completion",
+    "options": {
+      "D": "du givre rime"
+    },
+    "note": "Le givre rime se forme par temps clair et froid, sans nuage traversé."
+  },
+  "MTO-563": {
+    "type": "completion",
+    "options": {
+      "D": "de la formation imminente d'un orage"
+    },
+    "note": "Les lenticulaires signalent un vent fort et une onde orographique, pas un orage."
+  },
+  "MTO-565": {
+    "type": "completion",
+    "options": {
+      "D": "l'altitude indiquée par l'altimètre"
+    },
+    "note": "L'altimètre est relié à une prise statique distincte ; le givrage de sonde affecte d'abord la vitesse."
+  },
+  "MTO-566": {
+    "type": "completion",
+    "options": {
+      "D": "une simple gêne visuelle"
+    },
+    "note": "Le cumulonimbus est bien plus qu'une gêne visuelle."
+  },
+  "MTO-567": {
+    "type": "completion",
+    "options": {
+      "D": "des nuages lenticulaires stationnaires"
+    },
+    "note": "Symptôme associé à la turbulence orographique, mais l'énoncé demande le phénomène significatif subi."
+  },
+  "MTO-570": {
+    "type": "completion",
+    "options": {
+      "D": "turbulence et givrage simultanés"
+    },
+    "note": "Les deux réponses existent séparément ; l'énoncé cible la turbulence propre à l'instabilité."
+  },
+  "MTO-571": {
+    "type": "completion",
+    "options": {
+      "D": "les deux réponses sont fausses"
+    },
+    "note": "Le givrage alourdit bien l'appareil et dégrade son aérodynamique."
+  },
+  "MTO-572": {
+    "type": "completion",
+    "options": {
+      "D": "de la tropopause"
+    },
+    "note": "Région voisine du jet, mais c'est bien le jet-stream qui engendre la turbulence en air clair."
+  },
+  "MTO-573": {
+    "type": "completion",
+    "options": {
+      "D": "d'une inversion de température sur l'aérodrome"
+    },
+    "note": "L'inversion favorise la stabilité, pas le cisaillement violent."
+  },
+  "MTO-574": {
+    "type": "completion",
+    "options": {
+      "D": "la courbe d'état se trouve à gauche de l'adiabatique humide"
+    },
+    "note": "Position inverse : l'instabilité conditionnelle suppose la courbe entre les deux adiabatiques."
+  },
+  "MTO-579": {
+    "type": "completion",
+    "options": {
+      "D": "de précipitations continues"
+    },
+    "note": "Associées aux dépressions et aux fronts, pas aux anticyclones."
+  },
+  "MTO-588": {
+    "type": "completion",
+    "options": {
+      "D": "tendance à rester strictement neutre"
+    },
+    "note": "Une masse d'air chaud est stabilisée en descendant, pas neutre."
+  },
+  "MTO-592": {
+    "type": "completion",
+    "options": {
+      "D": "dans la masse d'air froid et sec"
+    },
+    "note": "Le passage du front froid place Madagascar dans l'air chaud, avant l'arrivée de l'air plus frais."
+  },
+  "MTO-599": {
+    "type": "completion",
+    "options": {
+      "D": "à caractère de masse d'air stable et froid"
+    },
+    "note": "Notion non employée pour décrire les occlusions."
+  },
+  "MTO-608": {
+    "type": "completion",
+    "options": {
+      "D": "frontologie dynamique"
+    },
+    "note": "Ajout d'un qualificatif qui rend la proposition inexacte : l'étude des surfaces frontales se nomme simplement frontologie."
+  },
+  "MTO-632": {
+    "type": "completion",
+    "options": {
+      "D": "avant le passage du front chaud"
+    },
+    "note": "Le changement de direction s'observe à la surface frontale, au passage du front."
+  },
+  "MTO-633": {
+    "type": "completion",
+    "options": {
+      "D": "une zone de précipitations continues"
+    },
+    "note": "Les précipitations sont une conséquence du front, non sa définition."
+  },
+  "MTO-643": {
+    "type": "completion",
+    "options": {
+      "D": "la formation de nuages lenticulaires"
+    },
+    "note": "Phénomène orographique, sans lien direct avec une zone frontale."
+  },
+  "MTO-644": {
+    "type": "completion",
+    "options": {
+      "D": "d'est en ouest, comme les alizés"
+    },
+    "note": "Confusion avec le sens des alizés : les anticyclones des Mascareignes se déplacent d'ouest en est."
+  },
+  "MTO-645": {
+    "type": "completion",
+    "options": {
+      "D": "le varatraza"
+    },
+    "note": "Vent du sud à Madagascar, qui ne correspond pas aux flux de sud-est d'un anticyclone."
+  },
+  "MTO-646": {
+    "type": "completion",
+    "options": {
+      "D": "dans la région sud-ouest de la Grande Île"
+    },
+    "note": "Zone épargnée par le flux de mousson, qui intéresse le nord-ouest."
+  },
+  "MTO-647": {
+    "type": "completion",
+    "options": {
+      "D": "variable selon la saison"
+    },
+    "note": "La pente d'un front froid reste raide quelle que soit la saison."
+  },
+  "MTO-648": {
+    "type": "completion",
+    "options": {
+      "D": "la brise de mer"
+    },
+    "note": "Vent local diurne, sans rapport avec le vent dominant à Nosy-Be."
+  },
+  "MTO-649": {
+    "type": "completion",
+    "options": {
+      "D": "le mistral"
+    },
+    "note": "Vent régional français, hors du contexte malgache."
+  },
+  "MTO-651": {
+    "type": "completion",
+    "options": {
+      "D": "de la proximité des aides radioélectriques"
+    },
+    "note": "Contrainte technique qui n'entre pas dans le choix de l'orientation."
+  },
+  "MTO-667": {
+    "type": "completion",
+    "options": {
+      "D": "BKN020CB"
+    },
+    "note": "La présence de CB est significative, mais la couche FEW est la plus basse et la plus critique ; l'énoncé vise la couche CB basse."
+  },
+  "MTO-671": {
+    "type": "completion",
+    "options": {
+      "D": "température et point de rosée"
+    },
+    "note": "Éléments présents dans le METAR mais non discutés dans cette question."
+  },
+  "MTO-673": {
+    "type": "completion",
+    "options": {
+      "D": "BKN020CB SCT030 OVC130"
+    },
+    "note": "Inversion des nébulosités : 3/8 donne SCT et 6/8 donne BKN."
+  },
+  "MTO-674": {
+    "type": "completion",
+    "options": {
+      "D": "FEW023 SCT060 BKN120"
+    },
+    "note": "Inversion des hauteurs et des nébulosités : le codage attendu associe FEW020 au stratus et SCT120 à l'altostratus."
+  },
+  "MTO-675": {
+    "type": "completion",
+    "options": {
+      "D": "SCT020CB SCT120 BKN230"
+    },
+    "note": "Oublie la couche de stratus basse et change la nébulosité du CB."
+  },
+  "MTO-676": {
+    "type": "completion",
+    "options": {
+      "D": "FEW003 SCT020TCU SCT060 BKN100"
+    },
+    "note": "Ajoute une couche de stratocumulus non codée dans l'énoncé et change la nébulosité de l'altocumulus."
+  },
+  "MTO-677": {
+    "type": "completion",
+    "options": {
+      "D": "R24/1100FT"
+    },
+    "note": "Unité en pieds utilisée à tort dans un groupe de portée visuelle, qui s'exprime en mètres."
+  },
+  "MTO-678": {
+    "type": "completion",
+    "options": {
+      "D": "R29/900U"
+    },
+    "note": "Oublie le zéro de remplissage : la PVP se code sur quatre chiffres."
+  },
+  "MTO-679": {
+    "type": "completion",
+    "options": {
+      "D": "R21/690D"
+    },
+    "note": "La PVP se code arrondie à la dizaine inférieure en centaines de mètres : 690 m devient 0700."
+  },
+  "MTO-680": {
+    "type": "completion",
+    "options": {
+      "D": "AIRMET"
+    },
+    "note": "Ne comporte pas de groupe date-heure à cinq chiffres suivi de Z sous cette forme."
+  },
+  "MTO-681": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF décrit les conditions prévues, pas un vent mesuré à un instant donné."
+  },
+  "MTO-682": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR ne précise pas le vent par piste sous la forme WIND RWY."
+  },
+  "MTO-683": {
+    "type": "completion",
+    "options": {
+      "D": "MET REPORT"
+    },
+    "note": "Le MET REPORT n'utilise pas le groupe date-heure du type 101030Z."
+  },
+  "MTO-684": {
+    "type": "completion",
+    "options": {
+      "D": "SIGMET"
+    },
+    "note": "Le SIGMET emploie les groupes VALID et non la forme abrégée date/heure de début et de fin."
+  },
+  "MTO-685": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF n'exprime pas le vent par piste avec les valeurs MAX."
+  },
+  "MTO-686": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR n'indique pas les valeurs maximale et minimale du vent par piste."
+  },
+  "MTO-687": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF ne comporte pas de couples de chiffres de ce type."
+  },
+  "MTO-688": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI rapporte un changement significatif et n'emploie pas la forme WIND RWY."
+  },
+  "MTO-689": {
+    "type": "completion",
+    "options": {
+      "D": "MET REPORT"
+    },
+    "note": "Le MET REPORT exprime les hauteurs en mètres et non en centaines de pieds."
+  },
+  "MTO-690": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "La suite FEW023 SCT040 OVC100 peut apparaître dans un METAR, mais l'énoncé porte sur un message de prévision."
+  },
+  "MTO-691": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI code les hauteurs en centaines de pieds, pas en mètres."
+  },
+  "MTO-692": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "N'utilise pas la forme WIND RWY avec hauteur de décision TDZ."
+  },
+  "MTO-693": {
+    "type": "completion",
+    "options": {
+      "D": "AIRMET et SIGMET"
+    },
+    "note": "Le groupe de validité existe dans les deux messages, mais l'énoncé attend un seul type ; proposition volontairement composite et donc erronée."
+  },
+  "MTO-694": {
+    "type": "completion",
+    "options": {
+      "D": "WS WRNG"
+    },
+    "note": "Message d'avertissement de cisaillement, qui n'utilise pas cette forme de vent en piste avec visibilité."
+  },
+  "MTO-695": {
+    "type": "completion",
+    "options": {
+      "D": "SIGMET"
+    },
+    "note": "Le SIGMET ne comporte pas de groupe PROB40 TEMPO."
+  },
+  "MTO-696": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR ne détaille pas le vent au seuil de piste avec hauteur de référence."
+  },
+  "MTO-697": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR ne code pas la visibilité sur quatre chiffres suivie du phénomène FG de cette manière."
+  },
+  "MTO-698": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR ne commence pas par un groupe de vent variable suivi d'une visibilité aussi basse."
+  },
+  "MTO-699": {
+    "type": "completion",
+    "options": {
+      "D": "SIGMET"
+    },
+    "note": "Le SIGMET ne comporte pas l'abréviation BECMG."
+  },
+  "MTO-700": {
+    "type": "completion",
+    "options": {
+      "D": "MET REPORT"
+    },
+    "note": "Le MET REPORT ne code pas la visibilité sous la forme VIS RWY ... TDZ."
+  },
+  "MTO-701": {
+    "type": "completion",
+    "options": {
+      "D": "AD WRNG"
+    },
+    "note": "L'avertissement d'aérodrome ne commence pas par le nom de la FIR."
+  },
+  "MTO-702": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI ne comporte pas ce groupe RVR sans indication de piste et de tendance associée."
+  },
+  "MTO-703": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR ne commence pas par l'indicatif de l'aérodrome suivi d'un tiret."
+  },
+  "MTO-704": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF n'emploie pas TEMPO FM... TL... dans cette forme."
+  },
+  "MTO-705": {
+    "type": "completion",
+    "options": {
+      "D": "MET REPORT"
+    },
+    "note": "Le MET REPORT n'utilise pas la barre oblique avant la visibilité."
+  },
+  "MTO-706": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF ne code pas les hauteurs en mètres."
+  },
+  "MTO-707": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR ne comporte pas les expressions EMBD OBS BTN."
+  },
+  "MTO-708": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR ne comporte pas de suffixe de tendance U sur le groupe de piste."
+  },
+  "MTO-709": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le groupe R11/0500D est bien un groupe de METAR ; l'énoncé de cette question est ambigu et devrait être revu."
+  },
+  "MTO-710": {
+    "type": "completion",
+    "options": {
+      "D": "MET REPORT"
+    },
+    "note": "Le MET REPORT code les hauteurs en mètres et non en centaines de pieds."
+  },
+  "MTO-711": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF ne comporte pas de groupe de vent mesuré suivi de la visibilité."
+  },
+  "MTO-712": {
+    "type": "completion",
+    "options": {
+      "D": "AD WRNG"
+    },
+    "note": "L'avertissement d'aérodrome ne comporte pas SEV TURB."
+  },
+  "MTO-713": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR ne code pas la visibilité en kilomètres suivie d'un phénomène aussi violent."
+  },
+  "MTO-714": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI n'emploie pas la forme CLD SCT ... OVC ...."
+  },
+  "MTO-715": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF n'utilise pas VALID FM ... TL ...."
+  },
+  "MTO-716": {
+    "type": "completion",
+    "options": {
+      "D": "MET REPORT"
+    },
+    "note": "Le MET REPORT ne code pas la visibilité en mètres suivie d'une couche de nuages bas en centaines de pieds."
+  },
+  "MTO-717": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI ne comporte pas d'avertissement d'approche par piste."
+  },
+  "MTO-718": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF ne comporte pas les expressions de position CENTER BTN."
+  },
+  "MTO-719": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI ne comporte pas le groupe de validité numéroté VALID."
+  },
+  "MTO-720": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "Le METAR code le calme par 00000KT, non par le mot CALM."
+  },
+  "MTO-721": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI code bien 00000KT ; l'énoncé de cette question est ambigu et devrait être revu."
+  },
+  "MTO-722": {
+    "type": "completion",
+    "options": {
+      "D": "MET REPORT"
+    },
+    "note": "Le MET REPORT code la visibilité en mètres et non sur quatre chiffres."
+  },
+  "MTO-723": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI ne comporte pas de groupe BECMG."
+  },
+  "MTO-724": {
+    "type": "completion",
+    "options": {
+      "D": "SIGMET"
+    },
+    "note": "Le SIGMET ne détaille pas le vent par piste avec hauteur en pieds."
+  },
+  "MTO-725": {
+    "type": "completion",
+    "options": {
+      "D": "TAF"
+    },
+    "note": "Le TAF ne décrit pas le déplacement des phénomènes."
+  },
+  "MTO-726": {
+    "type": "completion",
+    "options": {
+      "D": "METAR"
+    },
+    "note": "INTSF n'apparaît pas dans un METAR."
+  },
+  "MTO-727": {
+    "type": "completion",
+    "options": {
+      "D": "SPECI"
+    },
+    "note": "Le SPECI ne comporte pas d'abréviations OBSC TS."
+  },
+  "MTO-728": {
+    "type": "completion",
+    "options": {
+      "D": "orage avec pluie intermittente"
+    },
+    "note": "L'orage est continu par nature ; l'intensité se code par + ou −."
+  },
+  "MTO-729": {
+    "type": "completion",
+    "options": {
+      "D": "de la position des aides radioélectriques"
+    },
+    "note": "Contrainte de procédure, sans effet sur l'orientation de la piste."
+  },
+  "MTO-730": {
+    "type": "completion",
+    "options": {
+      "D": "METAR et TAF"
+    },
+    "note": "Le METAR est un message d'observation, pas de prévision."
+  },
+  "MTO-731": {
+    "type": "completion",
+    "options": {
+      "D": "brume, brouillard et givrage faible"
+    },
+    "note": "Phénomènes non significatifs au niveau de croisière."
+  },
+  "MTO-732": {
+    "type": "completion",
+    "options": {
+      "D": "MET REPORT et SPECI"
+    },
+    "note": "Messages d'observation, non de prévision."
+  },
+  "MTO-734": {
+    "type": "completion",
+    "options": {
+      "D": "45 minutes"
+    },
+    "note": "Durée non retenue : le METAR est établi horairement, avec une validité d'une heure."
+  },
+  "MTO-735": {
+    "type": "completion",
+    "options": {
+      "D": "TFM, VALID, FM, TL"
+    },
+    "note": "Groupe d'abréviations homogènes du TAF, sans intrus."
+  },
+  "MTO-736": {
+    "type": "completion",
+    "options": {
+      "D": "du nord-est à 12 kt"
+    },
+    "note": "Le groupe 12008KT indique une direction 120° pour 8 kt, et non 12 kt."
+  },
+  "MTO-738": {
+    "type": "completion",
+    "options": {
+      "D": "Notices to Significant changes"
+    },
+    "note": "Sigle inventé, sans rapport avec NOSIG."
+  },
+  "MTO-741": {
+    "type": "completion",
+    "options": {
+      "D": "averse à proximité de la piste uniquement"
+    },
+    "note": "VCSH signifie « dans le voisinage de l'aérodrome », sans restriction à la piste."
+  },
+  "MTO-742": {
+    "type": "completion",
+    "options": {
+      "D": "53 °C"
+    },
+    "note": "Confusion avec la somme des deux valeurs : le spread est la différence."
+  },
+  "MTO-743": {
+    "type": "completion",
+    "options": {
+      "D": "FEW020 SCT040 BKN100"
+    },
+    "note": "Couverture croissante mais saut de nébulosité : cette ligne est aussi erronée, ce qui rend la question à revoir."
+  },
+  "MTO-744": {
+    "type": "completion",
+    "options": {
+      "D": "un complément d'information sur le passé météorologique"
+    },
+    "note": "La tendance est une prévision, non un rappel du passé."
+  },
+  "MTO-745": {
+    "type": "completion",
+    "options": {
+      "D": "3 heures"
+    },
+    "note": "Validité du TAF court, non de la tendance du METAR."
+  },
+  "MTO-746": {
+    "type": "completion",
+    "options": {
+      "D": "une prévision à moyen terme du temps sur la région"
+    },
+    "note": "La tendance du METAR concerne l'atterrissage à l'aérodrome."
+  },
+  "MTO-747": {
+    "type": "completion",
+    "options": {
+      "D": "vicinalité du vent"
+    },
+    "note": "Terme inexistant, fabriqué sur l'allure du sigle."
+  },
+  "MTO-748": {
+    "type": "completion",
+    "options": {
+      "D": "temps significatifs observés deux fois par jour"
+    },
+    "note": "Le TEMSI ne rapporte pas des observations."
+  },
+  "MTO-749": {
+    "type": "completion",
+    "options": {
+      "D": "obligatoire"
+    },
+    "note": "Le TAF est prévisionnel ; il n'est pas obligatoire par nature."
+  },
+  "MTO-750": {
+    "type": "completion",
+    "options": {
+      "D": "vent, température, point de rosée"
+    },
+    "note": "Le TAF ne comporte ni QNH ni point de rosée dans son corps principal."
+  },
+  "MTO-751": {
+    "type": "completion",
+    "options": {
+      "D": "de 12 heures"
+    },
+    "note": "Le TAF du CMP est long, de l'ordre de 24 à 30 heures."
+  },
+  "MTO-752": {
+    "type": "completion",
+    "options": {
+      "D": "d'information de routine"
+    },
+    "note": "Le SIGMET est émis pour des phénomènes dangereux, pas en routine."
+  },
+  "MTO-753": {
+    "type": "completion",
+    "options": {
+      "D": "Airport Traffic Information System"
+    },
+    "note": "Sigle proche mais inexact : le A signifie Automatic et le T Terminal."
+  },
+  "MTO-755": {
+    "type": "completion",
+    "options": {
+      "D": "automatiquement par messagerie sur demande préalable"
+    },
+    "note": "Le dossier est délivré à la demande et non transmis d'office."
+  },
+  "MTO-756": {
+    "type": "completion",
+    "options": {
+      "D": "interdite aux pilotes non professionnels"
+    },
+    "note": "La consultation est obligatoire pour tous les pilotes, sans distinction."
+  },
+  "MTO-757": {
+    "type": "completion",
+    "options": {
+      "D": "6 mois"
+    },
+    "note": "Durée supérieure au minimum réglementaire de 30 jours."
+  },
+  "MTO-758": {
+    "type": "completion",
+    "options": {
+      "D": "FM"
+    },
+    "note": "FM est une abréviation de validité du SIGMET, contrairement à MET qui n'y figure pas."
+  },
+  "MTO-760": {
+    "type": "completion",
+    "options": {
+      "D": "le service d'information aéronautique"
+    },
+    "note": "L'AIS ne produit pas les cartes météorologiques."
+  },
+  "MTO-761": {
+    "type": "completion",
+    "options": {
+      "D": "l'information de piste en service"
+    },
+    "note": "Élément du service d'information, mais partiel par rapport à l'énoncé."
+  },
+  "MTO-762": {
+    "type": "completion",
+    "options": {
+      "D": "de 6 heures"
+    },
+    "note": "Le TAF d'Ivato couvre 30 heures, pas une durée aussi courte."
+  },
+  "MTO-763": {
+    "type": "completion",
+    "options": {
+      "D": "Airmen In-flight Report"
+    },
+    "note": "Formulation inventée : AIREP signifie Air Report."
+  }
+}

@@ -33,10 +33,12 @@ import { requireAuth } from "../middleware/auth";
 import {
   buildOptionOrder,
   computeScore,
+  displayLetters,
   displayToOriginal,
   drawSubjectQuestions,
   isSessionActive,
   mulberry32,
+  parseOptions,
   secondsRemaining,
   seedFrom,
   type Letter,
@@ -246,12 +248,27 @@ sessionsRouter.post(
         },
       });
 
+      // Nombre réel de propositions de chaque question (2 à 4) : il détermine
+      // le mélange des propositions, donc la longueur de `optionOrder`.
+      const counts = new Map(
+        (
+          await tx.question.findMany({
+            where: { id: { in: shuffled.map((q) => q.questionId) } },
+            select: { id: true, options: true },
+          })
+        ).map((q) => [q.id, Math.min(Math.max(parseOptions(q.options).length, 2), 4)] as const)
+      );
+
       await tx.sessionQuestion.createMany({
         data: shuffled.map((q, index) => ({
           sessionId: created.id,
           questionId: q.questionId,
           position: index + 1,
-          optionOrder: buildOptionOrder(created.id, q.questionId),
+          optionOrder: buildOptionOrder(
+            created.id,
+            q.questionId,
+            counts.get(q.questionId) ?? 4
+          ),
           state: "NOT_VISITED",
         })),
       });
@@ -347,10 +364,7 @@ sessionsRouter.get(
             id: true,
             subjectId: true,
             statement: true,
-            optionA: true,
-            optionB: true,
-            optionC: true,
-            optionD: true,
+            options: true,
             topic: { select: { id: true, name: true } },
             subject: { select: { id: true, code: true, name: true } },
           },
@@ -373,16 +387,12 @@ sessionsRouter.get(
         active: isSessionActive(session),
       },
       questions: questions.map((sq) => {
-        const options: Record<string, string> = {
-          A: sq.question.optionA,
-          B: sq.question.optionB,
-          C: sq.question.optionC,
-          D: sq.question.optionD,
-        };
-        // Les options sont réordonnées selon `optionOrder`
-        const displayed = sq.optionOrder.split("").map((letter, index) => ({
+        const originals = parseOptions(sq.question.options);
+        // Les propositions sont réordonnées selon `optionOrder`
+        // (`optionOrder[i]` = lettre d'origine affichée à la position i).
+        const displayed = [...sq.optionOrder].map((letter, index) => ({
           letter: LETTERS[index],
-          text: options[letter],
+          text: originals[LETTERS.indexOf(letter as Letter)] ?? "",
         }));
 
         return {
@@ -485,10 +495,9 @@ sessionsRouter.patch(
 );
 
 /** Une option « fantôme » (question à 2 ou 3 choix) ne doit pas être sélectionnable. */
-function originalExists(_order: string, _letter: Letter): boolean {
-  // Les options manquantes ont été complétées par des booléens lors du seed,
-  // donc toutes les positions A-D sont réellement pourvues.
-  return true;
+/** Une proposition existe réellement à cette position affichée ? */
+function originalExists(order: string, letter: Letter): boolean {
+  return order.includes(letter);
 }
 
 function serializeState(sq: {
@@ -652,10 +661,7 @@ sessionsRouter.get(
           select: {
             id: true,
             statement: true,
-            optionA: true,
-            optionB: true,
-            optionC: true,
-            optionD: true,
+            options: true,
             correctOption: true,
             explanation: true,
             subject: { select: { id: true, code: true } },
@@ -688,15 +694,10 @@ sessionsRouter.get(
         passed: r.passed,
       })),
       questions: questions.map((sq) => {
-        const options: Record<string, string> = {
-          A: sq.question.optionA,
-          B: sq.question.optionB,
-          C: sq.question.optionC,
-          D: sq.question.optionD,
-        };
-        const displayed = sq.optionOrder.split("").map((letter, index) => ({
+        const originals = parseOptions(sq.question.options);
+        const displayed = [...sq.optionOrder].map((letter, index) => ({
           letter: LETTERS[index],
-          text: options[letter],
+          text: originals[LETTERS.indexOf(letter as Letter)] ?? "",
           correct: letter === sq.question.correctOption,
         }));
 

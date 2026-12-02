@@ -178,29 +178,66 @@ const LETTERS = ["A", "B", "C", "D"] as const;
 export type Letter = (typeof LETTERS)[number];
 
 /**
- * Mélange des options pour une question : renvoie `"CADB"`, c'est-à-dire
- * l'ordre d'affichage des options d'origine.
+ * Mélange des propositions d'une question : renvoie `"CADB"`, c'est-à-dire
+ * l'ordre d'affichage des propositions d'origine.
  *
- * Exemple : `optionOrder = "CADB"` signifie que la position A affichée
- * contient l'option C d'origine, la position B l'option A, etc.
+ * Exemple : `optionOrder = "CA"` (question à 2 propositions) signifie que la
+ * position A affichée contient la proposition C d'origine, la position B la
+ * proposition A. Une question peut en effet compter 2, 3 ou 4 propositions
+ * (vrai/faux compris).
  */
-export function buildOptionOrder(sessionId: string, questionId: string): string {
+export function buildOptionOrder(
+  sessionId: string,
+  questionId: string,
+  optionCount: number
+): string {
+  const count = Math.min(Math.max(optionCount, 2), LETTERS.length);
   const random = mulberry32(seedFrom(`${sessionId}:${questionId}:options`));
-  return shuffle([...LETTERS], random).join("");
+  return shuffle([...LETTERS.slice(0, count)], random).join("");
+}
+
+/** Nombre de propositions décrites par un ordre d'affichage. */
+export function optionCountOf(order: string): number {
+  return order.length;
+}
+
+/** Lettres d'affichage possibles pour un ordre donné (A, B, …). */
+export function displayLetters(order: string): Letter[] {
+  return LETTERS.slice(0, order.length) as Letter[];
 }
 
 /** Convertit la lettre affichée au candidat en lettre d'origine. */
 export function displayToOriginal(order: string, displayLetter: string): Letter | null {
   const index = LETTERS.indexOf(displayLetter.toUpperCase() as Letter);
-  if (index < 0) return null;
+  if (index < 0 || index >= order.length) return null;
   const original = order[index];
-  return (LETTERS.includes(original as Letter) ? original : null) as Letter | null;
+  const inRange = LETTERS.indexOf(original as Letter);
+  return (inRange >= 0 && inRange < order.length ? original : null) as Letter | null;
 }
 
 /** Convertit une lettre d'origine en lettre affichée (pour la correction). */
 export function originalToDisplay(order: string, originalLetter: string): Letter | null {
   const index = order.indexOf(originalLetter.toUpperCase());
-  return index < 0 ? null : LETTERS[index];
+  if (index < 0 || index >= order.length) return null;
+  return LETTERS[index];
+}
+
+/**
+ * Extrait les propositions d'une question stockée en JSON.
+ * Tolère une valeur vide ou corrompue (renvoie une liste vide).
+ */
+export function parseOptions(raw: string | null | undefined): string[] {
+  if (!raw) return [];
+  try {
+    const value = JSON.parse(raw);
+    if (!Array.isArray(value)) return [];
+    return value
+      .filter((v): v is string => typeof v === "string")
+      .map((v) => v.trim())
+      .filter((v) => v.length > 0);
+  } catch {
+    return [];
+  }
 }
 
 /* ────────────────────────────────────────────────────────────────

@@ -125,18 +125,28 @@ model ExamPaperSubject {
 
 // ─────────────── BANQUE DE QUESTIONS ───────────────
 
+/// Question de la banque.
+///
+/// Les propositions sont stockées en JSON : `["…", "…", "…", "…"]`.
+/// Le format admet **2 à 4 propositions** :
+///  • 4 propositions : format QCM standard (cas général) ;
+///  • 2 propositions : question vrai/faux (format volontairement binaire).
+/// Chaque proposition occupe la position de son index (0 = A, 1 = B, 2 = C, 3 = D).
 model Question {
   id            String   @id // NAV-001
   subjectId     Int
   topicId       Int?
   statement     String
-  optionA       String
-  optionB       String
-  optionC       String
-  optionD       String
-  correctOption String // A | B | C | D
+  /// Propositions dans l'ordre d'origine, 2 à 4 entrées.
+  options       String   @default("[]")
+  correctOption String // A | B | C | D — lettre dans l'ordre d'origine
   explanation   String?
   difficulty    String   @default("MEDIUM") // EASY | MEDIUM | HARD
+  /// false = question complétée automatiquement (distracteurs ajoutés pour
+  /// porter le nombre de propositions à 4) et non encore relue par un instructeur.
+  reviewed      Boolean  @default(true)
+  /// Trace de la correction : « completion », « repair », « rewrite »…
+  revisionNote  String?
   isActive      Boolean  @default(true)
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt

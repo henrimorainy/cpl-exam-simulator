@@ -49,6 +49,13 @@ export interface ParsedQuestion {
   section: string;
   /** Numéro de ligne de départ (diagnostic) */
   line: number;
+  /**
+   * `true` : question présente dans le recueil mais inexploitable en l'état
+   * (figure ou annexe manquante, réponse indéterminable, options erronées).
+   * Elle n'est pas importée telle quelle : seule une correction explicite
+   * (`repair`) dans le fichier de complétions peut la rendre utilisable.
+   */
+  defective: boolean;
 }
 
 export interface ParsedFile {
@@ -232,21 +239,26 @@ export function parseQuestionsFile(content: string): ParsedFile {
       skipped.push({ number, reason: "énoncé vide" });
       continue;
     }
+
+    // Une question inexploitable n'est plus écartée silencieusement : elle est
+    // conservée avec `defective = true` pour que le fichier de corrections
+    // puisse la réparer (réécriture complète).
+    let defective = false;
     if (optionCount < 2) {
+      defective = true;
       skipped.push({
         number,
         reason: optionCount === 0 ? "aucune option (question rédigée)" : "une seule option",
       });
-      continue;
     }
     if (!correctOption) {
+      defective = true;
       skipped.push({
         number,
         reason: rawAnswer
           ? `réponse non exploitable : « ${rawAnswer.slice(0, 60)} »`
           : "aucune réponse indiquée",
       });
-      continue;
     }
 
     const fullOptions = {
@@ -267,6 +279,7 @@ export function parseQuestionsFile(content: string): ParsedFile {
       optionCount,
       section: currentSection,
       line: startLine + 1,
+      defective,
     });
   }
 

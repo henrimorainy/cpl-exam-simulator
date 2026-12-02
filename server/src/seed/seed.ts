@@ -23,6 +23,7 @@ loadEnv({ path: path.resolve(__dirname, "../../.env"), quiet: true });
 loadEnv({ quiet: true });
 import { parseQuestionsFile, type ParsedQuestion } from "./parser";
 import { SUBJECTS } from "./subjects";
+import { applyCompletion, loadCompletions, type Letter } from "./completions";
 
 const DATA_DIR = path.resolve(__dirname, "../../data/questions-txt");
 
@@ -52,16 +53,17 @@ function questionId(subjectCode: string, number: number): string {
   return `${subjectCode}-${String(number).padStart(3, "0")}`;
 }
 
-/** Complète les options manquantes par des booléens, pour les QCM à 2 ou 3 choix. */
+/**
+ * Propositions telles que rédigées dans le recueil : les vides disparaissent.
+ * Une question peut donc en compter 2 (vrai/faux), 3, ou 4.
+ */
 function normalizedOptions(q: ParsedQuestion): { A: string; B: string; C: string; D: string } {
-  const bools = ["Vrai", "Faux", "—", "—"];
-  let b = 0;
-  const fill = (value: string) => (value.trim() ? value.trim() : bools[b++] ?? "—");
+  const clean = (value: string) => value.trim();
   return {
-    A: fill(q.options.A),
-    B: fill(q.options.B),
-    C: fill(q.options.C),
-    D: fill(q.options.D),
+    A: clean(q.options.A),
+    B: clean(q.options.B),
+    C: clean(q.options.C),
+    D: clean(q.options.D),
   };
 }
 
@@ -76,8 +78,18 @@ interface SubjectReport {
   imported: number;
   skipped: number;
   flagged: number;
+  /** Questions à moins de 4 propositions, hors vrai/faux assumés. */
+  incomplete: string[];
+  /** Questions complétées automatiquement, à relire par un instructeur. */
+  unreviewed: string[];
+  /** Questions réécrites (figure ou annexe manquante, options erronées). */
+  repaired: string[];
+  /** Questions vrai/faux conservées à 2 propositions (format volontaire). */
+  boolCount: number;
   missingFile?: boolean;
 }
+
+const completions = loadCompletions();
 
 async function seedSubject(
   prisma: PrismaClient,
@@ -91,6 +103,10 @@ async function seedSubject(
     imported: 0,
     skipped: 0,
     flagged: 0,
+    incomplete: [],
+    unreviewed: [],
+    repaired: [],
+    boolCount: 0,
   };
 
   if (!fs.existsSync(filePath)) {
@@ -146,20 +162,37 @@ async function seedSubject(
   report.topics = sections.length;
 
   // ── Questions ──
+  // Les propositions passent par le fichier de corrections (complétion des
+  // distracteurs manquants, réparation des questions défectueuses).
   const data = parsed.questions.map((q) => {
-    const options = normalizedOptions(q);
+    const id = questionId(seed.code, q.number);
+    const applied = applyCompletion(
+      {
+        id,
+        statement: q.statement,
+        options: normalizedOptions(q),
+        correctOption: q.correctOption as Letter | null,
+        explanation: q.explanation,
+        defective: q.defective,
+      },
+      completions
+    );
+    if (applied.options.length === 2) report.boolCount += 1;
+    else if (applied.options.length < 4) report.incomplete.push(id);
+    if (!applied.reviewed) report.unreviewed.push(id);
+    if (applied.revisionNote?.startsWith("repair")) report.repaired.push(id);
+
     return {
-      id: questionId(seed.code, q.number),
+      id,
       subjectId: subject.id,
       topicId: topicIdBySection.get(q.section) ?? null,
-      statement: q.statement,
-      optionA: options.A,
-      optionB: options.B,
-      optionC: options.C,
-      optionD: options.D,
-      correctOption: q.correctOption!,
-      explanation: q.explanation,
+      statement: applied.statement,
+      options: JSON.stringify(applied.options),
+      correctOption: applied.correctOption,
+      explanation: applied.explanation,
       difficulty: "MEDIUM",
+      reviewed: applied.reviewed,
+      revisionNote: applied.revisionNote,
       isActive: true,
     };
   });
@@ -353,10 +386,11 @@ async function main(): Promise<void> {
     reports.push(report);
     const status = report.missingFile ? "⚠" : "✓";
     console.log(
-      ` ${status} ${seed.code.padEnd(4)} ${seed.name.slice(0, 42).padEnd(44)} ` +
+      ` ${status} ${seed.code.padEnd(4)} ${seed.name.slice(0, 40).padEnd(42)} ` +
         `${String(report.topics).padStart(2)} chap. ` +
         `${String(report.imported).padStart(5)} q` +
-        (report.skipped ? `  (${report.skipped} écartée${report.skipped > 1 ? "s" : ""})` : "")
+        (report.skipped ? `  (${report.skipped} écartée${report.skipped > 1 ? "s" : ""})` : "") +
+        (report.unreviewed.length ? `  ${report.unreviewed.length} à relire` : "")
     );
   }
 
@@ -372,6 +406,21 @@ async function main(): Promise<void> {
 
   console.log("─".repeat(74));
   console.log(` TOTAL : ${totalQuestions} questions · ${totalTopics} chapitres · ${reports.length} matières`);
+
+  // ── Qualité de la banque ──
+  const unreviewed = reports.flatMap((r) => r.unreviewed);
+  const repaired = reports.flatMap((r) => r.repaired);
+  const incomplete = reports.flatMap((r) => r.incomplete);
+  const booleans = reports.reduce((n, r) => n + r.boolCount, 0);
+
+  console.log("─".repeat(74));
+  console.log(` Qualité :`);
+  console.log(`   ${String(booleans).padStart(4)} vrai/faux conservés à 2 propositions (format volontaire)`);
+  console.log(`   ${String(unreviewed.length).padStart(4)} question(s) complétée(s) automatiquement — à relire (reviewed = false)`);
+  if (repaired.length) console.log(`   ${String(repaired.length).padStart(4)} question(s) réparée(s) / réécrite(s)`);
+  if (incomplete.length) {
+    console.log(`   ${String(incomplete.length).padStart(4)} question(s) encore incomplète(s) : ${incomplete.slice(0, 8).join(", ")}${incomplete.length > 8 ? "…" : ""}`);
+  }
   if (totalSkipped) console.log(` ${totalSkipped} question(s) écartée(s) — sans options ou réponse indéterminable`);
   if (totalFlagged) console.log(` ${totalFlagged} question(s) conservée(s) mais signalée(s) comme douteuse(s)`);
   console.log(DRY_RUN ? "\n Analyse terminée — relancer sans --dry-run pour importer.\n" : "\n Import terminé.\n");
