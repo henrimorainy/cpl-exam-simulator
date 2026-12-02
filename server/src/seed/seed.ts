@@ -185,6 +185,17 @@ async function seedSubject(
     if (!applied.reviewed) report.unreviewed.push(id);
     if (applied.revisionNote?.startsWith("repair")) report.repaired.push(id);
 
+    // Filet de sécurité : la bonne réponse doit désigner une proposition
+    // réellement présente. Une incohérence ici corromprait la correction
+    // silencieusement, on préfère arrêter l'import.
+    const answerIndex = "ABCD".indexOf(applied.correctOption);
+    if (answerIndex < 0 || answerIndex >= applied.options.length) {
+      throw new Error(
+        `${id} : la bonne réponse ${applied.correctOption} ne correspond à aucune des ` +
+          `${applied.options.length} propositions importées.`
+      );
+    }
+
     return {
       id,
       subjectId: subject.id,
