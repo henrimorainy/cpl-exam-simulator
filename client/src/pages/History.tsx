@@ -58,7 +58,7 @@ export function HistoryPage() {
   });
 
   return (
-    <Page width="max-w-4xl">
+    <Page>
       <PageTitle
         title="Historique"
         subtitle={

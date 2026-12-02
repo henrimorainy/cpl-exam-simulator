@@ -7,15 +7,22 @@ import { MdArrowBack } from "react-icons/md";
 
 /* ─────────────── Mise en page ─────────────── */
 
+/**
+ * Colonne de contenu.
+ *
+ * `max-w-[1440px]` : sur un écran large, la page occupe la place disponible au
+ * lieu de rester une colonne étroite centrée (gouttières vides de chaque côté).
+ * Au-delà de 1440 px on arrête d'étirer pour garder des lignes lisibles.
+ */
 export function Page({
   children,
-  width = "max-w-4xl",
+  width = "max-w-[1440px]",
 }: {
   children: ReactNode;
   width?: string;
 }) {
   return (
-    <div className={`mx-auto w-full ${width} px-5 py-8 md:px-8 md:py-10`}>{children}</div>
+    <div className={`mx-auto w-full ${width} px-5 py-8 md:px-8 md:py-10 xl:px-12`}>{children}</div>
   );
 }
 
@@ -259,7 +266,7 @@ export function EmptyState({
   action?: ReactNode;
 }) {
   return (
-    <div className="rounded-card bg-white px-6 py-14 text-center shadow-soft">
+    <div className="mx-auto max-w-3xl rounded-card bg-white px-6 py-14 text-center shadow-soft">
       {icon && (
         <div className="mx-auto mb-4 inline-flex rounded-2xl bg-turquoise/10 p-4 text-turquoise">
           {icon}

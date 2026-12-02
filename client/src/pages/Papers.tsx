@@ -54,7 +54,7 @@ export function PapersPage() {
   const grouped = papers.filter((p) => p.mode === "GROUPEE");
 
   return (
-    <Page width="max-w-5xl">
+    <Page>
       <PageTitle
         title="Épreuves"
         subtitle="Une matière par épreuve, ou une épreuve groupée sous un seuil commun."
@@ -69,7 +69,7 @@ export function PapersPage() {
       <h2 className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-muted">
         Épreuves par matière
       </h2>
-      <div className="mb-8 grid gap-3 md:grid-cols-2">
+      <div className="mb-8 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
         {simple.map((paper, index) => (
           <PaperCard
             key={paper.id}

@@ -68,7 +68,7 @@ export function ResultsPage() {
   });
 
   return (
-    <Page width="max-w-4xl">
+    <Page>
       <button
         onClick={() => navigate("/historique")}
         className="mb-4 inline-flex items-center gap-1.5 text-sm font-medium text-muted transition hover:text-ink"

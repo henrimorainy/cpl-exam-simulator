@@ -62,7 +62,7 @@ export function DashboardPage() {
   const simplePapers = data.papers.filter((p) => p.mode === "SIMPLE");
 
   return (
-    <Page width="max-w-5xl">
+    <Page>
       <PageTitle
         title={`Bonjour ${user?.firstName ?? ""}`}
         subtitle="Votre préparation à l'examen théorique CPL."
@@ -122,7 +122,7 @@ export function DashboardPage() {
       </div>
 
       <SectionLabel>Matières du programme</SectionLabel>
-      <div className="grid gap-3 md:grid-cols-2">
+      <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
         {simplePapers.map((paper, index) => {
           const subject = paper.subjects[0];
           const best = bestBySubject.get(subject?.code ?? "");
