@@ -7,15 +7,14 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { MdPlayArrow, MdTimer } from "react-icons/md";
 import {
-  Badge,
   Button,
   Card,
   Page,
   SectionLabel,
   Spinner,
-  type Tone,
 } from "../components/ui";
 import { DashboardRail } from "../components/DashboardRail";
+import { FOLDER_COLORS, SubjectFolder } from "../components/SubjectFolder";
 import { WelcomeBanner } from "../components/WelcomeBanner";
 import { api } from "../lib/api";
 import type { Paper, SessionSummary, SubjectResult } from "../lib/types";
@@ -120,11 +119,13 @@ export function DashboardPage() {
                 const subject = paper.subjects[0];
                 const best = bestBySubject.get(subject?.code ?? "");
                 return (
-                  <SubjectRow
+                  <SubjectFolder
                     key={paper.id}
-                    paper={paper}
-                    index={index}
-                    best={best}
+                    code={subject?.code ?? paper.code}
+                    name={subject?.name ?? paper.name}
+                    meta={`${paper.questionCount} questions · ${paper.durationMinutes} min`}
+                    color={FOLDER_COLORS[index % FOLDER_COLORS.length]}
+                    badge={best ? `${best.percentage} %` : undefined}
                     onStart={() => navigate(`/epreuves/${paper.id}`)}
                   />
                 );
@@ -139,49 +140,3 @@ export function DashboardPage() {
   );
 }
 
-const TONES: Tone[] = ["turquoise", "sun", "orange", "coral", "navy", "sky"];
-
-function SubjectRow({
-  paper,
-  index,
-  best,
-  onStart,
-}: {
-  paper: Paper;
-  index: number;
-  best?: SubjectResult;
-  onStart: () => void;
-}) {
-  const subject = paper.subjects[0];
-  const tone = TONES[index % TONES.length];
-
-  return (
-    <Card as="div" className="group flex items-center gap-4 transition hover:shadow-soft-lg">
-      <div
-        className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-sm font-bold text-white bg-${tone}`}
-        style={{ backgroundColor: `var(--color-${tone})` }}
-      >
-        {subject?.code ?? paper.code}
-      </div>
-
-      <div className="min-w-0 flex-1">
-        <div className="truncate text-sm font-semibold text-ink">{subject?.name ?? paper.name}</div>
-        <div className="mt-1 flex items-center gap-2 text-xs text-muted">
-          <span>{paper.questionCount} questions</span>
-          <span aria-hidden>·</span>
-          <span>{paper.durationMinutes} min</span>
-          {best && (
-            <>
-              <span aria-hidden>·</span>
-              <Badge tone={best.passed ? "turquoise" : "sun"}>{best.percentage} %</Badge>
-            </>
-          )}
-        </div>
-      </div>
-
-      <Button variant="ghost" size="sm" onClick={onStart} aria-label={`Démarrer ${subject?.name}`}>
-        <MdPlayArrow size={20} />
-      </Button>
-    </Card>
-  );
-}
