@@ -23,7 +23,7 @@ import { MdArrowBack } from "react-icons/md";
  * reste lisible en dessous de ~75 caractères par ligne. Au-delà, l'œil perd
  * le début de ligne en revenant à la gauche.
  */
-export const PAGE_WIDTH = "max-w-[1100px]";
+export const PAGE_WIDTH = "max-w-full";
 
 export function Page({
   children,
