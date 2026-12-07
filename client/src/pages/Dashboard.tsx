@@ -14,10 +14,11 @@ import {
   Spinner,
 } from "../components/ui";
 import { DashboardRail } from "../components/DashboardRail";
-import { FOLDER_COLORS, SubjectFolder } from "../components/SubjectFolder";
+import FolderCard from "../components/folder/FolderCard";
+import { COLORS } from "../components/folder/colors";
 import { WelcomeBanner } from "../components/WelcomeBanner";
 import { api } from "../lib/api";
-import type { Paper, SessionSummary, SubjectResult } from "../lib/types";
+import type { Paper, SessionSummary } from "../lib/types";
 import { useAuth } from "../store/auth";
 
 interface DashboardData {
@@ -56,8 +57,6 @@ export function DashboardPage() {
   const passed = finished.filter((s) => s.passed);
   const bestPercentage = finished.reduce((max, s) => Math.max(max, s.percentage ?? 0), 0);
 
-  // Meilleur résultat par matière (pour la carte de progression)
-  const bestBySubject = new Map<string, SubjectResult>();
   const simplePapers = data.papers.filter((p) => p.mode === "SIMPLE");
 
   const indicators = {
@@ -117,15 +116,13 @@ export function DashboardPage() {
             <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
               {simplePapers.map((paper, index) => {
                 const subject = paper.subjects[0];
-                const best = bestBySubject.get(subject?.code ?? "");
                 return (
-                  <SubjectFolder
+                  <FolderCard
                     key={paper.id}
-                    code={subject?.code ?? paper.code}
-                    name={subject?.name ?? paper.name}
-                    meta={`${paper.questionCount} q · ${paper.durationMinutes} min`}
-                    color={FOLDER_COLORS[index % FOLDER_COLORS.length]}
-                    badge={best ? `${best.percentage} %` : undefined}
+                    title={subject?.name ?? paper.name}
+                    count={paper.questionCount}
+                    color={COLORS[index % COLORS.length]}
+                    radius={18}
                   />
                 );
               })}
